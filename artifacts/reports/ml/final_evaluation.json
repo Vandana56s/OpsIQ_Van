@@ -1,0 +1,62 @@
+{
+    "model_name": "ensemble_xgboost_s50",
+    "specification": {
+        "type": "ensemble",
+        "seasonal": {
+            "type": "seasonal_average",
+            "weeks": 2
+        },
+        "ml": {
+            "type": "ml",
+            "model": "xgboost",
+            "params": {
+                "learning_rate": 0.03,
+                "max_depth": 3,
+                "n_estimators": 200,
+                "reg_lambda": 10.0
+            }
+        },
+        "weight": 0.5
+    },
+    "training_rows": 537,
+    "test_rows": 30,
+    "training_end": "2018-07-22 00:00:00",
+    "test_start": "2018-07-23 00:00:00",
+    "test_end": "2018-08-21 00:00:00",
+    "validation_metrics": {
+        "mae": 40.22045720418294,
+        "rmse": 51.491052687781966,
+        "mape": 23.074262935028415,
+        "wape": 19.528700398460106,
+        "bias": 5.2183114793565535,
+        "std_mae": 5.236185316077881
+    },
+    "test_metrics": {
+        "mae": 58.83589604695638,
+        "rmse": 69.9543956848155,
+        "mape": 20.11848772831793,
+        "wape": 21.882926870923527,
+        "bias": -56.57982610066732
+    },
+    "prediction_interval": {
+        "method": "empirical_validation_residuals",
+        "nominal_coverage": 0.9,
+        "calibration_samples": 90,
+        "lower_residual_quantile": -103.380574798584,
+        "upper_residual_quantile": 86.39205093383788,
+        "actual_coverage_pct": 76.66666666666667,
+        "average_interval_width": 189.77262573242194,
+        "covered_days": 23,
+        "total_days": 30
+    },
+    "residual_analysis": {
+        "mean_residual": 56.57982610066732,
+        "residual_std": 41.841335205412626,
+        "median_absolute_error": 53.907630920410156,
+        "maximum_absolute_error": 149.68460083007812,
+        "underforecast_days": 27,
+        "overforecast_days": 3,
+        "exact_forecast_days": 0
+    },
+    "final_test_evaluated": true
+}

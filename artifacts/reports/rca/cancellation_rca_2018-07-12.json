@@ -1,0 +1,109 @@
+{
+    "status": "success",
+    "analysis_date": "2018-07-12",
+    "historical_demo": true,
+    "baseline_dates": [
+        "2018-06-14",
+        "2018-06-21",
+        "2018-06-28",
+        "2018-07-05"
+    ],
+    "actual_total_orders": 124.0,
+    "actual_cancelled_orders": 3.0,
+    "baseline_average_daily_orders": 221.0,
+    "baseline_average_daily_cancellations": 0.5,
+    "cancellation_comparison": {
+        "actual": 2.4193548387096775,
+        "baseline": 0.22624434389140272,
+        "absolute_change": 2.1931104948182747,
+        "change_pct": 969.3548387096774,
+        "percentage_point_change": 2.1931104948182747,
+        "direction": "increase"
+    },
+    "decomposition": {
+        "passed": true,
+        "actual_rate": 2.4193548387096775,
+        "baseline_rate": 0.22624434389140272,
+        "total_change_pp": 2.1931104948182747,
+        "rate_effect_pp": 2.284959402209564,
+        "mix_effect_pp": -0.09184890739128959,
+        "explained_change_pp": 2.1931104948182742,
+        "reconciliation_error": 4.440892098500626e-16
+    },
+    "dominant_driver": "regional_rate_effect",
+    "regional_summary": {
+        "total_regions": 25,
+        "increasing_regions": 3,
+        "decreasing_regions": 1,
+        "low_sample_regions": 25,
+        "top_increasing_drivers": [
+            {
+                "region": "RS",
+                "total_orders_actual": 10.0,
+                "total_orders_baseline": 43.0,
+                "cancelled_orders_actual": 1.0,
+                "cancelled_orders_baseline": 0.0,
+                "rate_actual": 10.0,
+                "rate_baseline": 0.0,
+                "rate_change_pp": 10.0,
+                "rate_effect_pp": 0.6464,
+                "mix_effect_pp": 0.16,
+                "total_contribution_pp": 0.8065,
+                "low_sample_size": true
+            },
+            {
+                "region": "GO",
+                "total_orders_actual": 4.0,
+                "total_orders_baseline": 22.0,
+                "cancelled_orders_actual": 1.0,
+                "cancelled_orders_baseline": 0.0,
+                "rate_actual": 25.0,
+                "rate_baseline": 0.0,
+                "rate_change_pp": 25.0,
+                "rate_effect_pp": 0.7143,
+                "mix_effect_pp": 0.0921,
+                "total_contribution_pp": 0.8065,
+                "low_sample_size": true
+            },
+            {
+                "region": "MG",
+                "total_orders_actual": 9.0,
+                "total_orders_baseline": 113.0,
+                "cancelled_orders_actual": 1.0,
+                "cancelled_orders_baseline": 1.0,
+                "rate_actual": 11.1111,
+                "rate_baseline": 0.885,
+                "rate_change_pp": 10.2262,
+                "rate_effect_pp": 1.0247,
+                "mix_effect_pp": -0.3314,
+                "total_contribution_pp": 0.6933,
+                "low_sample_size": true
+            }
+        ],
+        "top_decreasing_drivers": [
+            {
+                "region": "SP",
+                "total_orders_actual": 45.0,
+                "total_orders_baseline": 413.0,
+                "cancelled_orders_actual": 0.0,
+                "cancelled_orders_baseline": 1.0,
+                "rate_actual": 0.0,
+                "rate_baseline": 0.2421,
+                "rate_change_pp": -0.2421,
+                "rate_effect_pp": -0.1005,
+                "mix_effect_pp": -0.0126,
+                "total_contribution_pp": -0.1131,
+                "low_sample_size": true
+            }
+        ]
+    },
+    "limitations": [
+        "Historical retrospective analysis.",
+        "Cancellation reason codes are unavailable.",
+        "Regional attribution does not establish causality.",
+        "Small samples may produce unstable rates.",
+        "Regional baseline counts cover the full baseline period.",
+        "Absent-period rates are imputed only for decomposition.",
+        "The dominant driver is based on absolute net effect."
+    ]
+}

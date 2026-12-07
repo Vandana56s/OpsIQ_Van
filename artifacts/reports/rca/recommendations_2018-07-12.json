@@ -1,0 +1,159 @@
+{
+    "status": "success",
+    "analysis_date": "2018-07-12",
+    "historical_demo": true,
+    "baseline_dates": [
+        "2018-06-14",
+        "2018-06-21",
+        "2018-06-28",
+        "2018-07-05"
+    ],
+    "recommendation_count": 4,
+    "priority_summary": {
+        "high": 1,
+        "medium": 2,
+        "low": 1,
+        "informational": 0
+    },
+    "recommendations": [
+        {
+            "rule_id": "GMV_002",
+            "category": "gmv",
+            "priority": "high",
+            "title": "Material GMV decline",
+            "recommended_action": "Investigate negative category and regional contributions and review order volume and average order value.",
+            "evidence": {
+                "gmv_change_pct": -31.478732828377478,
+                "gmv_decomposition": {
+                    "status": "success",
+                    "method": "symmetric_two_factor",
+                    "total_gmv_change": -8982.197499999998,
+                    "volume_effect": -15138.003505482295,
+                    "aov_effect": 6155.8060054822945,
+                    "explained_change": -8982.1975,
+                    "reconciliation_error": 1.8189894035458565e-12,
+                    "ranked_drivers": [
+                        {
+                            "driver": "delivered_order_volume",
+                            "contribution": -15138.003505482295,
+                            "absolute_contribution_share_pct": 71.09110043314442,
+                            "direction": "negative"
+                        },
+                        {
+                            "driver": "average_order_value",
+                            "contribution": 6155.8060054822945,
+                            "absolute_contribution_share_pct": 28.90889956685558,
+                            "direction": "positive"
+                        }
+                    ]
+                }
+            },
+            "suggested_owner": "Business Analytics",
+            "limitation": "GMV attribution does not establish the underlying business cause.",
+            "source": "deterministic_business_rule",
+            "requires_human_review": true
+        },
+        {
+            "rule_id": "CANCEL_001",
+            "category": "cancellation",
+            "priority": "medium",
+            "title": "Cancellation increase with limited evidence",
+            "recommended_action": "Review individual cancelled orders and monitor subsequent observations before escalating a systemic operational issue.",
+            "evidence": {
+                "actual_rate": 2.4193548387096775,
+                "baseline_rate": 0.22624434389140272,
+                "change_pp": 2.1931104948182747,
+                "cancelled_orders": 3.0,
+                "total_orders": 124.0,
+                "dominant_driver": "regional_rate_effect",
+                "low_volume": true
+            },
+            "suggested_owner": "Operations and Customer Support",
+            "limitation": "Cancellation reason codes are unavailable. Escalation thresholds are demonstration policies.",
+            "source": "deterministic_business_rule",
+            "requires_human_review": true
+        },
+        {
+            "rule_id": "DEMAND_002",
+            "category": "demand",
+            "priority": "medium",
+            "title": "Demand decline",
+            "recommended_action": "Review regional demand trends and investigate traffic, availability and conversion performance.",
+            "evidence": {
+                "actual_orders": 124.0,
+                "baseline_orders": 221.0,
+                "change_pct": -43.89140271493213
+            },
+            "suggested_owner": "Growth Analytics",
+            "limitation": "Traffic and conversion funnel data are unavailable.",
+            "source": "deterministic_business_rule",
+            "requires_human_review": true
+        },
+        {
+            "rule_id": "REGION_001",
+            "category": "regional_cancellation",
+            "priority": "low",
+            "title": "Regional cancellation evidence is limited",
+            "recommended_action": "Review individual cancelled orders and collect additional regional observations before drawing regional conclusions.",
+            "evidence": {
+                "selected_regions": [
+                    {
+                        "region": "RS",
+                        "total_orders_actual": 10.0,
+                        "total_orders_baseline": 43.0,
+                        "cancelled_orders_actual": 1.0,
+                        "cancelled_orders_baseline": 0.0,
+                        "rate_actual": 10.0,
+                        "rate_baseline": 0.0,
+                        "rate_change_pp": 10.0,
+                        "rate_effect_pp": 0.6464,
+                        "mix_effect_pp": 0.16,
+                        "total_contribution_pp": 0.8065,
+                        "low_sample_size": true
+                    },
+                    {
+                        "region": "GO",
+                        "total_orders_actual": 4.0,
+                        "total_orders_baseline": 22.0,
+                        "cancelled_orders_actual": 1.0,
+                        "cancelled_orders_baseline": 0.0,
+                        "rate_actual": 25.0,
+                        "rate_baseline": 0.0,
+                        "rate_change_pp": 25.0,
+                        "rate_effect_pp": 0.7143,
+                        "mix_effect_pp": 0.0921,
+                        "total_contribution_pp": 0.8065,
+                        "low_sample_size": true
+                    },
+                    {
+                        "region": "MG",
+                        "total_orders_actual": 9.0,
+                        "total_orders_baseline": 113.0,
+                        "cancelled_orders_actual": 1.0,
+                        "cancelled_orders_baseline": 1.0,
+                        "rate_actual": 11.1111,
+                        "rate_baseline": 0.885,
+                        "rate_change_pp": 10.2262,
+                        "rate_effect_pp": 1.0247,
+                        "mix_effect_pp": -0.3314,
+                        "total_contribution_pp": 0.6933,
+                        "low_sample_size": true
+                    }
+                ],
+                "total_regions": 25,
+                "low_sample_regions": 25
+            },
+            "suggested_owner": "Regional Operations",
+            "limitation": "Regional contributions are descriptive and do not establish causality.",
+            "source": "deterministic_business_rule",
+            "requires_human_review": true
+        }
+    ],
+    "limitations": [
+        "Historical Olist dataset.",
+        "Rules use demonstration business thresholds.",
+        "Recommendations require human review.",
+        "Recommendations are not causal conclusions.",
+        "No business actions are executed automatically."
+    ]
+}

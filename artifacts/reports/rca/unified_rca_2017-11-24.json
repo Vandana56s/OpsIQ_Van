@@ -1,0 +1,698 @@
+{
+    "status": "success",
+    "tool_name": "business_root_cause_analysis",
+    "schema_version": "1.0",
+    "analysis_date": "2017-11-24",
+    "historical_demo": true,
+    "currency": "BRL",
+    "baseline_method": "previous_same_weekdays",
+    "baseline_dates": [
+        "2017-10-27",
+        "2017-11-03",
+        "2017-11-10",
+        "2017-11-17"
+    ],
+    "business_summary": {
+        "total_orders": {
+            "actual": 1176.0,
+            "baseline": 159.5,
+            "change_pct": 637.3040752351097
+        },
+        "gmv": {
+            "actual": 149916.58,
+            "baseline": 22665.870000000003,
+            "change_pct": 561.4199234355442,
+            "absolute_change": 127250.70999999999
+        },
+        "average_order_value": {
+            "actual": 130.70320836965996,
+            "baseline": 148.1429411764706,
+            "absolute_change": -17.43973280681064,
+            "change_pct": -11.772233403977115,
+            "percentage_point_change": null,
+            "direction": "decrease"
+        },
+        "cancellation_rate": {
+            "actual": 0.0,
+            "baseline": 0.31347962382445144,
+            "absolute_change": -0.31347962382445144,
+            "change_pct": -100.0,
+            "percentage_point_change": -0.31347962382445144,
+            "direction": "decrease"
+        },
+        "gmv_primary_driver": "delivered_order_volume",
+        "cancellation_primary_driver": "regional_rate_effect",
+        "cancellation_rate_effect_pp": -0.32680783912311007,
+        "cancellation_mix_effect_pp": 0.01332821529865864
+    },
+    "event_context": {
+        "date": "2017-11-24",
+        "day_of_week": "Friday",
+        "is_weekend": false,
+        "is_public_holiday": false,
+        "has_known_event": true,
+        "events": [
+            {
+                "event": "Black Friday",
+                "event_type": "commercial_event",
+                "source": "calendar_rule"
+            }
+        ],
+        "limitations": [
+            "Calendar coincidence does not establish causality.",
+            "Seller-specific promotions are unavailable.",
+            "Actual campaign participation is unknown."
+        ]
+    },
+    "event_interpretation": {
+        "classification": "event_associated",
+        "gmv_direction": "increase",
+        "gmv_change_pct": 561.4199234355442,
+        "associated_events": [
+            "Black Friday"
+        ],
+        "explanation": "GMV movement coincides with Black Friday. The event may provide relevant commercial context.",
+        "causal_relationship_confirmed": false
+    },
+    "reliability": {
+        "all_reconciliation_checks_passed": true,
+        "gmv_decomposition_available": true,
+        "segment_reconciliation": {
+            "category": true,
+            "region": true,
+            "seller": true
+        },
+        "cancellation_reconciliation": true,
+        "total_regions": 26,
+        "low_sample_regions": 23,
+        "low_sample_region_share_pct": 88.46153846153847,
+        "warnings": [
+            "23 of 26 regions have limited sample sizes.",
+            "Cancellation conclusions are based on fewer than five observed incidents.",
+            "Results describe historical observations and do not establish causality."
+        ],
+        "causal_relationship_confirmed": false
+    },
+    "recommendation_count": 4,
+    "priority_summary": {
+        "high": 0,
+        "medium": 3,
+        "low": 0,
+        "informational": 1
+    },
+    "recommendations": [
+        {
+            "rule_id": "AOV_001",
+            "category": "average_order_value",
+            "priority": "medium",
+            "title": "Average order value decline",
+            "recommended_action": "Review category mix, product prices and available promotion records to investigate lower basket value.",
+            "evidence": {
+                "actual_aov": 130.70320836965996,
+                "baseline_aov": 148.1429411764706,
+                "change_pct": -11.772233403977115
+            },
+            "suggested_owner": "Commercial Analytics",
+            "limitation": "Promotion and discount records are unavailable.",
+            "source": "deterministic_business_rule",
+            "requires_human_review": true
+        },
+        {
+            "rule_id": "DEMAND_001",
+            "category": "demand",
+            "priority": "medium",
+            "title": "Demand surge",
+            "recommended_action": "Review seller capacity, inventory availability and fulfilment readiness for similar future demand events.",
+            "evidence": {
+                "actual_orders": 1176.0,
+                "baseline_orders": 159.5,
+                "change_pct": 637.3040752351097
+            },
+            "suggested_owner": "Supply and Operations",
+            "limitation": "Inventory and seller capacity data are unavailable.",
+            "source": "deterministic_business_rule",
+            "requires_human_review": true
+        },
+        {
+            "rule_id": "GMV_001",
+            "category": "gmv",
+            "priority": "medium",
+            "title": "Material GMV increase",
+            "recommended_action": "Review positive category and regional contributors and assess whether additional capacity is required.",
+            "evidence": {
+                "gmv_change_pct": 561.4199234355442,
+                "known_event": true,
+                "gmv_decomposition": {
+                    "status": "success",
+                    "method": "symmetric_two_factor",
+                    "total_gmv_change": 127250.70999999999,
+                    "volume_effect": 138586.53632442688,
+                    "aov_effect": -11335.826324426915,
+                    "explained_change": 127250.70999999996,
+                    "reconciliation_error": 2.9103830456733704e-11,
+                    "ranked_drivers": [
+                        {
+                            "driver": "delivered_order_volume",
+                            "contribution": 138586.53632442688,
+                            "absolute_contribution_share_pct": 92.43886894246889,
+                            "direction": "positive"
+                        },
+                        {
+                            "driver": "average_order_value",
+                            "contribution": -11335.826324426915,
+                            "absolute_contribution_share_pct": 7.5611310575311155,
+                            "direction": "negative"
+                        }
+                    ]
+                }
+            },
+            "suggested_owner": "Business Operations",
+            "limitation": "Historical GMV growth may not represent sustainable demand.",
+            "source": "deterministic_business_rule",
+            "requires_human_review": true
+        },
+        {
+            "rule_id": "EVENT_001",
+            "category": "commercial_event",
+            "priority": "informational",
+            "title": "Known calendar event identified",
+            "recommended_action": "Include the calendar event in business reviews and compare performance with similar events when data is available.",
+            "evidence": {
+                "events": [
+                    "Black Friday"
+                ],
+                "analysis_date": "2017-11-24",
+                "gmv_change_pct": 561.4199234355442
+            },
+            "suggested_owner": "Business Planning",
+            "limitation": "Calendar coincidence does not confirm promotional participation or causal impact.",
+            "source": "deterministic_business_rule",
+            "requires_human_review": true
+        }
+    ],
+    "limitations": [
+        "Historical Olist dataset.",
+        "GMV excludes freight.",
+        "Delivery outcomes are retrospective.",
+        "Attribution does not establish causality.",
+        "Each dimension independently explains GMV change.",
+        "Contributions across dimensions must not be added.",
+        "Order counts across categories and sellers may overlap.",
+        "Newly active means absent from the selected baseline.",
+        "Segment attribution does not establish causal effects.",
+        "Historical retrospective analysis.",
+        "Cancellation reason codes are unavailable.",
+        "Regional attribution does not establish causality.",
+        "Small samples may produce unstable rates.",
+        "Regional baseline counts cover the full baseline period.",
+        "Absent-period rates are imputed only for decomposition.",
+        "The dominant driver is based on absolute net effect.",
+        "Recommendations use demonstration policies.",
+        "Recommendations require human review.",
+        "No actions are executed automatically."
+    ],
+    "detailed_analysis": {
+        "kpi_comparison": {
+            "total_orders": {
+                "actual": 1176.0,
+                "baseline": 159.5,
+                "absolute_change": 1016.5,
+                "change_pct": 637.3040752351097,
+                "percentage_point_change": null,
+                "direction": "increase"
+            },
+            "delivered_orders": {
+                "actual": 1147.0,
+                "baseline": 153.0,
+                "absolute_change": 994.0,
+                "change_pct": 649.6732026143791,
+                "percentage_point_change": null,
+                "direction": "increase"
+            },
+            "cancelled_orders": {
+                "actual": 0.0,
+                "baseline": 0.5,
+                "absolute_change": -0.5,
+                "change_pct": -100.0,
+                "percentage_point_change": null,
+                "direction": "decrease"
+            },
+            "eligible_delivered_orders": {
+                "actual": 1147.0,
+                "baseline": 153.0,
+                "absolute_change": 994.0,
+                "change_pct": 649.6732026143791,
+                "percentage_point_change": null,
+                "direction": "increase"
+            },
+            "gmv": {
+                "actual": 149916.58,
+                "baseline": 22665.870000000003,
+                "absolute_change": 127250.70999999999,
+                "change_pct": 561.4199234355442,
+                "percentage_point_change": null,
+                "direction": "increase"
+            },
+            "average_order_value": {
+                "actual": 130.70320836965996,
+                "baseline": 148.1429411764706,
+                "absolute_change": -17.43973280681064,
+                "change_pct": -11.772233403977115,
+                "percentage_point_change": null,
+                "direction": "decrease"
+            },
+            "cancellation_rate": {
+                "actual": 0.0,
+                "baseline": 0.31347962382445144,
+                "absolute_change": -0.31347962382445144,
+                "change_pct": -100.0,
+                "percentage_point_change": -0.31347962382445144,
+                "direction": "decrease"
+            },
+            "delivery_rate": {
+                "actual": 97.53401360544218,
+                "baseline": 95.92476489028213,
+                "absolute_change": 1.6092487151600494,
+                "change_pct": 1.677615490640705,
+                "percentage_point_change": 1.6092487151600494,
+                "direction": "increase"
+            }
+        },
+        "gmv_decomposition": {
+            "status": "success",
+            "method": "symmetric_two_factor",
+            "total_gmv_change": 127250.70999999999,
+            "volume_effect": 138586.53632442688,
+            "aov_effect": -11335.826324426915,
+            "explained_change": 127250.70999999996,
+            "reconciliation_error": 2.9103830456733704e-11,
+            "ranked_drivers": [
+                {
+                    "driver": "delivered_order_volume",
+                    "contribution": 138586.53632442688,
+                    "absolute_contribution_share_pct": 92.43886894246889,
+                    "direction": "positive"
+                },
+                {
+                    "driver": "average_order_value",
+                    "contribution": -11335.826324426915,
+                    "absolute_contribution_share_pct": 7.5611310575311155,
+                    "direction": "negative"
+                }
+            ]
+        },
+        "segment_analysis": {
+            "category": {
+                "summary": {
+                    "total_segments": 57,
+                    "positive_segments": 45,
+                    "negative_segments": 12,
+                    "stable_segments": 0,
+                    "newly_active_segments": 7,
+                    "inactive_segments": 11,
+                    "total_positive_movement": 129141.93,
+                    "total_negative_movement": -1891.22,
+                    "net_gmv_change": 127250.71,
+                    "top_positive_drivers": [
+                        {
+                            "segment": "bed_bath_table",
+                            "gmv_actual": 17585.24,
+                            "gmv_baseline": 1512.94,
+                            "gmv_change": 16072.3,
+                            "gmv_change_pct": 1062.32,
+                            "contribution_share_pct": 12.27,
+                            "segment_status": "existing"
+                        },
+                        {
+                            "segment": "watches_gifts",
+                            "gmv_actual": 17667.02,
+                            "gmv_baseline": 2185.47,
+                            "gmv_change": 15481.55,
+                            "gmv_change_pct": 708.39,
+                            "contribution_share_pct": 11.81,
+                            "segment_status": "existing"
+                        },
+                        {
+                            "segment": "health_beauty",
+                            "gmv_actual": 11719.62,
+                            "gmv_baseline": 1481.15,
+                            "gmv_change": 10238.47,
+                            "gmv_change_pct": 691.25,
+                            "contribution_share_pct": 7.81,
+                            "segment_status": "existing"
+                        },
+                        {
+                            "segment": "furniture_decor",
+                            "gmv_actual": 11534.22,
+                            "gmv_baseline": 1611.46,
+                            "gmv_change": 9922.76,
+                            "gmv_change_pct": 615.76,
+                            "contribution_share_pct": 7.57,
+                            "segment_status": "existing"
+                        },
+                        {
+                            "segment": "computers_accessories",
+                            "gmv_actual": 10859.22,
+                            "gmv_baseline": 2213.05,
+                            "gmv_change": 8646.17,
+                            "gmv_change_pct": 390.69,
+                            "contribution_share_pct": 6.6,
+                            "segment_status": "existing"
+                        }
+                    ],
+                    "top_negative_drivers": [
+                        {
+                            "segment": "computers",
+                            "gmv_actual": 0.0,
+                            "gmv_baseline": 1053.5,
+                            "gmv_change": -1053.5,
+                            "gmv_change_pct": -100.0,
+                            "contribution_share_pct": 0.8,
+                            "segment_status": "inactive"
+                        },
+                        {
+                            "segment": "construction_tools_construction",
+                            "gmv_actual": 19.97,
+                            "gmv_baseline": 299.98,
+                            "gmv_change": -280.0,
+                            "gmv_change_pct": -93.34,
+                            "contribution_share_pct": 0.21,
+                            "segment_status": "existing"
+                        },
+                        {
+                            "segment": "furniture_bedroom",
+                            "gmv_actual": 0.0,
+                            "gmv_baseline": 178.5,
+                            "gmv_change": -178.5,
+                            "gmv_change_pct": -100.0,
+                            "contribution_share_pct": 0.14,
+                            "segment_status": "inactive"
+                        },
+                        {
+                            "segment": "industry_commerce_and_business",
+                            "gmv_actual": 0.0,
+                            "gmv_baseline": 175.0,
+                            "gmv_change": -175.0,
+                            "gmv_change_pct": -100.0,
+                            "contribution_share_pct": 0.13,
+                            "segment_status": "inactive"
+                        },
+                        {
+                            "segment": "air_conditioning",
+                            "gmv_actual": 0.0,
+                            "gmv_baseline": 57.5,
+                            "gmv_change": -57.5,
+                            "gmv_change_pct": -100.0,
+                            "contribution_share_pct": 0.04,
+                            "segment_status": "inactive"
+                        }
+                    ]
+                },
+                "reconciliation": {
+                    "passed": true,
+                    "checks": {
+                        "actual_gmv": true,
+                        "baseline_gmv": true,
+                        "gmv_change": true
+                    },
+                    "segment_actual_gmv": 149916.58000000002,
+                    "segment_baseline_gmv": 22665.87,
+                    "segment_gmv_change": 127250.70999999999,
+                    "expected_gmv_change": 127250.70999999999,
+                    "reconciliation_error": 0.0
+                }
+            },
+            "region": {
+                "summary": {
+                    "total_segments": 26,
+                    "positive_segments": 25,
+                    "negative_segments": 1,
+                    "stable_segments": 0,
+                    "newly_active_segments": 4,
+                    "inactive_segments": 0,
+                    "total_positive_movement": 127347.73,
+                    "total_negative_movement": -97.02,
+                    "net_gmv_change": 127250.71,
+                    "top_positive_drivers": [
+                        {
+                            "segment": "SP",
+                            "gmv_actual": 48798.55,
+                            "gmv_baseline": 8320.09,
+                            "gmv_change": 40478.46,
+                            "gmv_change_pct": 486.51,
+                            "contribution_share_pct": 31.76,
+                            "segment_status": "existing"
+                        },
+                        {
+                            "segment": "RJ",
+                            "gmv_actual": 26600.57,
+                            "gmv_baseline": 3147.14,
+                            "gmv_change": 23453.43,
+                            "gmv_change_pct": 745.23,
+                            "contribution_share_pct": 18.4,
+                            "segment_status": "existing"
+                        },
+                        {
+                            "segment": "MG",
+                            "gmv_actual": 24442.49,
+                            "gmv_baseline": 2485.96,
+                            "gmv_change": 21956.53,
+                            "gmv_change_pct": 883.22,
+                            "contribution_share_pct": 17.23,
+                            "segment_status": "existing"
+                        },
+                        {
+                            "segment": "RS",
+                            "gmv_actual": 8843.78,
+                            "gmv_baseline": 2159.8,
+                            "gmv_change": 6683.98,
+                            "gmv_change_pct": 309.47,
+                            "contribution_share_pct": 5.24,
+                            "segment_status": "existing"
+                        },
+                        {
+                            "segment": "ES",
+                            "gmv_actual": 6089.86,
+                            "gmv_baseline": 190.4,
+                            "gmv_change": 5899.46,
+                            "gmv_change_pct": 3098.37,
+                            "contribution_share_pct": 4.63,
+                            "segment_status": "existing"
+                        }
+                    ],
+                    "top_negative_drivers": [
+                        {
+                            "segment": "PB",
+                            "gmv_actual": 174.98,
+                            "gmv_baseline": 272.0,
+                            "gmv_change": -97.02,
+                            "gmv_change_pct": -35.67,
+                            "contribution_share_pct": 0.08,
+                            "segment_status": "existing"
+                        }
+                    ]
+                },
+                "reconciliation": {
+                    "passed": true,
+                    "checks": {
+                        "actual_gmv": true,
+                        "baseline_gmv": true,
+                        "gmv_change": true
+                    },
+                    "segment_actual_gmv": 149916.58,
+                    "segment_baseline_gmv": 22665.87,
+                    "segment_gmv_change": 127250.71000000002,
+                    "expected_gmv_change": 127250.70999999999,
+                    "reconciliation_error": -2.9103830456733704e-11
+                }
+            },
+            "seller": {
+                "summary": {
+                    "total_segments": 508,
+                    "positive_segments": 367,
+                    "negative_segments": 140,
+                    "stable_segments": 1,
+                    "newly_active_segments": 207,
+                    "inactive_segments": 130,
+                    "total_positive_movement": 135706.22,
+                    "total_negative_movement": -8455.51,
+                    "net_gmv_change": 127250.71,
+                    "top_positive_drivers": [
+                        {
+                            "segment": "f08a5b9dd6767129688d001acafc21e5",
+                            "gmv_actual": 5934.6,
+                            "gmv_baseline": 413.25,
+                            "gmv_change": 5521.35,
+                            "gmv_change_pct": 1336.08,
+                            "contribution_share_pct": 3.83,
+                            "segment_status": "existing"
+                        },
+                        {
+                            "segment": "7e93a43ef30c4f03f38b393420bc753a",
+                            "gmv_actual": 6079.97,
+                            "gmv_baseline": 619.99,
+                            "gmv_change": 5459.98,
+                            "gmv_change_pct": 880.66,
+                            "contribution_share_pct": 3.79,
+                            "segment_status": "existing"
+                        },
+                        {
+                            "segment": "1f50f920176fa81dab994f9023523100",
+                            "gmv_actual": 4459.0,
+                            "gmv_baseline": 194.68,
+                            "gmv_change": 4264.32,
+                            "gmv_change_pct": 2190.48,
+                            "contribution_share_pct": 2.96,
+                            "segment_status": "existing"
+                        },
+                        {
+                            "segment": "1025f0e2d44d7041d6cf58b6550e0bfa",
+                            "gmv_actual": 4442.6,
+                            "gmv_baseline": 243.6,
+                            "gmv_change": 4199.0,
+                            "gmv_change_pct": 1723.73,
+                            "contribution_share_pct": 2.91,
+                            "segment_status": "existing"
+                        },
+                        {
+                            "segment": "4a3ca9315b744ce9f8e9374361493884",
+                            "gmv_actual": 4383.45,
+                            "gmv_baseline": 525.31,
+                            "gmv_change": 3858.14,
+                            "gmv_change_pct": 734.45,
+                            "contribution_share_pct": 2.68,
+                            "segment_status": "existing"
+                        }
+                    ],
+                    "top_negative_drivers": [
+                        {
+                            "segment": "8ec76bb0965af3f007692b26fa9d6623",
+                            "gmv_actual": 0.0,
+                            "gmv_baseline": 499.75,
+                            "gmv_change": -499.75,
+                            "gmv_change_pct": -100.0,
+                            "contribution_share_pct": 0.35,
+                            "segment_status": "inactive"
+                        },
+                        {
+                            "segment": "7c67e1448b00f6e969d365cea6b010ab",
+                            "gmv_actual": 0.0,
+                            "gmv_baseline": 489.18,
+                            "gmv_change": -489.18,
+                            "gmv_change_pct": -100.0,
+                            "contribution_share_pct": 0.34,
+                            "segment_status": "inactive"
+                        },
+                        {
+                            "segment": "17f51e7198701186712e53a39c564617",
+                            "gmv_actual": 0.0,
+                            "gmv_baseline": 452.5,
+                            "gmv_change": -452.5,
+                            "gmv_change_pct": -100.0,
+                            "contribution_share_pct": 0.31,
+                            "segment_status": "inactive"
+                        },
+                        {
+                            "segment": "54219883e72aad869adfb2a54b7bfa0f",
+                            "gmv_actual": 0.0,
+                            "gmv_baseline": 337.5,
+                            "gmv_change": -337.5,
+                            "gmv_change_pct": -100.0,
+                            "contribution_share_pct": 0.23,
+                            "segment_status": "inactive"
+                        },
+                        {
+                            "segment": "83b08de96980757220871b31bf6cffca",
+                            "gmv_actual": 0.0,
+                            "gmv_baseline": 259.5,
+                            "gmv_change": -259.5,
+                            "gmv_change_pct": -100.0,
+                            "contribution_share_pct": 0.18,
+                            "segment_status": "inactive"
+                        }
+                    ]
+                },
+                "reconciliation": {
+                    "passed": true,
+                    "checks": {
+                        "actual_gmv": true,
+                        "baseline_gmv": true,
+                        "gmv_change": true
+                    },
+                    "segment_actual_gmv": 149916.58,
+                    "segment_baseline_gmv": 22665.870000000003,
+                    "segment_gmv_change": 127250.71,
+                    "expected_gmv_change": 127250.70999999999,
+                    "reconciliation_error": -1.4551915228366852e-11
+                }
+            }
+        },
+        "cancellation_analysis": {
+            "status": "success",
+            "analysis_date": "2017-11-24",
+            "historical_demo": true,
+            "baseline_dates": [
+                "2017-10-27",
+                "2017-11-03",
+                "2017-11-10",
+                "2017-11-17"
+            ],
+            "actual_total_orders": 1176.0,
+            "actual_cancelled_orders": 0.0,
+            "baseline_average_daily_orders": 159.5,
+            "baseline_average_daily_cancellations": 0.5,
+            "cancellation_comparison": {
+                "actual": 0.0,
+                "baseline": 0.31347962382445144,
+                "absolute_change": -0.31347962382445144,
+                "change_pct": -100.0,
+                "percentage_point_change": -0.31347962382445144,
+                "direction": "decrease"
+            },
+            "decomposition": {
+                "passed": true,
+                "actual_rate": 0.0,
+                "baseline_rate": 0.31347962382445144,
+                "total_change_pp": -0.31347962382445144,
+                "rate_effect_pp": -0.32680783912311007,
+                "mix_effect_pp": 0.01332821529865864,
+                "explained_change_pp": -0.31347962382445144,
+                "reconciliation_error": 0.0
+            },
+            "dominant_driver": "regional_rate_effect",
+            "regional_summary": {
+                "total_regions": 26,
+                "increasing_regions": 0,
+                "decreasing_regions": 1,
+                "low_sample_regions": 23,
+                "top_increasing_drivers": [],
+                "top_decreasing_drivers": [
+                    {
+                        "region": "DF",
+                        "total_orders_actual": 28.0,
+                        "total_orders_baseline": 14.0,
+                        "cancelled_orders_actual": 0.0,
+                        "cancelled_orders_baseline": 2.0,
+                        "rate_actual": 0.0,
+                        "rate_baseline": 14.2857,
+                        "rate_change_pp": -14.2857,
+                        "rate_effect_pp": -0.3268,
+                        "mix_effect_pp": 0.0133,
+                        "total_contribution_pp": -0.3135,
+                        "low_sample_size": true
+                    }
+                ]
+            },
+            "limitations": [
+                "Historical retrospective analysis.",
+                "Cancellation reason codes are unavailable.",
+                "Regional attribution does not establish causality.",
+                "Small samples may produce unstable rates.",
+                "Regional baseline counts cover the full baseline period.",
+                "Absent-period rates are imputed only for decomposition.",
+                "The dominant driver is based on absolute net effect."
+            ]
+        }
+    },
+    "execution_time_ms": 758.58
+}

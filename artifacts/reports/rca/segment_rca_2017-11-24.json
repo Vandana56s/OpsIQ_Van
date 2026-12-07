@@ -1,0 +1,461 @@
+{
+    "status": "success",
+    "analysis_date": "2017-11-24",
+    "historical_demo": true,
+    "currency": "BRL",
+    "baseline_method": "previous_same_weekdays",
+    "baseline_dates": [
+        "2017-10-27",
+        "2017-11-03",
+        "2017-11-10",
+        "2017-11-17"
+    ],
+    "actual_metrics": {
+        "days": 1,
+        "total_orders": 1176.0,
+        "delivered_orders": 1147.0,
+        "cancelled_orders": 0.0,
+        "eligible_delivered_orders": 1147.0,
+        "gmv": 149916.58,
+        "average_order_value": 130.70320836965996,
+        "cancellation_rate": 0.0,
+        "delivery_rate": 97.53401360544218
+    },
+    "baseline_metrics": {
+        "days": 4,
+        "total_orders": 159.5,
+        "delivered_orders": 153.0,
+        "cancelled_orders": 0.5,
+        "eligible_delivered_orders": 153.0,
+        "gmv": 22665.870000000003,
+        "average_order_value": 148.1429411764706,
+        "cancellation_rate": 0.31347962382445144,
+        "delivery_rate": 95.92476489028213
+    },
+    "kpi_comparison": {
+        "total_orders": {
+            "actual": 1176.0,
+            "baseline": 159.5,
+            "absolute_change": 1016.5,
+            "change_pct": 637.3040752351097,
+            "percentage_point_change": null,
+            "direction": "increase"
+        },
+        "delivered_orders": {
+            "actual": 1147.0,
+            "baseline": 153.0,
+            "absolute_change": 994.0,
+            "change_pct": 649.6732026143791,
+            "percentage_point_change": null,
+            "direction": "increase"
+        },
+        "cancelled_orders": {
+            "actual": 0.0,
+            "baseline": 0.5,
+            "absolute_change": -0.5,
+            "change_pct": -100.0,
+            "percentage_point_change": null,
+            "direction": "decrease"
+        },
+        "eligible_delivered_orders": {
+            "actual": 1147.0,
+            "baseline": 153.0,
+            "absolute_change": 994.0,
+            "change_pct": 649.6732026143791,
+            "percentage_point_change": null,
+            "direction": "increase"
+        },
+        "gmv": {
+            "actual": 149916.58,
+            "baseline": 22665.870000000003,
+            "absolute_change": 127250.70999999999,
+            "change_pct": 561.4199234355442,
+            "percentage_point_change": null,
+            "direction": "increase"
+        },
+        "average_order_value": {
+            "actual": 130.70320836965996,
+            "baseline": 148.1429411764706,
+            "absolute_change": -17.43973280681064,
+            "change_pct": -11.772233403977115,
+            "percentage_point_change": null,
+            "direction": "decrease"
+        },
+        "cancellation_rate": {
+            "actual": 0.0,
+            "baseline": 0.31347962382445144,
+            "absolute_change": -0.31347962382445144,
+            "change_pct": -100.0,
+            "percentage_point_change": -0.31347962382445144,
+            "direction": "decrease"
+        },
+        "delivery_rate": {
+            "actual": 97.53401360544218,
+            "baseline": 95.92476489028213,
+            "absolute_change": 1.6092487151600494,
+            "change_pct": 1.677615490640705,
+            "percentage_point_change": 1.6092487151600494,
+            "direction": "increase"
+        }
+    },
+    "gmv_decomposition": {
+        "status": "success",
+        "method": "symmetric_two_factor",
+        "total_gmv_change": 127250.70999999999,
+        "volume_effect": 138586.53632442688,
+        "aov_effect": -11335.826324426915,
+        "explained_change": 127250.70999999996,
+        "reconciliation_error": 2.9103830456733704e-11,
+        "ranked_drivers": [
+            {
+                "driver": "delivered_order_volume",
+                "contribution": 138586.53632442688,
+                "absolute_contribution_share_pct": 92.43886894246889,
+                "direction": "positive"
+            },
+            {
+                "driver": "average_order_value",
+                "contribution": -11335.826324426915,
+                "absolute_contribution_share_pct": 7.5611310575311155,
+                "direction": "negative"
+            }
+        ]
+    },
+    "limitations": [
+        "Historical Olist dataset.",
+        "GMV excludes freight.",
+        "Delivery outcomes are retrospective.",
+        "Attribution does not establish causality.",
+        "Each dimension independently explains GMV change.",
+        "Contributions across dimensions must not be added.",
+        "Order counts across categories and sellers may overlap.",
+        "Newly active means absent from the selected baseline.",
+        "Segment attribution does not establish causal effects."
+    ],
+    "segment_analysis": {
+        "category": {
+            "summary": {
+                "total_segments": 57,
+                "positive_segments": 45,
+                "negative_segments": 12,
+                "stable_segments": 0,
+                "newly_active_segments": 7,
+                "inactive_segments": 11,
+                "total_positive_movement": 129141.93,
+                "total_negative_movement": -1891.22,
+                "net_gmv_change": 127250.71,
+                "top_positive_drivers": [
+                    {
+                        "segment": "bed_bath_table",
+                        "gmv_actual": 17585.24,
+                        "gmv_baseline": 1512.94,
+                        "gmv_change": 16072.3,
+                        "gmv_change_pct": 1062.32,
+                        "contribution_share_pct": 12.27,
+                        "segment_status": "existing"
+                    },
+                    {
+                        "segment": "watches_gifts",
+                        "gmv_actual": 17667.02,
+                        "gmv_baseline": 2185.47,
+                        "gmv_change": 15481.55,
+                        "gmv_change_pct": 708.39,
+                        "contribution_share_pct": 11.81,
+                        "segment_status": "existing"
+                    },
+                    {
+                        "segment": "health_beauty",
+                        "gmv_actual": 11719.62,
+                        "gmv_baseline": 1481.15,
+                        "gmv_change": 10238.47,
+                        "gmv_change_pct": 691.25,
+                        "contribution_share_pct": 7.81,
+                        "segment_status": "existing"
+                    },
+                    {
+                        "segment": "furniture_decor",
+                        "gmv_actual": 11534.22,
+                        "gmv_baseline": 1611.46,
+                        "gmv_change": 9922.76,
+                        "gmv_change_pct": 615.76,
+                        "contribution_share_pct": 7.57,
+                        "segment_status": "existing"
+                    },
+                    {
+                        "segment": "computers_accessories",
+                        "gmv_actual": 10859.22,
+                        "gmv_baseline": 2213.05,
+                        "gmv_change": 8646.17,
+                        "gmv_change_pct": 390.69,
+                        "contribution_share_pct": 6.6,
+                        "segment_status": "existing"
+                    }
+                ],
+                "top_negative_drivers": [
+                    {
+                        "segment": "computers",
+                        "gmv_actual": 0.0,
+                        "gmv_baseline": 1053.5,
+                        "gmv_change": -1053.5,
+                        "gmv_change_pct": -100.0,
+                        "contribution_share_pct": 0.8,
+                        "segment_status": "inactive"
+                    },
+                    {
+                        "segment": "construction_tools_construction",
+                        "gmv_actual": 19.97,
+                        "gmv_baseline": 299.98,
+                        "gmv_change": -280.0,
+                        "gmv_change_pct": -93.34,
+                        "contribution_share_pct": 0.21,
+                        "segment_status": "existing"
+                    },
+                    {
+                        "segment": "furniture_bedroom",
+                        "gmv_actual": 0.0,
+                        "gmv_baseline": 178.5,
+                        "gmv_change": -178.5,
+                        "gmv_change_pct": -100.0,
+                        "contribution_share_pct": 0.14,
+                        "segment_status": "inactive"
+                    },
+                    {
+                        "segment": "industry_commerce_and_business",
+                        "gmv_actual": 0.0,
+                        "gmv_baseline": 175.0,
+                        "gmv_change": -175.0,
+                        "gmv_change_pct": -100.0,
+                        "contribution_share_pct": 0.13,
+                        "segment_status": "inactive"
+                    },
+                    {
+                        "segment": "air_conditioning",
+                        "gmv_actual": 0.0,
+                        "gmv_baseline": 57.5,
+                        "gmv_change": -57.5,
+                        "gmv_change_pct": -100.0,
+                        "contribution_share_pct": 0.04,
+                        "segment_status": "inactive"
+                    }
+                ]
+            },
+            "reconciliation": {
+                "passed": true,
+                "checks": {
+                    "actual_gmv": true,
+                    "baseline_gmv": true,
+                    "gmv_change": true
+                },
+                "segment_actual_gmv": 149916.58000000002,
+                "segment_baseline_gmv": 22665.87,
+                "segment_gmv_change": 127250.70999999999,
+                "expected_gmv_change": 127250.70999999999,
+                "reconciliation_error": 0.0
+            }
+        },
+        "region": {
+            "summary": {
+                "total_segments": 26,
+                "positive_segments": 25,
+                "negative_segments": 1,
+                "stable_segments": 0,
+                "newly_active_segments": 4,
+                "inactive_segments": 0,
+                "total_positive_movement": 127347.73,
+                "total_negative_movement": -97.02,
+                "net_gmv_change": 127250.71,
+                "top_positive_drivers": [
+                    {
+                        "segment": "SP",
+                        "gmv_actual": 48798.55,
+                        "gmv_baseline": 8320.09,
+                        "gmv_change": 40478.46,
+                        "gmv_change_pct": 486.51,
+                        "contribution_share_pct": 31.76,
+                        "segment_status": "existing"
+                    },
+                    {
+                        "segment": "RJ",
+                        "gmv_actual": 26600.57,
+                        "gmv_baseline": 3147.14,
+                        "gmv_change": 23453.43,
+                        "gmv_change_pct": 745.23,
+                        "contribution_share_pct": 18.4,
+                        "segment_status": "existing"
+                    },
+                    {
+                        "segment": "MG",
+                        "gmv_actual": 24442.49,
+                        "gmv_baseline": 2485.96,
+                        "gmv_change": 21956.53,
+                        "gmv_change_pct": 883.22,
+                        "contribution_share_pct": 17.23,
+                        "segment_status": "existing"
+                    },
+                    {
+                        "segment": "RS",
+                        "gmv_actual": 8843.78,
+                        "gmv_baseline": 2159.8,
+                        "gmv_change": 6683.98,
+                        "gmv_change_pct": 309.47,
+                        "contribution_share_pct": 5.24,
+                        "segment_status": "existing"
+                    },
+                    {
+                        "segment": "ES",
+                        "gmv_actual": 6089.86,
+                        "gmv_baseline": 190.4,
+                        "gmv_change": 5899.46,
+                        "gmv_change_pct": 3098.37,
+                        "contribution_share_pct": 4.63,
+                        "segment_status": "existing"
+                    }
+                ],
+                "top_negative_drivers": [
+                    {
+                        "segment": "PB",
+                        "gmv_actual": 174.98,
+                        "gmv_baseline": 272.0,
+                        "gmv_change": -97.02,
+                        "gmv_change_pct": -35.67,
+                        "contribution_share_pct": 0.08,
+                        "segment_status": "existing"
+                    }
+                ]
+            },
+            "reconciliation": {
+                "passed": true,
+                "checks": {
+                    "actual_gmv": true,
+                    "baseline_gmv": true,
+                    "gmv_change": true
+                },
+                "segment_actual_gmv": 149916.58,
+                "segment_baseline_gmv": 22665.87,
+                "segment_gmv_change": 127250.71000000002,
+                "expected_gmv_change": 127250.70999999999,
+                "reconciliation_error": -2.9103830456733704e-11
+            }
+        },
+        "seller": {
+            "summary": {
+                "total_segments": 508,
+                "positive_segments": 367,
+                "negative_segments": 140,
+                "stable_segments": 1,
+                "newly_active_segments": 207,
+                "inactive_segments": 130,
+                "total_positive_movement": 135706.22,
+                "total_negative_movement": -8455.51,
+                "net_gmv_change": 127250.71,
+                "top_positive_drivers": [
+                    {
+                        "segment": "f08a5b9dd6767129688d001acafc21e5",
+                        "gmv_actual": 5934.6,
+                        "gmv_baseline": 413.25,
+                        "gmv_change": 5521.35,
+                        "gmv_change_pct": 1336.08,
+                        "contribution_share_pct": 3.83,
+                        "segment_status": "existing"
+                    },
+                    {
+                        "segment": "7e93a43ef30c4f03f38b393420bc753a",
+                        "gmv_actual": 6079.97,
+                        "gmv_baseline": 619.99,
+                        "gmv_change": 5459.98,
+                        "gmv_change_pct": 880.66,
+                        "contribution_share_pct": 3.79,
+                        "segment_status": "existing"
+                    },
+                    {
+                        "segment": "1f50f920176fa81dab994f9023523100",
+                        "gmv_actual": 4459.0,
+                        "gmv_baseline": 194.68,
+                        "gmv_change": 4264.32,
+                        "gmv_change_pct": 2190.48,
+                        "contribution_share_pct": 2.96,
+                        "segment_status": "existing"
+                    },
+                    {
+                        "segment": "1025f0e2d44d7041d6cf58b6550e0bfa",
+                        "gmv_actual": 4442.6,
+                        "gmv_baseline": 243.6,
+                        "gmv_change": 4199.0,
+                        "gmv_change_pct": 1723.73,
+                        "contribution_share_pct": 2.91,
+                        "segment_status": "existing"
+                    },
+                    {
+                        "segment": "4a3ca9315b744ce9f8e9374361493884",
+                        "gmv_actual": 4383.45,
+                        "gmv_baseline": 525.31,
+                        "gmv_change": 3858.14,
+                        "gmv_change_pct": 734.45,
+                        "contribution_share_pct": 2.68,
+                        "segment_status": "existing"
+                    }
+                ],
+                "top_negative_drivers": [
+                    {
+                        "segment": "8ec76bb0965af3f007692b26fa9d6623",
+                        "gmv_actual": 0.0,
+                        "gmv_baseline": 499.75,
+                        "gmv_change": -499.75,
+                        "gmv_change_pct": -100.0,
+                        "contribution_share_pct": 0.35,
+                        "segment_status": "inactive"
+                    },
+                    {
+                        "segment": "7c67e1448b00f6e969d365cea6b010ab",
+                        "gmv_actual": 0.0,
+                        "gmv_baseline": 489.18,
+                        "gmv_change": -489.18,
+                        "gmv_change_pct": -100.0,
+                        "contribution_share_pct": 0.34,
+                        "segment_status": "inactive"
+                    },
+                    {
+                        "segment": "17f51e7198701186712e53a39c564617",
+                        "gmv_actual": 0.0,
+                        "gmv_baseline": 452.5,
+                        "gmv_change": -452.5,
+                        "gmv_change_pct": -100.0,
+                        "contribution_share_pct": 0.31,
+                        "segment_status": "inactive"
+                    },
+                    {
+                        "segment": "54219883e72aad869adfb2a54b7bfa0f",
+                        "gmv_actual": 0.0,
+                        "gmv_baseline": 337.5,
+                        "gmv_change": -337.5,
+                        "gmv_change_pct": -100.0,
+                        "contribution_share_pct": 0.23,
+                        "segment_status": "inactive"
+                    },
+                    {
+                        "segment": "83b08de96980757220871b31bf6cffca",
+                        "gmv_actual": 0.0,
+                        "gmv_baseline": 259.5,
+                        "gmv_change": -259.5,
+                        "gmv_change_pct": -100.0,
+                        "contribution_share_pct": 0.18,
+                        "segment_status": "inactive"
+                    }
+                ]
+            },
+            "reconciliation": {
+                "passed": true,
+                "checks": {
+                    "actual_gmv": true,
+                    "baseline_gmv": true,
+                    "gmv_change": true
+                },
+                "segment_actual_gmv": 149916.58,
+                "segment_baseline_gmv": 22665.870000000003,
+                "segment_gmv_change": 127250.71,
+                "expected_gmv_change": 127250.70999999999,
+                "reconciliation_error": -1.4551915228366852e-11
+            }
+        }
+    }
+}

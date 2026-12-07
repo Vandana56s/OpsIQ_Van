@@ -1,0 +1,33 @@
+{
+    "model_name": "ensemble_xgboost_s50",
+    "specification": {
+        "type": "ensemble",
+        "seasonal": {
+            "type": "seasonal_average",
+            "weeks": 2
+        },
+        "ml": {
+            "type": "ml",
+            "model": "xgboost",
+            "params": {
+                "learning_rate": 0.03,
+                "max_depth": 3,
+                "n_estimators": 200,
+                "reg_lambda": 10.0
+            }
+        },
+        "weight": 0.5
+    },
+    "selection_metric": "mean_validation_mae",
+    "validation_metrics": {
+        "mae": 40.22045720418294,
+        "rmse": 51.491052687781966,
+        "mape": 23.074262935028415,
+        "wape": 19.528700398460106,
+        "bias": 5.2183114793565535,
+        "std_mae": 5.236185316077881
+    },
+    "candidate_count": 21,
+    "validation_folds": 3,
+    "final_test_evaluated": false
+}

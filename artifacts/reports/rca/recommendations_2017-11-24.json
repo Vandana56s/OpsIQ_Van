@@ -1,0 +1,115 @@
+{
+    "status": "success",
+    "analysis_date": "2017-11-24",
+    "historical_demo": true,
+    "baseline_dates": [
+        "2017-10-27",
+        "2017-11-03",
+        "2017-11-10",
+        "2017-11-17"
+    ],
+    "recommendation_count": 4,
+    "priority_summary": {
+        "high": 0,
+        "medium": 3,
+        "low": 0,
+        "informational": 1
+    },
+    "recommendations": [
+        {
+            "rule_id": "AOV_001",
+            "category": "average_order_value",
+            "priority": "medium",
+            "title": "Average order value decline",
+            "recommended_action": "Review category mix, product prices and available promotion records to investigate lower basket value.",
+            "evidence": {
+                "actual_aov": 130.70320836965996,
+                "baseline_aov": 148.1429411764706,
+                "change_pct": -11.772233403977115
+            },
+            "suggested_owner": "Commercial Analytics",
+            "limitation": "Promotion and discount records are unavailable.",
+            "source": "deterministic_business_rule",
+            "requires_human_review": true
+        },
+        {
+            "rule_id": "DEMAND_001",
+            "category": "demand",
+            "priority": "medium",
+            "title": "Demand surge",
+            "recommended_action": "Review seller capacity, inventory availability and fulfilment readiness for similar future demand events.",
+            "evidence": {
+                "actual_orders": 1176.0,
+                "baseline_orders": 159.5,
+                "change_pct": 637.3040752351097
+            },
+            "suggested_owner": "Supply and Operations",
+            "limitation": "Inventory and seller capacity data are unavailable.",
+            "source": "deterministic_business_rule",
+            "requires_human_review": true
+        },
+        {
+            "rule_id": "GMV_001",
+            "category": "gmv",
+            "priority": "medium",
+            "title": "Material GMV increase",
+            "recommended_action": "Review positive category and regional contributors and assess whether additional capacity is required.",
+            "evidence": {
+                "gmv_change_pct": 561.4199234355442,
+                "known_event": true,
+                "gmv_decomposition": {
+                    "status": "success",
+                    "method": "symmetric_two_factor",
+                    "total_gmv_change": 127250.70999999999,
+                    "volume_effect": 138586.53632442688,
+                    "aov_effect": -11335.826324426915,
+                    "explained_change": 127250.70999999996,
+                    "reconciliation_error": 2.9103830456733704e-11,
+                    "ranked_drivers": [
+                        {
+                            "driver": "delivered_order_volume",
+                            "contribution": 138586.53632442688,
+                            "absolute_contribution_share_pct": 92.43886894246889,
+                            "direction": "positive"
+                        },
+                        {
+                            "driver": "average_order_value",
+                            "contribution": -11335.826324426915,
+                            "absolute_contribution_share_pct": 7.5611310575311155,
+                            "direction": "negative"
+                        }
+                    ]
+                }
+            },
+            "suggested_owner": "Business Operations",
+            "limitation": "Historical GMV growth may not represent sustainable demand.",
+            "source": "deterministic_business_rule",
+            "requires_human_review": true
+        },
+        {
+            "rule_id": "EVENT_001",
+            "category": "commercial_event",
+            "priority": "informational",
+            "title": "Known calendar event identified",
+            "recommended_action": "Include the calendar event in business reviews and compare performance with similar events when data is available.",
+            "evidence": {
+                "events": [
+                    "Black Friday"
+                ],
+                "analysis_date": "2017-11-24",
+                "gmv_change_pct": 561.4199234355442
+            },
+            "suggested_owner": "Business Planning",
+            "limitation": "Calendar coincidence does not confirm promotional participation or causal impact.",
+            "source": "deterministic_business_rule",
+            "requires_human_review": true
+        }
+    ],
+    "limitations": [
+        "Historical Olist dataset.",
+        "Rules use demonstration business thresholds.",
+        "Recommendations require human review.",
+        "Recommendations are not causal conclusions.",
+        "No business actions are executed automatically."
+    ]
+}

@@ -1,0 +1,5 @@
+metric,total_observations,scored_observations,unscored_observations,anomaly_count,spikes,drops,critical_anomalies,anomaly_rate_pct
+total_orders,567,539,28,36,26,10,8,6.68
+gmv,567,539,28,27,24,3,11,5.01
+cancellation_rate,567,528,39,35,35,0,12,6.63
+average_order_value,567,539,28,26,21,5,6,4.82

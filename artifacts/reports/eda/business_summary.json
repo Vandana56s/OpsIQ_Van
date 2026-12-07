@@ -1,0 +1,60 @@
+{
+    "generated_at": "2026-12-07T15:00:57.869411+00:00",
+    "currency": "BRL",
+    "data_source": "Olist historical dataset",
+    "business_kpis": {
+        "total_orders": 99441,
+        "delivered_orders": 96478,
+        "cancelled_orders": 625,
+        "total_gmv": 13221498.11,
+        "average_order_value": 137.04,
+        "cancellation_rate": 0.63,
+        "average_delivery_days": 12.56,
+        "late_delivery_rate": 6.77,
+        "average_review_score": 4.09
+    },
+    "top_categories": [
+        {
+            "category": "health_beauty",
+            "gmv": 1233131.72
+        },
+        {
+            "category": "watches_gifts",
+            "gmv": 1166176.98
+        },
+        {
+            "category": "bed_bath_table",
+            "gmv": 1023434.76
+        },
+        {
+            "category": "sports_leisure",
+            "gmv": 954852.55
+        },
+        {
+            "category": "computers_accessories",
+            "gmv": 888724.61
+        }
+    ],
+    "top_regions": [
+        {
+            "customer_state": "SP",
+            "gmv": 5067633.16
+        },
+        {
+            "customer_state": "RJ",
+            "gmv": 1759651.13
+        },
+        {
+            "customer_state": "MG",
+            "gmv": 1552481.83
+        },
+        {
+            "customer_state": "RS",
+            "gmv": 728897.47
+        },
+        {
+            "customer_state": "PR",
+            "gmv": 666063.51
+        }
+    ]
+}

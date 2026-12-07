@@ -1,0 +1,130 @@
+{
+    "status": "success",
+    "analysis_date": "2017-11-24",
+    "historical_demo": true,
+    "currency": "BRL",
+    "baseline_method": "previous_same_weekdays",
+    "baseline_dates": [
+        "2017-10-27",
+        "2017-11-03",
+        "2017-11-10",
+        "2017-11-17"
+    ],
+    "actual_metrics": {
+        "days": 1,
+        "total_orders": 1176.0,
+        "delivered_orders": 1147.0,
+        "cancelled_orders": 0.0,
+        "eligible_delivered_orders": 1147.0,
+        "gmv": 149916.58,
+        "average_order_value": 130.70320836965996,
+        "cancellation_rate": 0.0,
+        "delivery_rate": 97.53401360544218
+    },
+    "baseline_metrics": {
+        "days": 4,
+        "total_orders": 159.5,
+        "delivered_orders": 153.0,
+        "cancelled_orders": 0.5,
+        "eligible_delivered_orders": 153.0,
+        "gmv": 22665.870000000003,
+        "average_order_value": 148.1429411764706,
+        "cancellation_rate": 0.31347962382445144,
+        "delivery_rate": 95.92476489028213
+    },
+    "kpi_comparison": {
+        "total_orders": {
+            "actual": 1176.0,
+            "baseline": 159.5,
+            "absolute_change": 1016.5,
+            "change_pct": 637.3040752351097,
+            "percentage_point_change": null,
+            "direction": "increase"
+        },
+        "delivered_orders": {
+            "actual": 1147.0,
+            "baseline": 153.0,
+            "absolute_change": 994.0,
+            "change_pct": 649.6732026143791,
+            "percentage_point_change": null,
+            "direction": "increase"
+        },
+        "cancelled_orders": {
+            "actual": 0.0,
+            "baseline": 0.5,
+            "absolute_change": -0.5,
+            "change_pct": -100.0,
+            "percentage_point_change": null,
+            "direction": "decrease"
+        },
+        "eligible_delivered_orders": {
+            "actual": 1147.0,
+            "baseline": 153.0,
+            "absolute_change": 994.0,
+            "change_pct": 649.6732026143791,
+            "percentage_point_change": null,
+            "direction": "increase"
+        },
+        "gmv": {
+            "actual": 149916.58,
+            "baseline": 22665.870000000003,
+            "absolute_change": 127250.70999999999,
+            "change_pct": 561.4199234355442,
+            "percentage_point_change": null,
+            "direction": "increase"
+        },
+        "average_order_value": {
+            "actual": 130.70320836965996,
+            "baseline": 148.1429411764706,
+            "absolute_change": -17.43973280681064,
+            "change_pct": -11.772233403977115,
+            "percentage_point_change": null,
+            "direction": "decrease"
+        },
+        "cancellation_rate": {
+            "actual": 0.0,
+            "baseline": 0.31347962382445144,
+            "absolute_change": -0.31347962382445144,
+            "change_pct": -100.0,
+            "percentage_point_change": -0.31347962382445144,
+            "direction": "decrease"
+        },
+        "delivery_rate": {
+            "actual": 97.53401360544218,
+            "baseline": 95.92476489028213,
+            "absolute_change": 1.6092487151600494,
+            "change_pct": 1.677615490640705,
+            "percentage_point_change": 1.6092487151600494,
+            "direction": "increase"
+        }
+    },
+    "gmv_decomposition": {
+        "status": "success",
+        "method": "symmetric_two_factor",
+        "total_gmv_change": 127250.70999999999,
+        "volume_effect": 138586.53632442688,
+        "aov_effect": -11335.826324426915,
+        "explained_change": 127250.70999999996,
+        "reconciliation_error": 2.9103830456733704e-11,
+        "ranked_drivers": [
+            {
+                "driver": "delivered_order_volume",
+                "contribution": 138586.53632442688,
+                "absolute_contribution_share_pct": 92.43886894246889,
+                "direction": "positive"
+            },
+            {
+                "driver": "average_order_value",
+                "contribution": -11335.826324426915,
+                "absolute_contribution_share_pct": 7.5611310575311155,
+                "direction": "negative"
+            }
+        ]
+    },
+    "limitations": [
+        "Historical Olist dataset.",
+        "GMV excludes freight.",
+        "Delivery outcomes are retrospective.",
+        "Attribution does not establish causality."
+    ]
+}

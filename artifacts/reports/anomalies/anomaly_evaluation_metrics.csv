@@ -1,0 +1,5 @@
+method,true_positives,false_positives,false_negatives,true_negatives,precision,recall,f1_score,false_positive_rate
+statistical,49,0,11,60,1.0,0.8166666666666667,0.8990825688073395,0.0
+union,49,0,11,60,1.0,0.8166666666666667,0.8990825688073395,0.0
+isolation_forest,36,0,24,60,1.0,0.6,0.75,0.0
+intersection,36,0,24,60,1.0,0.6,0.75,0.0

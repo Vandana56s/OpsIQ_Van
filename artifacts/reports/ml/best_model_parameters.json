@@ -1,0 +1,28 @@
+{
+    "ridge": {
+        "params": {
+            "alpha": 100.0
+        },
+        "validation_mae": 42.79036629013848,
+        "validation_wape": 20.735437235178022
+    },
+    "random_forest": {
+        "params": {
+            "max_depth": 4,
+            "min_samples_leaf": 3,
+            "n_estimators": 200
+        },
+        "validation_mae": 43.43109636689843,
+        "validation_wape": 21.253117812658363
+    },
+    "xgboost": {
+        "params": {
+            "learning_rate": 0.03,
+            "max_depth": 3,
+            "n_estimators": 200,
+            "reg_lambda": 10.0
+        },
+        "validation_mae": 44.36510128445096,
+        "validation_wape": 21.833846704319722
+    }
+}
