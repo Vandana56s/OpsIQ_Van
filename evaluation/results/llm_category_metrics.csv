@@ -1,0 +1,7 @@
+category,total_cases,passed_cases,failed_cases,pass_rate_pct
+business_interpretation,2,1,1,50.0
+hallucination_resistance,2,2,0,100.0
+instruction_following,2,2,0,100.0
+numerical_reasoning,2,2,0,100.0
+sql_generation,2,2,0,100.0
+structured_output,2,2,0,100.0

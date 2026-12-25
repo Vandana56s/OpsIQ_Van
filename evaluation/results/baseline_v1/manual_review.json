@@ -1,0 +1,31 @@
+
+{
+    "model": "qwen2.5:3b",
+    "benchmark_version": "baseline_v1",
+    "automated_pass_rate_pct": 91.67,
+    "manual_reviews": [
+        {
+            "question_id": "BUS_001",
+            "automated_pass": true,
+            "numerical_correctness": true,
+            "direction_correctness": true,
+            "unsupported_claims_detected": false,
+            "grounding_pass": true,
+            "review_status": "passed"
+        },
+        {
+            "question_id": "BUS_002",
+            "automated_pass": false,
+            "semantic_correctness": true,
+            "format_compliance": false,
+            "failure_type": "output_format_violation",
+            "expected": "delivered_order_volume",
+            "review_status": "semantically_correct_but_noncompliant"
+        }
+    ],
+    "conclusion": {
+        "retain_model": true,
+        "improvement_area": "structured_output_and_format_compliance",
+        "general_accuracy_established": false
+    }
+}
