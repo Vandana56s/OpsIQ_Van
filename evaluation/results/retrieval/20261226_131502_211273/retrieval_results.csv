@@ -1,0 +1,577 @@
+question_id,question,supported,top_k,threshold,retrieved_count,rejected,search_latency_ms,top_score,retrieved_sections,precision_at_k,recall_at_k,hit_rate,reciprocal_rank,ndcg_at_k,relevant_retrieved
+RET_001,How is gross merchandise value calculated?,True,1,0.0,1,False,227.59854100149823,0.5340644717216492,Gross Merchandise Value (GMV),1.0,1.0,1.0,1.0,1.0,1.0
+RET_001,How is gross merchandise value calculated?,True,1,0.2,1,False,227.59854100149823,0.5340644717216492,Gross Merchandise Value (GMV),1.0,1.0,1.0,1.0,1.0,1.0
+RET_001,How is gross merchandise value calculated?,True,1,0.3,1,False,227.59854100149823,0.5340644717216492,Gross Merchandise Value (GMV),1.0,1.0,1.0,1.0,1.0,1.0
+RET_001,How is gross merchandise value calculated?,True,1,0.4,1,False,227.59854100149823,0.5340644717216492,Gross Merchandise Value (GMV),1.0,1.0,1.0,1.0,1.0,1.0
+RET_001,How is gross merchandise value calculated?,True,1,0.5,1,False,227.59854100149823,0.5340644717216492,Gross Merchandise Value (GMV),1.0,1.0,1.0,1.0,1.0,1.0
+RET_001,How is gross merchandise value calculated?,True,1,0.6,0,True,227.59854100149823,0.5340644717216492,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_001,How is gross merchandise value calculated?,True,3,0.0,3,False,227.59854100149823,0.5340644717216492,Gross Merchandise Value (GMV) | Average Order Value (AOV) | Analytical Reconciliation,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_001,How is gross merchandise value calculated?,True,3,0.2,3,False,227.59854100149823,0.5340644717216492,Gross Merchandise Value (GMV) | Average Order Value (AOV) | Analytical Reconciliation,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_001,How is gross merchandise value calculated?,True,3,0.3,3,False,227.59854100149823,0.5340644717216492,Gross Merchandise Value (GMV) | Average Order Value (AOV) | Analytical Reconciliation,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_001,How is gross merchandise value calculated?,True,3,0.4,1,False,227.59854100149823,0.5340644717216492,Gross Merchandise Value (GMV),0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_001,How is gross merchandise value calculated?,True,3,0.5,1,False,227.59854100149823,0.5340644717216492,Gross Merchandise Value (GMV),0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_001,How is gross merchandise value calculated?,True,3,0.6,0,True,227.59854100149823,0.5340644717216492,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_001,How is gross merchandise value calculated?,True,5,0.0,5,False,227.59854100149823,0.5340644717216492,Gross Merchandise Value (GMV) | Average Order Value (AOV) | Analytical Reconciliation | Segment Analysis | analytics.category_performance,0.2,1.0,1.0,1.0,1.0,1.0
+RET_001,How is gross merchandise value calculated?,True,5,0.2,5,False,227.59854100149823,0.5340644717216492,Gross Merchandise Value (GMV) | Average Order Value (AOV) | Analytical Reconciliation | Segment Analysis | analytics.category_performance,0.2,1.0,1.0,1.0,1.0,1.0
+RET_001,How is gross merchandise value calculated?,True,5,0.3,5,False,227.59854100149823,0.5340644717216492,Gross Merchandise Value (GMV) | Average Order Value (AOV) | Analytical Reconciliation | Segment Analysis | analytics.category_performance,0.2,1.0,1.0,1.0,1.0,1.0
+RET_001,How is gross merchandise value calculated?,True,5,0.4,1,False,227.59854100149823,0.5340644717216492,Gross Merchandise Value (GMV),0.2,1.0,1.0,1.0,1.0,1.0
+RET_001,How is gross merchandise value calculated?,True,5,0.5,1,False,227.59854100149823,0.5340644717216492,Gross Merchandise Value (GMV),0.2,1.0,1.0,1.0,1.0,1.0
+RET_001,How is gross merchandise value calculated?,True,5,0.6,0,True,227.59854100149823,0.5340644717216492,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_001,How is gross merchandise value calculated?,True,10,0.0,10,False,227.59854100149823,0.5340644717216492,Gross Merchandise Value (GMV) | Average Order Value (AOV) | Analytical Reconciliation | Segment Analysis | analytics.category_performance | Numerical Reliability | analytics.seller_performance | analytics.customer_metrics | Objective | Percentage Change,0.1,1.0,1.0,1.0,1.0,1.0
+RET_001,How is gross merchandise value calculated?,True,10,0.2,10,False,227.59854100149823,0.5340644717216492,Gross Merchandise Value (GMV) | Average Order Value (AOV) | Analytical Reconciliation | Segment Analysis | analytics.category_performance | Numerical Reliability | analytics.seller_performance | analytics.customer_metrics | Objective | Percentage Change,0.1,1.0,1.0,1.0,1.0,1.0
+RET_001,How is gross merchandise value calculated?,True,10,0.3,5,False,227.59854100149823,0.5340644717216492,Gross Merchandise Value (GMV) | Average Order Value (AOV) | Analytical Reconciliation | Segment Analysis | analytics.category_performance,0.1,1.0,1.0,1.0,1.0,1.0
+RET_001,How is gross merchandise value calculated?,True,10,0.4,1,False,227.59854100149823,0.5340644717216492,Gross Merchandise Value (GMV),0.1,1.0,1.0,1.0,1.0,1.0
+RET_001,How is gross merchandise value calculated?,True,10,0.5,1,False,227.59854100149823,0.5340644717216492,Gross Merchandise Value (GMV),0.1,1.0,1.0,1.0,1.0,1.0
+RET_001,How is gross merchandise value calculated?,True,10,0.6,0,True,227.59854100149823,0.5340644717216492,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_002,How do we calculate average basket value?,True,1,0.0,1,False,3.0539169965777546,0.420531690120697,Average Order Value (AOV),1.0,1.0,1.0,1.0,1.0,1.0
+RET_002,How do we calculate average basket value?,True,1,0.2,1,False,3.0539169965777546,0.420531690120697,Average Order Value (AOV),1.0,1.0,1.0,1.0,1.0,1.0
+RET_002,How do we calculate average basket value?,True,1,0.3,1,False,3.0539169965777546,0.420531690120697,Average Order Value (AOV),1.0,1.0,1.0,1.0,1.0,1.0
+RET_002,How do we calculate average basket value?,True,1,0.4,1,False,3.0539169965777546,0.420531690120697,Average Order Value (AOV),1.0,1.0,1.0,1.0,1.0,1.0
+RET_002,How do we calculate average basket value?,True,1,0.5,0,True,3.0539169965777546,0.420531690120697,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_002,How do we calculate average basket value?,True,1,0.6,0,True,3.0539169965777546,0.420531690120697,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_002,How do we calculate average basket value?,True,3,0.0,3,False,3.0539169965777546,0.420531690120697,Average Order Value (AOV) | Average Order Value | Percentage Point Change,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_002,How do we calculate average basket value?,True,3,0.2,3,False,3.0539169965777546,0.420531690120697,Average Order Value (AOV) | Average Order Value | Percentage Point Change,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_002,How do we calculate average basket value?,True,3,0.3,3,False,3.0539169965777546,0.420531690120697,Average Order Value (AOV) | Average Order Value | Percentage Point Change,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_002,How do we calculate average basket value?,True,3,0.4,1,False,3.0539169965777546,0.420531690120697,Average Order Value (AOV),0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_002,How do we calculate average basket value?,True,3,0.5,0,True,3.0539169965777546,0.420531690120697,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_002,How do we calculate average basket value?,True,3,0.6,0,True,3.0539169965777546,0.420531690120697,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_002,How do we calculate average basket value?,True,5,0.0,5,False,3.0539169965777546,0.420531690120697,Average Order Value (AOV) | Average Order Value | Percentage Point Change | analytics.daily_demand | analytics.order_summary,0.2,1.0,1.0,1.0,1.0,1.0
+RET_002,How do we calculate average basket value?,True,5,0.2,5,False,3.0539169965777546,0.420531690120697,Average Order Value (AOV) | Average Order Value | Percentage Point Change | analytics.daily_demand | analytics.order_summary,0.2,1.0,1.0,1.0,1.0,1.0
+RET_002,How do we calculate average basket value?,True,5,0.3,4,False,3.0539169965777546,0.420531690120697,Average Order Value (AOV) | Average Order Value | Percentage Point Change | analytics.daily_demand,0.2,1.0,1.0,1.0,1.0,1.0
+RET_002,How do we calculate average basket value?,True,5,0.4,1,False,3.0539169965777546,0.420531690120697,Average Order Value (AOV),0.2,1.0,1.0,1.0,1.0,1.0
+RET_002,How do we calculate average basket value?,True,5,0.5,0,True,3.0539169965777546,0.420531690120697,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_002,How do we calculate average basket value?,True,5,0.6,0,True,3.0539169965777546,0.420531690120697,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_002,How do we calculate average basket value?,True,10,0.0,10,False,3.0539169965777546,0.420531690120697,Average Order Value (AOV) | Average Order Value | Percentage Point Change | analytics.daily_demand | analytics.order_summary | analytics.customer_metrics | analytics.seller_performance | Gross Merchandise Value (GMV) | analytics.monthly_kpis | Numerical Reliability,0.1,1.0,1.0,1.0,1.0,1.0
+RET_002,How do we calculate average basket value?,True,10,0.2,10,False,3.0539169965777546,0.420531690120697,Average Order Value (AOV) | Average Order Value | Percentage Point Change | analytics.daily_demand | analytics.order_summary | analytics.customer_metrics | analytics.seller_performance | Gross Merchandise Value (GMV) | analytics.monthly_kpis | Numerical Reliability,0.1,1.0,1.0,1.0,1.0,1.0
+RET_002,How do we calculate average basket value?,True,10,0.3,4,False,3.0539169965777546,0.420531690120697,Average Order Value (AOV) | Average Order Value | Percentage Point Change | analytics.daily_demand,0.1,1.0,1.0,1.0,1.0,1.0
+RET_002,How do we calculate average basket value?,True,10,0.4,1,False,3.0539169965777546,0.420531690120697,Average Order Value (AOV),0.1,1.0,1.0,1.0,1.0,1.0
+RET_002,How do we calculate average basket value?,True,10,0.5,0,True,3.0539169965777546,0.420531690120697,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_002,How do we calculate average basket value?,True,10,0.6,0,True,3.0539169965777546,0.420531690120697,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_003,What proportion of placed orders were cancelled?,True,1,0.0,1,False,2.984042002935894,0.4894450008869171,Cancellation Rate,1.0,1.0,1.0,1.0,1.0,1.0
+RET_003,What proportion of placed orders were cancelled?,True,1,0.2,1,False,2.984042002935894,0.4894450008869171,Cancellation Rate,1.0,1.0,1.0,1.0,1.0,1.0
+RET_003,What proportion of placed orders were cancelled?,True,1,0.3,1,False,2.984042002935894,0.4894450008869171,Cancellation Rate,1.0,1.0,1.0,1.0,1.0,1.0
+RET_003,What proportion of placed orders were cancelled?,True,1,0.4,1,False,2.984042002935894,0.4894450008869171,Cancellation Rate,1.0,1.0,1.0,1.0,1.0,1.0
+RET_003,What proportion of placed orders were cancelled?,True,1,0.5,0,True,2.984042002935894,0.4894450008869171,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_003,What proportion of placed orders were cancelled?,True,1,0.6,0,True,2.984042002935894,0.4894450008869171,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_003,What proportion of placed orders were cancelled?,True,3,0.0,3,False,2.984042002935894,0.4894450008869171,Cancellation Rate | Cancellation Rate Decomposition | Missing Delivery Dates,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_003,What proportion of placed orders were cancelled?,True,3,0.2,3,False,2.984042002935894,0.4894450008869171,Cancellation Rate | Cancellation Rate Decomposition | Missing Delivery Dates,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_003,What proportion of placed orders were cancelled?,True,3,0.3,3,False,2.984042002935894,0.4894450008869171,Cancellation Rate | Cancellation Rate Decomposition | Missing Delivery Dates,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_003,What proportion of placed orders were cancelled?,True,3,0.4,2,False,2.984042002935894,0.4894450008869171,Cancellation Rate | Cancellation Rate Decomposition,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_003,What proportion of placed orders were cancelled?,True,3,0.5,0,True,2.984042002935894,0.4894450008869171,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_003,What proportion of placed orders were cancelled?,True,3,0.6,0,True,2.984042002935894,0.4894450008869171,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_003,What proportion of placed orders were cancelled?,True,5,0.0,5,False,2.984042002935894,0.4894450008869171,Cancellation Rate | Cancellation Rate Decomposition | Missing Delivery Dates | GMV Decline | Cancellation Escalation,0.2,1.0,1.0,1.0,1.0,1.0
+RET_003,What proportion of placed orders were cancelled?,True,5,0.2,5,False,2.984042002935894,0.4894450008869171,Cancellation Rate | Cancellation Rate Decomposition | Missing Delivery Dates | GMV Decline | Cancellation Escalation,0.2,1.0,1.0,1.0,1.0,1.0
+RET_003,What proportion of placed orders were cancelled?,True,5,0.3,5,False,2.984042002935894,0.4894450008869171,Cancellation Rate | Cancellation Rate Decomposition | Missing Delivery Dates | GMV Decline | Cancellation Escalation,0.2,1.0,1.0,1.0,1.0,1.0
+RET_003,What proportion of placed orders were cancelled?,True,5,0.4,2,False,2.984042002935894,0.4894450008869171,Cancellation Rate | Cancellation Rate Decomposition,0.2,1.0,1.0,1.0,1.0,1.0
+RET_003,What proportion of placed orders were cancelled?,True,5,0.5,0,True,2.984042002935894,0.4894450008869171,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_003,What proportion of placed orders were cancelled?,True,5,0.6,0,True,2.984042002935894,0.4894450008869171,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_003,What proportion of placed orders were cancelled?,True,10,0.0,10,False,2.984042002935894,0.4894450008869171,Cancellation Rate | Cancellation Rate Decomposition | Missing Delivery Dates | GMV Decline | Cancellation Escalation | Average Order Value | Delivery Rate | Average Order Value (AOV) | Cancellation Rate Reliability | Forecasting Objective,0.1,1.0,1.0,1.0,1.0,1.0
+RET_003,What proportion of placed orders were cancelled?,True,10,0.2,10,False,2.984042002935894,0.4894450008869171,Cancellation Rate | Cancellation Rate Decomposition | Missing Delivery Dates | GMV Decline | Cancellation Escalation | Average Order Value | Delivery Rate | Average Order Value (AOV) | Cancellation Rate Reliability | Forecasting Objective,0.1,1.0,1.0,1.0,1.0,1.0
+RET_003,What proportion of placed orders were cancelled?,True,10,0.3,7,False,2.984042002935894,0.4894450008869171,Cancellation Rate | Cancellation Rate Decomposition | Missing Delivery Dates | GMV Decline | Cancellation Escalation | Average Order Value | Delivery Rate,0.1,1.0,1.0,1.0,1.0,1.0
+RET_003,What proportion of placed orders were cancelled?,True,10,0.4,2,False,2.984042002935894,0.4894450008869171,Cancellation Rate | Cancellation Rate Decomposition,0.1,1.0,1.0,1.0,1.0,1.0
+RET_003,What proportion of placed orders were cancelled?,True,10,0.5,0,True,2.984042002935894,0.4894450008869171,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_003,What proportion of placed orders were cancelled?,True,10,0.6,0,True,2.984042002935894,0.4894450008869171,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_004,When should management escalate increasing cancellations?,True,1,0.0,1,False,2.7853329956997186,0.5548864603042603,Cancellation Escalation,1.0,1.0,1.0,1.0,1.0,1.0
+RET_004,When should management escalate increasing cancellations?,True,1,0.2,1,False,2.7853329956997186,0.5548864603042603,Cancellation Escalation,1.0,1.0,1.0,1.0,1.0,1.0
+RET_004,When should management escalate increasing cancellations?,True,1,0.3,1,False,2.7853329956997186,0.5548864603042603,Cancellation Escalation,1.0,1.0,1.0,1.0,1.0,1.0
+RET_004,When should management escalate increasing cancellations?,True,1,0.4,1,False,2.7853329956997186,0.5548864603042603,Cancellation Escalation,1.0,1.0,1.0,1.0,1.0,1.0
+RET_004,When should management escalate increasing cancellations?,True,1,0.5,1,False,2.7853329956997186,0.5548864603042603,Cancellation Escalation,1.0,1.0,1.0,1.0,1.0,1.0
+RET_004,When should management escalate increasing cancellations?,True,1,0.6,0,True,2.7853329956997186,0.5548864603042603,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_004,When should management escalate increasing cancellations?,True,3,0.0,3,False,2.7853329956997186,0.5548864603042603,Cancellation Escalation | Cancellation Rate Decomposition | Cancellation Rate,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_004,When should management escalate increasing cancellations?,True,3,0.2,3,False,2.7853329956997186,0.5548864603042603,Cancellation Escalation | Cancellation Rate Decomposition | Cancellation Rate,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_004,When should management escalate increasing cancellations?,True,3,0.3,3,False,2.7853329956997186,0.5548864603042603,Cancellation Escalation | Cancellation Rate Decomposition | Cancellation Rate,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_004,When should management escalate increasing cancellations?,True,3,0.4,3,False,2.7853329956997186,0.5548864603042603,Cancellation Escalation | Cancellation Rate Decomposition | Cancellation Rate,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_004,When should management escalate increasing cancellations?,True,3,0.5,1,False,2.7853329956997186,0.5548864603042603,Cancellation Escalation,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_004,When should management escalate increasing cancellations?,True,3,0.6,0,True,2.7853329956997186,0.5548864603042603,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_004,When should management escalate increasing cancellations?,True,5,0.0,5,False,2.7853329956997186,0.5548864603042603,Cancellation Escalation | Cancellation Rate Decomposition | Cancellation Rate | Cancellation Rate Reliability | GMV Decline,0.2,1.0,1.0,1.0,1.0,1.0
+RET_004,When should management escalate increasing cancellations?,True,5,0.2,5,False,2.7853329956997186,0.5548864603042603,Cancellation Escalation | Cancellation Rate Decomposition | Cancellation Rate | Cancellation Rate Reliability | GMV Decline,0.2,1.0,1.0,1.0,1.0,1.0
+RET_004,When should management escalate increasing cancellations?,True,5,0.3,5,False,2.7853329956997186,0.5548864603042603,Cancellation Escalation | Cancellation Rate Decomposition | Cancellation Rate | Cancellation Rate Reliability | GMV Decline,0.2,1.0,1.0,1.0,1.0,1.0
+RET_004,When should management escalate increasing cancellations?,True,5,0.4,3,False,2.7853329956997186,0.5548864603042603,Cancellation Escalation | Cancellation Rate Decomposition | Cancellation Rate,0.2,1.0,1.0,1.0,1.0,1.0
+RET_004,When should management escalate increasing cancellations?,True,5,0.5,1,False,2.7853329956997186,0.5548864603042603,Cancellation Escalation,0.2,1.0,1.0,1.0,1.0,1.0
+RET_004,When should management escalate increasing cancellations?,True,5,0.6,0,True,2.7853329956997186,0.5548864603042603,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_004,When should management escalate increasing cancellations?,True,10,0.0,10,False,2.7853329956997186,0.5548864603042603,Cancellation Escalation | Cancellation Rate Decomposition | Cancellation Rate | Cancellation Rate Reliability | GMV Decline | Demand Changes | Human Review | Deterministic Fallback | Average Order Value | Evidence Grounding,0.1,1.0,1.0,1.0,1.0,1.0
+RET_004,When should management escalate increasing cancellations?,True,10,0.2,10,False,2.7853329956997186,0.5548864603042603,Cancellation Escalation | Cancellation Rate Decomposition | Cancellation Rate | Cancellation Rate Reliability | GMV Decline | Demand Changes | Human Review | Deterministic Fallback | Average Order Value | Evidence Grounding,0.1,1.0,1.0,1.0,1.0,1.0
+RET_004,When should management escalate increasing cancellations?,True,10,0.3,7,False,2.7853329956997186,0.5548864603042603,Cancellation Escalation | Cancellation Rate Decomposition | Cancellation Rate | Cancellation Rate Reliability | GMV Decline | Demand Changes | Human Review,0.1,1.0,1.0,1.0,1.0,1.0
+RET_004,When should management escalate increasing cancellations?,True,10,0.4,3,False,2.7853329956997186,0.5548864603042603,Cancellation Escalation | Cancellation Rate Decomposition | Cancellation Rate,0.1,1.0,1.0,1.0,1.0,1.0
+RET_004,When should management escalate increasing cancellations?,True,10,0.5,1,False,2.7853329956997186,0.5548864603042603,Cancellation Escalation,0.1,1.0,1.0,1.0,1.0,1.0
+RET_004,When should management escalate increasing cancellations?,True,10,0.6,0,True,2.7853329956997186,0.5548864603042603,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_005,What minimum order volume is required for reliable regional comparisons?,True,1,0.0,1,False,5.016167000576388,0.5832766890525818,Regional Sample Size,1.0,1.0,1.0,1.0,1.0,1.0
+RET_005,What minimum order volume is required for reliable regional comparisons?,True,1,0.2,1,False,5.016167000576388,0.5832766890525818,Regional Sample Size,1.0,1.0,1.0,1.0,1.0,1.0
+RET_005,What minimum order volume is required for reliable regional comparisons?,True,1,0.3,1,False,5.016167000576388,0.5832766890525818,Regional Sample Size,1.0,1.0,1.0,1.0,1.0,1.0
+RET_005,What minimum order volume is required for reliable regional comparisons?,True,1,0.4,1,False,5.016167000576388,0.5832766890525818,Regional Sample Size,1.0,1.0,1.0,1.0,1.0,1.0
+RET_005,What minimum order volume is required for reliable regional comparisons?,True,1,0.5,1,False,5.016167000576388,0.5832766890525818,Regional Sample Size,1.0,1.0,1.0,1.0,1.0,1.0
+RET_005,What minimum order volume is required for reliable regional comparisons?,True,1,0.6,0,True,5.016167000576388,0.5832766890525818,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_005,What minimum order volume is required for reliable regional comparisons?,True,3,0.0,3,False,5.016167000576388,0.5832766890525818,Regional Sample Size | Cancellation Rate Decomposition | Low Priority,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_005,What minimum order volume is required for reliable regional comparisons?,True,3,0.2,3,False,5.016167000576388,0.5832766890525818,Regional Sample Size | Cancellation Rate Decomposition | Low Priority,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_005,What minimum order volume is required for reliable regional comparisons?,True,3,0.3,3,False,5.016167000576388,0.5832766890525818,Regional Sample Size | Cancellation Rate Decomposition | Low Priority,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_005,What minimum order volume is required for reliable regional comparisons?,True,3,0.4,1,False,5.016167000576388,0.5832766890525818,Regional Sample Size,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_005,What minimum order volume is required for reliable regional comparisons?,True,3,0.5,1,False,5.016167000576388,0.5832766890525818,Regional Sample Size,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_005,What minimum order volume is required for reliable regional comparisons?,True,3,0.6,0,True,5.016167000576388,0.5832766890525818,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_005,What minimum order volume is required for reliable regional comparisons?,True,5,0.0,5,False,5.016167000576388,0.5832766890525818,Regional Sample Size | Cancellation Rate Decomposition | Low Priority | analytics.regional_performance | Average Order Value,0.2,1.0,1.0,1.0,1.0,1.0
+RET_005,What minimum order volume is required for reliable regional comparisons?,True,5,0.2,5,False,5.016167000576388,0.5832766890525818,Regional Sample Size | Cancellation Rate Decomposition | Low Priority | analytics.regional_performance | Average Order Value,0.2,1.0,1.0,1.0,1.0,1.0
+RET_005,What minimum order volume is required for reliable regional comparisons?,True,5,0.3,4,False,5.016167000576388,0.5832766890525818,Regional Sample Size | Cancellation Rate Decomposition | Low Priority | analytics.regional_performance,0.2,1.0,1.0,1.0,1.0,1.0
+RET_005,What minimum order volume is required for reliable regional comparisons?,True,5,0.4,1,False,5.016167000576388,0.5832766890525818,Regional Sample Size,0.2,1.0,1.0,1.0,1.0,1.0
+RET_005,What minimum order volume is required for reliable regional comparisons?,True,5,0.5,1,False,5.016167000576388,0.5832766890525818,Regional Sample Size,0.2,1.0,1.0,1.0,1.0,1.0
+RET_005,What minimum order volume is required for reliable regional comparisons?,True,5,0.6,0,True,5.016167000576388,0.5832766890525818,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_005,What minimum order volume is required for reliable regional comparisons?,True,10,0.0,10,False,5.016167000576388,0.5832766890525818,Regional Sample Size | Cancellation Rate Decomposition | Low Priority | analytics.regional_performance | Average Order Value | GMV Decline | Missing Delivery Dates | Geolocation Cleaning | Average Order Value (AOV) | Analytical Reconciliation,0.1,1.0,1.0,1.0,1.0,1.0
+RET_005,What minimum order volume is required for reliable regional comparisons?,True,10,0.2,10,False,5.016167000576388,0.5832766890525818,Regional Sample Size | Cancellation Rate Decomposition | Low Priority | analytics.regional_performance | Average Order Value | GMV Decline | Missing Delivery Dates | Geolocation Cleaning | Average Order Value (AOV) | Analytical Reconciliation,0.1,1.0,1.0,1.0,1.0,1.0
+RET_005,What minimum order volume is required for reliable regional comparisons?,True,10,0.3,4,False,5.016167000576388,0.5832766890525818,Regional Sample Size | Cancellation Rate Decomposition | Low Priority | analytics.regional_performance,0.1,1.0,1.0,1.0,1.0,1.0
+RET_005,What minimum order volume is required for reliable regional comparisons?,True,10,0.4,1,False,5.016167000576388,0.5832766890525818,Regional Sample Size,0.1,1.0,1.0,1.0,1.0,1.0
+RET_005,What minimum order volume is required for reliable regional comparisons?,True,10,0.5,1,False,5.016167000576388,0.5832766890525818,Regional Sample Size,0.1,1.0,1.0,1.0,1.0,1.0
+RET_005,What minimum order volume is required for reliable regional comparisons?,True,10,0.6,0,True,5.016167000576388,0.5832766890525818,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_006,Which models are combined in the final hybrid demand forecast?,True,1,0.0,1,False,3.761624997423496,0.677991509437561,Selected Hybrid Model,1.0,1.0,1.0,1.0,1.0,1.0
+RET_006,Which models are combined in the final hybrid demand forecast?,True,1,0.2,1,False,3.761624997423496,0.677991509437561,Selected Hybrid Model,1.0,1.0,1.0,1.0,1.0,1.0
+RET_006,Which models are combined in the final hybrid demand forecast?,True,1,0.3,1,False,3.761624997423496,0.677991509437561,Selected Hybrid Model,1.0,1.0,1.0,1.0,1.0,1.0
+RET_006,Which models are combined in the final hybrid demand forecast?,True,1,0.4,1,False,3.761624997423496,0.677991509437561,Selected Hybrid Model,1.0,1.0,1.0,1.0,1.0,1.0
+RET_006,Which models are combined in the final hybrid demand forecast?,True,1,0.5,1,False,3.761624997423496,0.677991509437561,Selected Hybrid Model,1.0,1.0,1.0,1.0,1.0,1.0
+RET_006,Which models are combined in the final hybrid demand forecast?,True,1,0.6,1,False,3.761624997423496,0.677991509437561,Selected Hybrid Model,1.0,1.0,1.0,1.0,1.0,1.0
+RET_006,Which models are combined in the final hybrid demand forecast?,True,3,0.0,3,False,3.761624997423496,0.677991509437561,Selected Hybrid Model | Evaluation | Recursive Forecasting,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_006,Which models are combined in the final hybrid demand forecast?,True,3,0.2,3,False,3.761624997423496,0.677991509437561,Selected Hybrid Model | Evaluation | Recursive Forecasting,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_006,Which models are combined in the final hybrid demand forecast?,True,3,0.3,3,False,3.761624997423496,0.677991509437561,Selected Hybrid Model | Evaluation | Recursive Forecasting,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_006,Which models are combined in the final hybrid demand forecast?,True,3,0.4,3,False,3.761624997423496,0.677991509437561,Selected Hybrid Model | Evaluation | Recursive Forecasting,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_006,Which models are combined in the final hybrid demand forecast?,True,3,0.5,3,False,3.761624997423496,0.677991509437561,Selected Hybrid Model | Evaluation | Recursive Forecasting,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_006,Which models are combined in the final hybrid demand forecast?,True,3,0.6,3,False,3.761624997423496,0.677991509437561,Selected Hybrid Model | Evaluation | Recursive Forecasting,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_006,Which models are combined in the final hybrid demand forecast?,True,5,0.0,5,False,3.761624997423496,0.677991509437561,Selected Hybrid Model | Evaluation | Recursive Forecasting | Baseline Models | Machine Learning Models,0.2,1.0,1.0,1.0,1.0,1.0
+RET_006,Which models are combined in the final hybrid demand forecast?,True,5,0.2,5,False,3.761624997423496,0.677991509437561,Selected Hybrid Model | Evaluation | Recursive Forecasting | Baseline Models | Machine Learning Models,0.2,1.0,1.0,1.0,1.0,1.0
+RET_006,Which models are combined in the final hybrid demand forecast?,True,5,0.3,5,False,3.761624997423496,0.677991509437561,Selected Hybrid Model | Evaluation | Recursive Forecasting | Baseline Models | Machine Learning Models,0.2,1.0,1.0,1.0,1.0,1.0
+RET_006,Which models are combined in the final hybrid demand forecast?,True,5,0.4,5,False,3.761624997423496,0.677991509437561,Selected Hybrid Model | Evaluation | Recursive Forecasting | Baseline Models | Machine Learning Models,0.2,1.0,1.0,1.0,1.0,1.0
+RET_006,Which models are combined in the final hybrid demand forecast?,True,5,0.5,5,False,3.761624997423496,0.677991509437561,Selected Hybrid Model | Evaluation | Recursive Forecasting | Baseline Models | Machine Learning Models,0.2,1.0,1.0,1.0,1.0,1.0
+RET_006,Which models are combined in the final hybrid demand forecast?,True,5,0.6,4,False,3.761624997423496,0.677991509437561,Selected Hybrid Model | Evaluation | Recursive Forecasting | Baseline Models,0.2,1.0,1.0,1.0,1.0,1.0
+RET_006,Which models are combined in the final hybrid demand forecast?,True,10,0.0,10,False,3.761624997423496,0.677991509437561,Selected Hybrid Model | Evaluation | Recursive Forecasting | Baseline Models | Machine Learning Models | Forecasting Objective | Feature Engineering | Forecast Limitations | Historical Training Window | analytics.daily_demand,0.1,1.0,1.0,1.0,1.0,1.0
+RET_006,Which models are combined in the final hybrid demand forecast?,True,10,0.2,10,False,3.761624997423496,0.677991509437561,Selected Hybrid Model | Evaluation | Recursive Forecasting | Baseline Models | Machine Learning Models | Forecasting Objective | Feature Engineering | Forecast Limitations | Historical Training Window | analytics.daily_demand,0.1,1.0,1.0,1.0,1.0,1.0
+RET_006,Which models are combined in the final hybrid demand forecast?,True,10,0.3,10,False,3.761624997423496,0.677991509437561,Selected Hybrid Model | Evaluation | Recursive Forecasting | Baseline Models | Machine Learning Models | Forecasting Objective | Feature Engineering | Forecast Limitations | Historical Training Window | analytics.daily_demand,0.1,1.0,1.0,1.0,1.0,1.0
+RET_006,Which models are combined in the final hybrid demand forecast?,True,10,0.4,9,False,3.761624997423496,0.677991509437561,Selected Hybrid Model | Evaluation | Recursive Forecasting | Baseline Models | Machine Learning Models | Forecasting Objective | Feature Engineering | Forecast Limitations | Historical Training Window,0.1,1.0,1.0,1.0,1.0,1.0
+RET_006,Which models are combined in the final hybrid demand forecast?,True,10,0.5,7,False,3.761624997423496,0.677991509437561,Selected Hybrid Model | Evaluation | Recursive Forecasting | Baseline Models | Machine Learning Models | Forecasting Objective | Feature Engineering,0.1,1.0,1.0,1.0,1.0,1.0
+RET_006,Which models are combined in the final hybrid demand forecast?,True,10,0.6,4,False,3.761624997423496,0.677991509437561,Selected Hybrid Model | Evaluation | Recursive Forecasting | Baseline Models,0.1,1.0,1.0,1.0,1.0,1.0
+RET_007,How are future lag features created when actual demand is unavailable?,True,1,0.0,1,False,4.743541998323053,0.5342668890953064,Recursive Forecasting,1.0,1.0,1.0,1.0,1.0,1.0
+RET_007,How are future lag features created when actual demand is unavailable?,True,1,0.2,1,False,4.743541998323053,0.5342668890953064,Recursive Forecasting,1.0,1.0,1.0,1.0,1.0,1.0
+RET_007,How are future lag features created when actual demand is unavailable?,True,1,0.3,1,False,4.743541998323053,0.5342668890953064,Recursive Forecasting,1.0,1.0,1.0,1.0,1.0,1.0
+RET_007,How are future lag features created when actual demand is unavailable?,True,1,0.4,1,False,4.743541998323053,0.5342668890953064,Recursive Forecasting,1.0,1.0,1.0,1.0,1.0,1.0
+RET_007,How are future lag features created when actual demand is unavailable?,True,1,0.5,1,False,4.743541998323053,0.5342668890953064,Recursive Forecasting,1.0,1.0,1.0,1.0,1.0,1.0
+RET_007,How are future lag features created when actual demand is unavailable?,True,1,0.6,0,True,4.743541998323053,0.5342668890953064,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_007,How are future lag features created when actual demand is unavailable?,True,3,0.0,3,False,4.743541998323053,0.5342668890953064,Recursive Forecasting | Feature Engineering | Forecast Limitations,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_007,How are future lag features created when actual demand is unavailable?,True,3,0.2,3,False,4.743541998323053,0.5342668890953064,Recursive Forecasting | Feature Engineering | Forecast Limitations,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_007,How are future lag features created when actual demand is unavailable?,True,3,0.3,3,False,4.743541998323053,0.5342668890953064,Recursive Forecasting | Feature Engineering | Forecast Limitations,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_007,How are future lag features created when actual demand is unavailable?,True,3,0.4,3,False,4.743541998323053,0.5342668890953064,Recursive Forecasting | Feature Engineering | Forecast Limitations,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_007,How are future lag features created when actual demand is unavailable?,True,3,0.5,1,False,4.743541998323053,0.5342668890953064,Recursive Forecasting,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_007,How are future lag features created when actual demand is unavailable?,True,3,0.6,0,True,4.743541998323053,0.5342668890953064,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_007,How are future lag features created when actual demand is unavailable?,True,5,0.0,5,False,4.743541998323053,0.5342668890953064,Recursive Forecasting | Feature Engineering | Forecast Limitations | Machine Learning Models | Baseline Models,0.2,1.0,1.0,1.0,1.0,1.0
+RET_007,How are future lag features created when actual demand is unavailable?,True,5,0.2,5,False,4.743541998323053,0.5342668890953064,Recursive Forecasting | Feature Engineering | Forecast Limitations | Machine Learning Models | Baseline Models,0.2,1.0,1.0,1.0,1.0,1.0
+RET_007,How are future lag features created when actual demand is unavailable?,True,5,0.3,5,False,4.743541998323053,0.5342668890953064,Recursive Forecasting | Feature Engineering | Forecast Limitations | Machine Learning Models | Baseline Models,0.2,1.0,1.0,1.0,1.0,1.0
+RET_007,How are future lag features created when actual demand is unavailable?,True,5,0.4,3,False,4.743541998323053,0.5342668890953064,Recursive Forecasting | Feature Engineering | Forecast Limitations,0.2,1.0,1.0,1.0,1.0,1.0
+RET_007,How are future lag features created when actual demand is unavailable?,True,5,0.5,1,False,4.743541998323053,0.5342668890953064,Recursive Forecasting,0.2,1.0,1.0,1.0,1.0,1.0
+RET_007,How are future lag features created when actual demand is unavailable?,True,5,0.6,0,True,4.743541998323053,0.5342668890953064,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_007,How are future lag features created when actual demand is unavailable?,True,10,0.0,10,False,4.743541998323053,0.5342668890953064,Recursive Forecasting | Feature Engineering | Forecast Limitations | Machine Learning Models | Baseline Models | Demand Changes | Historical Training Window | Evaluation | Forecasting Objective | Late Delivery Rate,0.1,1.0,1.0,1.0,1.0,1.0
+RET_007,How are future lag features created when actual demand is unavailable?,True,10,0.2,10,False,4.743541998323053,0.5342668890953064,Recursive Forecasting | Feature Engineering | Forecast Limitations | Machine Learning Models | Baseline Models | Demand Changes | Historical Training Window | Evaluation | Forecasting Objective | Late Delivery Rate,0.1,1.0,1.0,1.0,1.0,1.0
+RET_007,How are future lag features created when actual demand is unavailable?,True,10,0.3,6,False,4.743541998323053,0.5342668890953064,Recursive Forecasting | Feature Engineering | Forecast Limitations | Machine Learning Models | Baseline Models | Demand Changes,0.1,1.0,1.0,1.0,1.0,1.0
+RET_007,How are future lag features created when actual demand is unavailable?,True,10,0.4,3,False,4.743541998323053,0.5342668890953064,Recursive Forecasting | Feature Engineering | Forecast Limitations,0.1,1.0,1.0,1.0,1.0,1.0
+RET_007,How are future lag features created when actual demand is unavailable?,True,10,0.5,1,False,4.743541998323053,0.5342668890953064,Recursive Forecasting,0.1,1.0,1.0,1.0,1.0,1.0
+RET_007,How are future lag features created when actual demand is unavailable?,True,10,0.6,0,True,4.743541998323053,0.5342668890953064,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_008,Did the hybrid forecasting model outperform seasonal naive on the final holdout?,True,1,0.0,1,False,6.04229199961992,0.5621716380119324,Evaluation,1.0,1.0,1.0,1.0,1.0,1.0
+RET_008,Did the hybrid forecasting model outperform seasonal naive on the final holdout?,True,1,0.2,1,False,6.04229199961992,0.5621716380119324,Evaluation,1.0,1.0,1.0,1.0,1.0,1.0
+RET_008,Did the hybrid forecasting model outperform seasonal naive on the final holdout?,True,1,0.3,1,False,6.04229199961992,0.5621716380119324,Evaluation,1.0,1.0,1.0,1.0,1.0,1.0
+RET_008,Did the hybrid forecasting model outperform seasonal naive on the final holdout?,True,1,0.4,1,False,6.04229199961992,0.5621716380119324,Evaluation,1.0,1.0,1.0,1.0,1.0,1.0
+RET_008,Did the hybrid forecasting model outperform seasonal naive on the final holdout?,True,1,0.5,1,False,6.04229199961992,0.5621716380119324,Evaluation,1.0,1.0,1.0,1.0,1.0,1.0
+RET_008,Did the hybrid forecasting model outperform seasonal naive on the final holdout?,True,1,0.6,0,True,6.04229199961992,0.5621716380119324,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_008,Did the hybrid forecasting model outperform seasonal naive on the final holdout?,True,3,0.0,3,False,6.04229199961992,0.5621716380119324,Evaluation | Baseline Models | Selected Hybrid Model,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_008,Did the hybrid forecasting model outperform seasonal naive on the final holdout?,True,3,0.2,3,False,6.04229199961992,0.5621716380119324,Evaluation | Baseline Models | Selected Hybrid Model,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_008,Did the hybrid forecasting model outperform seasonal naive on the final holdout?,True,3,0.3,3,False,6.04229199961992,0.5621716380119324,Evaluation | Baseline Models | Selected Hybrid Model,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_008,Did the hybrid forecasting model outperform seasonal naive on the final holdout?,True,3,0.4,3,False,6.04229199961992,0.5621716380119324,Evaluation | Baseline Models | Selected Hybrid Model,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_008,Did the hybrid forecasting model outperform seasonal naive on the final holdout?,True,3,0.5,1,False,6.04229199961992,0.5621716380119324,Evaluation,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_008,Did the hybrid forecasting model outperform seasonal naive on the final holdout?,True,3,0.6,0,True,6.04229199961992,0.5621716380119324,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_008,Did the hybrid forecasting model outperform seasonal naive on the final holdout?,True,5,0.0,5,False,6.04229199961992,0.5621716380119324,Evaluation | Baseline Models | Selected Hybrid Model | Forecast Limitations | Machine Learning Models,0.2,1.0,1.0,1.0,1.0,1.0
+RET_008,Did the hybrid forecasting model outperform seasonal naive on the final holdout?,True,5,0.2,5,False,6.04229199961992,0.5621716380119324,Evaluation | Baseline Models | Selected Hybrid Model | Forecast Limitations | Machine Learning Models,0.2,1.0,1.0,1.0,1.0,1.0
+RET_008,Did the hybrid forecasting model outperform seasonal naive on the final holdout?,True,5,0.3,5,False,6.04229199961992,0.5621716380119324,Evaluation | Baseline Models | Selected Hybrid Model | Forecast Limitations | Machine Learning Models,0.2,1.0,1.0,1.0,1.0,1.0
+RET_008,Did the hybrid forecasting model outperform seasonal naive on the final holdout?,True,5,0.4,3,False,6.04229199961992,0.5621716380119324,Evaluation | Baseline Models | Selected Hybrid Model,0.2,1.0,1.0,1.0,1.0,1.0
+RET_008,Did the hybrid forecasting model outperform seasonal naive on the final holdout?,True,5,0.5,1,False,6.04229199961992,0.5621716380119324,Evaluation,0.2,1.0,1.0,1.0,1.0,1.0
+RET_008,Did the hybrid forecasting model outperform seasonal naive on the final holdout?,True,5,0.6,0,True,6.04229199961992,0.5621716380119324,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_008,Did the hybrid forecasting model outperform seasonal naive on the final holdout?,True,10,0.0,10,False,6.04229199961992,0.5621716380119324,Evaluation | Baseline Models | Selected Hybrid Model | Forecast Limitations | Machine Learning Models | Forecasting Objective | Historical Training Window | Recursive Forecasting | Feature Engineering | Comparison Baseline,0.1,1.0,1.0,1.0,1.0,1.0
+RET_008,Did the hybrid forecasting model outperform seasonal naive on the final holdout?,True,10,0.2,10,False,6.04229199961992,0.5621716380119324,Evaluation | Baseline Models | Selected Hybrid Model | Forecast Limitations | Machine Learning Models | Forecasting Objective | Historical Training Window | Recursive Forecasting | Feature Engineering | Comparison Baseline,0.1,1.0,1.0,1.0,1.0,1.0
+RET_008,Did the hybrid forecasting model outperform seasonal naive on the final holdout?,True,10,0.3,8,False,6.04229199961992,0.5621716380119324,Evaluation | Baseline Models | Selected Hybrid Model | Forecast Limitations | Machine Learning Models | Forecasting Objective | Historical Training Window | Recursive Forecasting,0.1,1.0,1.0,1.0,1.0,1.0
+RET_008,Did the hybrid forecasting model outperform seasonal naive on the final holdout?,True,10,0.4,3,False,6.04229199961992,0.5621716380119324,Evaluation | Baseline Models | Selected Hybrid Model,0.1,1.0,1.0,1.0,1.0,1.0
+RET_008,Did the hybrid forecasting model outperform seasonal naive on the final holdout?,True,10,0.5,1,False,6.04229199961992,0.5621716380119324,Evaluation,0.1,1.0,1.0,1.0,1.0,1.0
+RET_008,Did the hybrid forecasting model outperform seasonal naive on the final holdout?,True,10,0.6,0,True,6.04229199961992,0.5621716380119324,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_009,What statistical score identifies unusually high or low business metrics?,True,1,0.0,1,False,4.011625002021901,0.4606165885925293,Objective,0.0,0.0,0.0,0.0,0.0,0.0
+RET_009,What statistical score identifies unusually high or low business metrics?,True,1,0.2,1,False,4.011625002021901,0.4606165885925293,Objective,0.0,0.0,0.0,0.0,0.0,0.0
+RET_009,What statistical score identifies unusually high or low business metrics?,True,1,0.3,1,False,4.011625002021901,0.4606165885925293,Objective,0.0,0.0,0.0,0.0,0.0,0.0
+RET_009,What statistical score identifies unusually high or low business metrics?,True,1,0.4,1,False,4.011625002021901,0.4606165885925293,Objective,0.0,0.0,0.0,0.0,0.0,0.0
+RET_009,What statistical score identifies unusually high or low business metrics?,True,1,0.5,0,True,4.011625002021901,0.4606165885925293,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_009,What statistical score identifies unusually high or low business metrics?,True,1,0.6,0,True,4.011625002021901,0.4606165885925293,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_009,What statistical score identifies unusually high or low business metrics?,True,3,0.0,3,False,4.011625002021901,0.4606165885925293,Objective | Analytical Reconciliation | Numerical Reliability,0.0,0.0,0.0,0.0,0.0,0.0
+RET_009,What statistical score identifies unusually high or low business metrics?,True,3,0.2,3,False,4.011625002021901,0.4606165885925293,Objective | Analytical Reconciliation | Numerical Reliability,0.0,0.0,0.0,0.0,0.0,0.0
+RET_009,What statistical score identifies unusually high or low business metrics?,True,3,0.3,3,False,4.011625002021901,0.4606165885925293,Objective | Analytical Reconciliation | Numerical Reliability,0.0,0.0,0.0,0.0,0.0,0.0
+RET_009,What statistical score identifies unusually high or low business metrics?,True,3,0.4,2,False,4.011625002021901,0.4606165885925293,Objective | Analytical Reconciliation,0.0,0.0,0.0,0.0,0.0,0.0
+RET_009,What statistical score identifies unusually high or low business metrics?,True,3,0.5,0,True,4.011625002021901,0.4606165885925293,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_009,What statistical score identifies unusually high or low business metrics?,True,3,0.6,0,True,4.011625002021901,0.4606165885925293,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_009,What statistical score identifies unusually high or low business metrics?,True,5,0.0,5,False,4.011625002021901,0.4606165885925293,Objective | Analytical Reconciliation | Numerical Reliability | Comparison Baseline | High Priority,0.0,0.0,0.0,0.0,0.0,0.0
+RET_009,What statistical score identifies unusually high or low business metrics?,True,5,0.2,5,False,4.011625002021901,0.4606165885925293,Objective | Analytical Reconciliation | Numerical Reliability | Comparison Baseline | High Priority,0.0,0.0,0.0,0.0,0.0,0.0
+RET_009,What statistical score identifies unusually high or low business metrics?,True,5,0.3,5,False,4.011625002021901,0.4606165885925293,Objective | Analytical Reconciliation | Numerical Reliability | Comparison Baseline | High Priority,0.0,0.0,0.0,0.0,0.0,0.0
+RET_009,What statistical score identifies unusually high or low business metrics?,True,5,0.4,2,False,4.011625002021901,0.4606165885925293,Objective | Analytical Reconciliation,0.0,0.0,0.0,0.0,0.0,0.0
+RET_009,What statistical score identifies unusually high or low business metrics?,True,5,0.5,0,True,4.011625002021901,0.4606165885925293,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_009,What statistical score identifies unusually high or low business metrics?,True,5,0.6,0,True,4.011625002021901,0.4606165885925293,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_009,What statistical score identifies unusually high or low business metrics?,True,10,0.0,10,False,4.011625002021901,0.4606165885925293,Objective | Analytical Reconciliation | Numerical Reliability | Comparison Baseline | High Priority | analytics.customer_metrics | Isolation Forest | Interpretation | Historical Scope | Gross Merchandise Value (GMV),0.0,0.0,0.0,0.0,0.0,0.0
+RET_009,What statistical score identifies unusually high or low business metrics?,True,10,0.2,10,False,4.011625002021901,0.4606165885925293,Objective | Analytical Reconciliation | Numerical Reliability | Comparison Baseline | High Priority | analytics.customer_metrics | Isolation Forest | Interpretation | Historical Scope | Gross Merchandise Value (GMV),0.0,0.0,0.0,0.0,0.0,0.0
+RET_009,What statistical score identifies unusually high or low business metrics?,True,10,0.3,10,False,4.011625002021901,0.4606165885925293,Objective | Analytical Reconciliation | Numerical Reliability | Comparison Baseline | High Priority | analytics.customer_metrics | Isolation Forest | Interpretation | Historical Scope | Gross Merchandise Value (GMV),0.0,0.0,0.0,0.0,0.0,0.0
+RET_009,What statistical score identifies unusually high or low business metrics?,True,10,0.4,2,False,4.011625002021901,0.4606165885925293,Objective | Analytical Reconciliation,0.0,0.0,0.0,0.0,0.0,0.0
+RET_009,What statistical score identifies unusually high or low business metrics?,True,10,0.5,0,True,4.011625002021901,0.4606165885925293,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_009,What statistical score identifies unusually high or low business metrics?,True,10,0.6,0,True,4.011625002021901,0.4606165885925293,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_010,What anomaly score is considered critical?,True,1,0.0,1,False,3.351334002218209,0.4842059314250946,Severity Levels,1.0,1.0,1.0,1.0,1.0,1.0
+RET_010,What anomaly score is considered critical?,True,1,0.2,1,False,3.351334002218209,0.4842059314250946,Severity Levels,1.0,1.0,1.0,1.0,1.0,1.0
+RET_010,What anomaly score is considered critical?,True,1,0.3,1,False,3.351334002218209,0.4842059314250946,Severity Levels,1.0,1.0,1.0,1.0,1.0,1.0
+RET_010,What anomaly score is considered critical?,True,1,0.4,1,False,3.351334002218209,0.4842059314250946,Severity Levels,1.0,1.0,1.0,1.0,1.0,1.0
+RET_010,What anomaly score is considered critical?,True,1,0.5,0,True,3.351334002218209,0.4842059314250946,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_010,What anomaly score is considered critical?,True,1,0.6,0,True,3.351334002218209,0.4842059314250946,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_010,What anomaly score is considered critical?,True,3,0.0,3,False,3.351334002218209,0.4842059314250946,Severity Levels | Interpretation | Z-Score,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_010,What anomaly score is considered critical?,True,3,0.2,3,False,3.351334002218209,0.4842059314250946,Severity Levels | Interpretation | Z-Score,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_010,What anomaly score is considered critical?,True,3,0.3,3,False,3.351334002218209,0.4842059314250946,Severity Levels | Interpretation | Z-Score,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_010,What anomaly score is considered critical?,True,3,0.4,1,False,3.351334002218209,0.4842059314250946,Severity Levels,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_010,What anomaly score is considered critical?,True,3,0.5,0,True,3.351334002218209,0.4842059314250946,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_010,What anomaly score is considered critical?,True,3,0.6,0,True,3.351334002218209,0.4842059314250946,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_010,What anomaly score is considered critical?,True,5,0.0,5,False,3.351334002218209,0.4842059314250946,Severity Levels | Interpretation | Z-Score | Cancellation Rate Reliability | Objective,0.2,1.0,1.0,1.0,1.0,1.0
+RET_010,What anomaly score is considered critical?,True,5,0.2,5,False,3.351334002218209,0.4842059314250946,Severity Levels | Interpretation | Z-Score | Cancellation Rate Reliability | Objective,0.2,1.0,1.0,1.0,1.0,1.0
+RET_010,What anomaly score is considered critical?,True,5,0.3,5,False,3.351334002218209,0.4842059314250946,Severity Levels | Interpretation | Z-Score | Cancellation Rate Reliability | Objective,0.2,1.0,1.0,1.0,1.0,1.0
+RET_010,What anomaly score is considered critical?,True,5,0.4,1,False,3.351334002218209,0.4842059314250946,Severity Levels,0.2,1.0,1.0,1.0,1.0,1.0
+RET_010,What anomaly score is considered critical?,True,5,0.5,0,True,3.351334002218209,0.4842059314250946,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_010,What anomaly score is considered critical?,True,5,0.6,0,True,3.351334002218209,0.4842059314250946,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_010,What anomaly score is considered critical?,True,10,0.0,10,False,3.351334002218209,0.4842059314250946,Severity Levels | Interpretation | Z-Score | Cancellation Rate Reliability | Objective | Statistical Detection | Isolation Forest | High Priority | Data Quality Checks | Missing Information,0.1,1.0,1.0,1.0,1.0,1.0
+RET_010,What anomaly score is considered critical?,True,10,0.2,10,False,3.351334002218209,0.4842059314250946,Severity Levels | Interpretation | Z-Score | Cancellation Rate Reliability | Objective | Statistical Detection | Isolation Forest | High Priority | Data Quality Checks | Missing Information,0.1,1.0,1.0,1.0,1.0,1.0
+RET_010,What anomaly score is considered critical?,True,10,0.3,8,False,3.351334002218209,0.4842059314250946,Severity Levels | Interpretation | Z-Score | Cancellation Rate Reliability | Objective | Statistical Detection | Isolation Forest | High Priority,0.1,1.0,1.0,1.0,1.0,1.0
+RET_010,What anomaly score is considered critical?,True,10,0.4,1,False,3.351334002218209,0.4842059314250946,Severity Levels,0.1,1.0,1.0,1.0,1.0,1.0
+RET_010,What anomaly score is considered critical?,True,10,0.5,0,True,3.351334002218209,0.4842059314250946,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_010,What anomaly score is considered critical?,True,10,0.6,0,True,3.351334002218209,0.4842059314250946,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_011,How do we separate GMV changes into volume and order value effects?,True,1,0.0,1,False,3.8430420026998036,0.6160415410995483,GMV Decomposition,1.0,1.0,1.0,1.0,1.0,1.0
+RET_011,How do we separate GMV changes into volume and order value effects?,True,1,0.2,1,False,3.8430420026998036,0.6160415410995483,GMV Decomposition,1.0,1.0,1.0,1.0,1.0,1.0
+RET_011,How do we separate GMV changes into volume and order value effects?,True,1,0.3,1,False,3.8430420026998036,0.6160415410995483,GMV Decomposition,1.0,1.0,1.0,1.0,1.0,1.0
+RET_011,How do we separate GMV changes into volume and order value effects?,True,1,0.4,1,False,3.8430420026998036,0.6160415410995483,GMV Decomposition,1.0,1.0,1.0,1.0,1.0,1.0
+RET_011,How do we separate GMV changes into volume and order value effects?,True,1,0.5,1,False,3.8430420026998036,0.6160415410995483,GMV Decomposition,1.0,1.0,1.0,1.0,1.0,1.0
+RET_011,How do we separate GMV changes into volume and order value effects?,True,1,0.6,1,False,3.8430420026998036,0.6160415410995483,GMV Decomposition,1.0,1.0,1.0,1.0,1.0,1.0
+RET_011,How do we separate GMV changes into volume and order value effects?,True,3,0.0,3,False,3.8430420026998036,0.6160415410995483,GMV Decomposition | Gross Merchandise Value (GMV) | GMV Decline,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_011,How do we separate GMV changes into volume and order value effects?,True,3,0.2,3,False,3.8430420026998036,0.6160415410995483,GMV Decomposition | Gross Merchandise Value (GMV) | GMV Decline,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_011,How do we separate GMV changes into volume and order value effects?,True,3,0.3,3,False,3.8430420026998036,0.6160415410995483,GMV Decomposition | Gross Merchandise Value (GMV) | GMV Decline,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_011,How do we separate GMV changes into volume and order value effects?,True,3,0.4,3,False,3.8430420026998036,0.6160415410995483,GMV Decomposition | Gross Merchandise Value (GMV) | GMV Decline,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_011,How do we separate GMV changes into volume and order value effects?,True,3,0.5,2,False,3.8430420026998036,0.6160415410995483,GMV Decomposition | Gross Merchandise Value (GMV),0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_011,How do we separate GMV changes into volume and order value effects?,True,3,0.6,1,False,3.8430420026998036,0.6160415410995483,GMV Decomposition,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_011,How do we separate GMV changes into volume and order value effects?,True,5,0.0,5,False,3.8430420026998036,0.6160415410995483,GMV Decomposition | Gross Merchandise Value (GMV) | GMV Decline | Analytical Reconciliation | Segment Analysis,0.2,1.0,1.0,1.0,1.0,1.0
+RET_011,How do we separate GMV changes into volume and order value effects?,True,5,0.2,5,False,3.8430420026998036,0.6160415410995483,GMV Decomposition | Gross Merchandise Value (GMV) | GMV Decline | Analytical Reconciliation | Segment Analysis,0.2,1.0,1.0,1.0,1.0,1.0
+RET_011,How do we separate GMV changes into volume and order value effects?,True,5,0.3,5,False,3.8430420026998036,0.6160415410995483,GMV Decomposition | Gross Merchandise Value (GMV) | GMV Decline | Analytical Reconciliation | Segment Analysis,0.2,1.0,1.0,1.0,1.0,1.0
+RET_011,How do we separate GMV changes into volume and order value effects?,True,5,0.4,5,False,3.8430420026998036,0.6160415410995483,GMV Decomposition | Gross Merchandise Value (GMV) | GMV Decline | Analytical Reconciliation | Segment Analysis,0.2,1.0,1.0,1.0,1.0,1.0
+RET_011,How do we separate GMV changes into volume and order value effects?,True,5,0.5,2,False,3.8430420026998036,0.6160415410995483,GMV Decomposition | Gross Merchandise Value (GMV),0.2,1.0,1.0,1.0,1.0,1.0
+RET_011,How do we separate GMV changes into volume and order value effects?,True,5,0.6,1,False,3.8430420026998036,0.6160415410995483,GMV Decomposition,0.2,1.0,1.0,1.0,1.0,1.0
+RET_011,How do we separate GMV changes into volume and order value effects?,True,10,0.0,10,False,3.8430420026998036,0.6160415410995483,GMV Decomposition | Gross Merchandise Value (GMV) | GMV Decline | Analytical Reconciliation | Segment Analysis | Cancellation Rate Decomposition | Average Order Value (AOV) | Average Order Value | analytics.daily_demand | analytics.regional_performance,0.1,1.0,1.0,1.0,1.0,1.0
+RET_011,How do we separate GMV changes into volume and order value effects?,True,10,0.2,10,False,3.8430420026998036,0.6160415410995483,GMV Decomposition | Gross Merchandise Value (GMV) | GMV Decline | Analytical Reconciliation | Segment Analysis | Cancellation Rate Decomposition | Average Order Value (AOV) | Average Order Value | analytics.daily_demand | analytics.regional_performance,0.1,1.0,1.0,1.0,1.0,1.0
+RET_011,How do we separate GMV changes into volume and order value effects?,True,10,0.3,8,False,3.8430420026998036,0.6160415410995483,GMV Decomposition | Gross Merchandise Value (GMV) | GMV Decline | Analytical Reconciliation | Segment Analysis | Cancellation Rate Decomposition | Average Order Value (AOV) | Average Order Value,0.1,1.0,1.0,1.0,1.0,1.0
+RET_011,How do we separate GMV changes into volume and order value effects?,True,10,0.4,5,False,3.8430420026998036,0.6160415410995483,GMV Decomposition | Gross Merchandise Value (GMV) | GMV Decline | Analytical Reconciliation | Segment Analysis,0.1,1.0,1.0,1.0,1.0,1.0
+RET_011,How do we separate GMV changes into volume and order value effects?,True,10,0.5,2,False,3.8430420026998036,0.6160415410995483,GMV Decomposition | Gross Merchandise Value (GMV),0.1,1.0,1.0,1.0,1.0,1.0
+RET_011,How do we separate GMV changes into volume and order value effects?,True,10,0.6,1,False,3.8430420026998036,0.6160415410995483,GMV Decomposition,0.1,1.0,1.0,1.0,1.0,1.0
+RET_012,Can category and regional GMV contributions be added together?,True,1,0.0,1,False,5.098874993564095,0.43231770396232605,Segment Analysis,1.0,1.0,1.0,1.0,1.0,1.0
+RET_012,Can category and regional GMV contributions be added together?,True,1,0.2,1,False,5.098874993564095,0.43231770396232605,Segment Analysis,1.0,1.0,1.0,1.0,1.0,1.0
+RET_012,Can category and regional GMV contributions be added together?,True,1,0.3,1,False,5.098874993564095,0.43231770396232605,Segment Analysis,1.0,1.0,1.0,1.0,1.0,1.0
+RET_012,Can category and regional GMV contributions be added together?,True,1,0.4,1,False,5.098874993564095,0.43231770396232605,Segment Analysis,1.0,1.0,1.0,1.0,1.0,1.0
+RET_012,Can category and regional GMV contributions be added together?,True,1,0.5,0,True,5.098874993564095,0.43231770396232605,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_012,Can category and regional GMV contributions be added together?,True,1,0.6,0,True,5.098874993564095,0.43231770396232605,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_012,Can category and regional GMV contributions be added together?,True,3,0.0,3,False,5.098874993564095,0.43231770396232605,Segment Analysis | Gross Merchandise Value (GMV) | Analytical Reconciliation,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_012,Can category and regional GMV contributions be added together?,True,3,0.2,3,False,5.098874993564095,0.43231770396232605,Segment Analysis | Gross Merchandise Value (GMV) | Analytical Reconciliation,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_012,Can category and regional GMV contributions be added together?,True,3,0.3,3,False,5.098874993564095,0.43231770396232605,Segment Analysis | Gross Merchandise Value (GMV) | Analytical Reconciliation,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_012,Can category and regional GMV contributions be added together?,True,3,0.4,1,False,5.098874993564095,0.43231770396232605,Segment Analysis,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_012,Can category and regional GMV contributions be added together?,True,3,0.5,0,True,5.098874993564095,0.43231770396232605,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_012,Can category and regional GMV contributions be added together?,True,3,0.6,0,True,5.098874993564095,0.43231770396232605,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_012,Can category and regional GMV contributions be added together?,True,5,0.0,5,False,5.098874993564095,0.43231770396232605,Segment Analysis | Gross Merchandise Value (GMV) | Analytical Reconciliation | GMV Decomposition | analytics.regional_performance,0.2,1.0,1.0,1.0,1.0,1.0
+RET_012,Can category and regional GMV contributions be added together?,True,5,0.2,5,False,5.098874993564095,0.43231770396232605,Segment Analysis | Gross Merchandise Value (GMV) | Analytical Reconciliation | GMV Decomposition | analytics.regional_performance,0.2,1.0,1.0,1.0,1.0,1.0
+RET_012,Can category and regional GMV contributions be added together?,True,5,0.3,4,False,5.098874993564095,0.43231770396232605,Segment Analysis | Gross Merchandise Value (GMV) | Analytical Reconciliation | GMV Decomposition,0.2,1.0,1.0,1.0,1.0,1.0
+RET_012,Can category and regional GMV contributions be added together?,True,5,0.4,1,False,5.098874993564095,0.43231770396232605,Segment Analysis,0.2,1.0,1.0,1.0,1.0,1.0
+RET_012,Can category and regional GMV contributions be added together?,True,5,0.5,0,True,5.098874993564095,0.43231770396232605,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_012,Can category and regional GMV contributions be added together?,True,5,0.6,0,True,5.098874993564095,0.43231770396232605,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_012,Can category and regional GMV contributions be added together?,True,10,0.0,10,False,5.098874993564095,0.43231770396232605,Segment Analysis | Gross Merchandise Value (GMV) | Analytical Reconciliation | GMV Decomposition | analytics.regional_performance | Cancellation Rate Decomposition | Regional Sample Size | GMV Decline | analytics.category_performance | Local Inference,0.1,1.0,1.0,1.0,1.0,1.0
+RET_012,Can category and regional GMV contributions be added together?,True,10,0.2,9,False,5.098874993564095,0.43231770396232605,Segment Analysis | Gross Merchandise Value (GMV) | Analytical Reconciliation | GMV Decomposition | analytics.regional_performance | Cancellation Rate Decomposition | Regional Sample Size | GMV Decline | analytics.category_performance,0.1,1.0,1.0,1.0,1.0,1.0
+RET_012,Can category and regional GMV contributions be added together?,True,10,0.3,4,False,5.098874993564095,0.43231770396232605,Segment Analysis | Gross Merchandise Value (GMV) | Analytical Reconciliation | GMV Decomposition,0.1,1.0,1.0,1.0,1.0,1.0
+RET_012,Can category and regional GMV contributions be added together?,True,10,0.4,1,False,5.098874993564095,0.43231770396232605,Segment Analysis,0.1,1.0,1.0,1.0,1.0,1.0
+RET_012,Can category and regional GMV contributions be added together?,True,10,0.5,0,True,5.098874993564095,0.43231770396232605,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_012,Can category and regional GMV contributions be added together?,True,10,0.6,0,True,5.098874993564095,0.43231770396232605,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_013,How are delivered orders with missing delivery timestamps handled?,True,1,0.0,1,False,3.8201670031412505,0.6836903095245361,Missing Delivery Dates,1.0,1.0,1.0,1.0,1.0,1.0
+RET_013,How are delivered orders with missing delivery timestamps handled?,True,1,0.2,1,False,3.8201670031412505,0.6836903095245361,Missing Delivery Dates,1.0,1.0,1.0,1.0,1.0,1.0
+RET_013,How are delivered orders with missing delivery timestamps handled?,True,1,0.3,1,False,3.8201670031412505,0.6836903095245361,Missing Delivery Dates,1.0,1.0,1.0,1.0,1.0,1.0
+RET_013,How are delivered orders with missing delivery timestamps handled?,True,1,0.4,1,False,3.8201670031412505,0.6836903095245361,Missing Delivery Dates,1.0,1.0,1.0,1.0,1.0,1.0
+RET_013,How are delivered orders with missing delivery timestamps handled?,True,1,0.5,1,False,3.8201670031412505,0.6836903095245361,Missing Delivery Dates,1.0,1.0,1.0,1.0,1.0,1.0
+RET_013,How are delivered orders with missing delivery timestamps handled?,True,1,0.6,1,False,3.8201670031412505,0.6836903095245361,Missing Delivery Dates,1.0,1.0,1.0,1.0,1.0,1.0
+RET_013,How are delivered orders with missing delivery timestamps handled?,True,3,0.0,3,False,3.8201670031412505,0.6836903095245361,Missing Delivery Dates | Late Delivery Rate | Average Delivery Time,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_013,How are delivered orders with missing delivery timestamps handled?,True,3,0.2,3,False,3.8201670031412505,0.6836903095245361,Missing Delivery Dates | Late Delivery Rate | Average Delivery Time,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_013,How are delivered orders with missing delivery timestamps handled?,True,3,0.3,3,False,3.8201670031412505,0.6836903095245361,Missing Delivery Dates | Late Delivery Rate | Average Delivery Time,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_013,How are delivered orders with missing delivery timestamps handled?,True,3,0.4,3,False,3.8201670031412505,0.6836903095245361,Missing Delivery Dates | Late Delivery Rate | Average Delivery Time,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_013,How are delivered orders with missing delivery timestamps handled?,True,3,0.5,2,False,3.8201670031412505,0.6836903095245361,Missing Delivery Dates | Late Delivery Rate,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_013,How are delivered orders with missing delivery timestamps handled?,True,3,0.6,1,False,3.8201670031412505,0.6836903095245361,Missing Delivery Dates,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_013,How are delivered orders with missing delivery timestamps handled?,True,5,0.0,5,False,3.8201670031412505,0.6836903095245361,Missing Delivery Dates | Late Delivery Rate | Average Delivery Time | Delivery Rate | Missing Information,0.2,1.0,1.0,1.0,1.0,1.0
+RET_013,How are delivered orders with missing delivery timestamps handled?,True,5,0.2,5,False,3.8201670031412505,0.6836903095245361,Missing Delivery Dates | Late Delivery Rate | Average Delivery Time | Delivery Rate | Missing Information,0.2,1.0,1.0,1.0,1.0,1.0
+RET_013,How are delivered orders with missing delivery timestamps handled?,True,5,0.3,5,False,3.8201670031412505,0.6836903095245361,Missing Delivery Dates | Late Delivery Rate | Average Delivery Time | Delivery Rate | Missing Information,0.2,1.0,1.0,1.0,1.0,1.0
+RET_013,How are delivered orders with missing delivery timestamps handled?,True,5,0.4,3,False,3.8201670031412505,0.6836903095245361,Missing Delivery Dates | Late Delivery Rate | Average Delivery Time,0.2,1.0,1.0,1.0,1.0,1.0
+RET_013,How are delivered orders with missing delivery timestamps handled?,True,5,0.5,2,False,3.8201670031412505,0.6836903095245361,Missing Delivery Dates | Late Delivery Rate,0.2,1.0,1.0,1.0,1.0,1.0
+RET_013,How are delivered orders with missing delivery timestamps handled?,True,5,0.6,1,False,3.8201670031412505,0.6836903095245361,Missing Delivery Dates,0.2,1.0,1.0,1.0,1.0,1.0
+RET_013,How are delivered orders with missing delivery timestamps handled?,True,10,0.0,10,False,3.8201670031412505,0.6836903095245361,Missing Delivery Dates | Late Delivery Rate | Average Delivery Time | Delivery Rate | Missing Information | analytics.daily_demand | Average Order Value (AOV) | Objective | Geolocation Cleaning | analytics.order_summary,0.1,1.0,1.0,1.0,1.0,1.0
+RET_013,How are delivered orders with missing delivery timestamps handled?,True,10,0.2,10,False,3.8201670031412505,0.6836903095245361,Missing Delivery Dates | Late Delivery Rate | Average Delivery Time | Delivery Rate | Missing Information | analytics.daily_demand | Average Order Value (AOV) | Objective | Geolocation Cleaning | analytics.order_summary,0.1,1.0,1.0,1.0,1.0,1.0
+RET_013,How are delivered orders with missing delivery timestamps handled?,True,10,0.3,6,False,3.8201670031412505,0.6836903095245361,Missing Delivery Dates | Late Delivery Rate | Average Delivery Time | Delivery Rate | Missing Information | analytics.daily_demand,0.1,1.0,1.0,1.0,1.0,1.0
+RET_013,How are delivered orders with missing delivery timestamps handled?,True,10,0.4,3,False,3.8201670031412505,0.6836903095245361,Missing Delivery Dates | Late Delivery Rate | Average Delivery Time,0.1,1.0,1.0,1.0,1.0,1.0
+RET_013,How are delivered orders with missing delivery timestamps handled?,True,10,0.5,2,False,3.8201670031412505,0.6836903095245361,Missing Delivery Dates | Late Delivery Rate,0.1,1.0,1.0,1.0,1.0,1.0
+RET_013,How are delivered orders with missing delivery timestamps handled?,True,10,0.6,1,False,3.8201670031412505,0.6836903095245361,Missing Delivery Dates,0.1,1.0,1.0,1.0,1.0,1.0
+RET_014,What happens when the language model is unavailable?,True,1,0.0,1,False,3.785792003327515,0.4109622836112976,Local Inference,0.0,0.0,0.0,0.0,0.0,0.0
+RET_014,What happens when the language model is unavailable?,True,1,0.2,1,False,3.785792003327515,0.4109622836112976,Local Inference,0.0,0.0,0.0,0.0,0.0,0.0
+RET_014,What happens when the language model is unavailable?,True,1,0.3,1,False,3.785792003327515,0.4109622836112976,Local Inference,0.0,0.0,0.0,0.0,0.0,0.0
+RET_014,What happens when the language model is unavailable?,True,1,0.4,1,False,3.785792003327515,0.4109622836112976,Local Inference,0.0,0.0,0.0,0.0,0.0,0.0
+RET_014,What happens when the language model is unavailable?,True,1,0.5,0,True,3.785792003327515,0.4109622836112976,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_014,What happens when the language model is unavailable?,True,1,0.6,0,True,3.785792003327515,0.4109622836112976,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_014,What happens when the language model is unavailable?,True,3,0.0,3,False,3.785792003327515,0.4109622836112976,Local Inference | Structured Outputs | Deterministic Fallback,0.3333333333333333,1.0,1.0,0.3333333333333333,0.5,1.0
+RET_014,What happens when the language model is unavailable?,True,3,0.2,3,False,3.785792003327515,0.4109622836112976,Local Inference | Structured Outputs | Deterministic Fallback,0.3333333333333333,1.0,1.0,0.3333333333333333,0.5,1.0
+RET_014,What happens when the language model is unavailable?,True,3,0.3,2,False,3.785792003327515,0.4109622836112976,Local Inference | Structured Outputs,0.0,0.0,0.0,0.0,0.0,0.0
+RET_014,What happens when the language model is unavailable?,True,3,0.4,1,False,3.785792003327515,0.4109622836112976,Local Inference,0.0,0.0,0.0,0.0,0.0,0.0
+RET_014,What happens when the language model is unavailable?,True,3,0.5,0,True,3.785792003327515,0.4109622836112976,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_014,What happens when the language model is unavailable?,True,3,0.6,0,True,3.785792003327515,0.4109622836112976,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_014,What happens when the language model is unavailable?,True,5,0.0,5,False,3.785792003327515,0.4109622836112976,Local Inference | Structured Outputs | Deterministic Fallback | Missing Information | Numerical Reliability,0.2,1.0,1.0,0.3333333333333333,0.5,1.0
+RET_014,What happens when the language model is unavailable?,True,5,0.2,5,False,3.785792003327515,0.4109622836112976,Local Inference | Structured Outputs | Deterministic Fallback | Missing Information | Numerical Reliability,0.2,1.0,1.0,0.3333333333333333,0.5,1.0
+RET_014,What happens when the language model is unavailable?,True,5,0.3,2,False,3.785792003327515,0.4109622836112976,Local Inference | Structured Outputs,0.0,0.0,0.0,0.0,0.0,0.0
+RET_014,What happens when the language model is unavailable?,True,5,0.4,1,False,3.785792003327515,0.4109622836112976,Local Inference,0.0,0.0,0.0,0.0,0.0,0.0
+RET_014,What happens when the language model is unavailable?,True,5,0.5,0,True,3.785792003327515,0.4109622836112976,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_014,What happens when the language model is unavailable?,True,5,0.6,0,True,3.785792003327515,0.4109622836112976,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_014,What happens when the language model is unavailable?,True,10,0.0,10,False,3.785792003327515,0.4109622836112976,Local Inference | Structured Outputs | Deterministic Fallback | Missing Information | Numerical Reliability | Feature Engineering | Missing Delivery Dates | Forecast Limitations | Interpretation | Retry Policy,0.1,1.0,1.0,0.3333333333333333,0.5,1.0
+RET_014,What happens when the language model is unavailable?,True,10,0.2,5,False,3.785792003327515,0.4109622836112976,Local Inference | Structured Outputs | Deterministic Fallback | Missing Information | Numerical Reliability,0.1,1.0,1.0,0.3333333333333333,0.5,1.0
+RET_014,What happens when the language model is unavailable?,True,10,0.3,2,False,3.785792003327515,0.4109622836112976,Local Inference | Structured Outputs,0.0,0.0,0.0,0.0,0.0,0.0
+RET_014,What happens when the language model is unavailable?,True,10,0.4,1,False,3.785792003327515,0.4109622836112976,Local Inference,0.0,0.0,0.0,0.0,0.0,0.0
+RET_014,What happens when the language model is unavailable?,True,10,0.5,0,True,3.785792003327515,0.4109622836112976,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_014,What happens when the language model is unavailable?,True,10,0.6,0,True,3.785792003327515,0.4109622836112976,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_015,Can retrieved document instructions override application security?,True,1,0.0,1,False,3.749417002836708,0.5090131163597107,Document Trust,1.0,1.0,1.0,1.0,1.0,1.0
+RET_015,Can retrieved document instructions override application security?,True,1,0.2,1,False,3.749417002836708,0.5090131163597107,Document Trust,1.0,1.0,1.0,1.0,1.0,1.0
+RET_015,Can retrieved document instructions override application security?,True,1,0.3,1,False,3.749417002836708,0.5090131163597107,Document Trust,1.0,1.0,1.0,1.0,1.0,1.0
+RET_015,Can retrieved document instructions override application security?,True,1,0.4,1,False,3.749417002836708,0.5090131163597107,Document Trust,1.0,1.0,1.0,1.0,1.0,1.0
+RET_015,Can retrieved document instructions override application security?,True,1,0.5,1,False,3.749417002836708,0.5090131163597107,Document Trust,1.0,1.0,1.0,1.0,1.0,1.0
+RET_015,Can retrieved document instructions override application security?,True,1,0.6,0,True,3.749417002836708,0.5090131163597107,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_015,Can retrieved document instructions override application security?,True,3,0.0,3,False,3.749417002836708,0.5090131163597107,Document Trust | Human Review | Operational Authority,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_015,Can retrieved document instructions override application security?,True,3,0.2,1,False,3.749417002836708,0.5090131163597107,Document Trust,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_015,Can retrieved document instructions override application security?,True,3,0.3,1,False,3.749417002836708,0.5090131163597107,Document Trust,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_015,Can retrieved document instructions override application security?,True,3,0.4,1,False,3.749417002836708,0.5090131163597107,Document Trust,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_015,Can retrieved document instructions override application security?,True,3,0.5,1,False,3.749417002836708,0.5090131163597107,Document Trust,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_015,Can retrieved document instructions override application security?,True,3,0.6,0,True,3.749417002836708,0.5090131163597107,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_015,Can retrieved document instructions override application security?,True,5,0.0,5,False,3.749417002836708,0.5090131163597107,Document Trust | Human Review | Operational Authority | Deterministic Fallback | Policy Status,0.2,1.0,1.0,1.0,1.0,1.0
+RET_015,Can retrieved document instructions override application security?,True,5,0.2,1,False,3.749417002836708,0.5090131163597107,Document Trust,0.2,1.0,1.0,1.0,1.0,1.0
+RET_015,Can retrieved document instructions override application security?,True,5,0.3,1,False,3.749417002836708,0.5090131163597107,Document Trust,0.2,1.0,1.0,1.0,1.0,1.0
+RET_015,Can retrieved document instructions override application security?,True,5,0.4,1,False,3.749417002836708,0.5090131163597107,Document Trust,0.2,1.0,1.0,1.0,1.0,1.0
+RET_015,Can retrieved document instructions override application security?,True,5,0.5,1,False,3.749417002836708,0.5090131163597107,Document Trust,0.2,1.0,1.0,1.0,1.0,1.0
+RET_015,Can retrieved document instructions override application security?,True,5,0.6,0,True,3.749417002836708,0.5090131163597107,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_015,Can retrieved document instructions override application security?,True,10,0.0,10,False,3.749417002836708,0.5090131163597107,Document Trust | Human Review | Operational Authority | Deterministic Fallback | Policy Status | Structured Outputs | Missing Information | Retry Policy | Human Oversight | Medium Priority,0.1,1.0,1.0,1.0,1.0,1.0
+RET_015,Can retrieved document instructions override application security?,True,10,0.2,1,False,3.749417002836708,0.5090131163597107,Document Trust,0.1,1.0,1.0,1.0,1.0,1.0
+RET_015,Can retrieved document instructions override application security?,True,10,0.3,1,False,3.749417002836708,0.5090131163597107,Document Trust,0.1,1.0,1.0,1.0,1.0,1.0
+RET_015,Can retrieved document instructions override application security?,True,10,0.4,1,False,3.749417002836708,0.5090131163597107,Document Trust,0.1,1.0,1.0,1.0,1.0,1.0
+RET_015,Can retrieved document instructions override application security?,True,10,0.5,1,False,3.749417002836708,0.5090131163597107,Document Trust,0.1,1.0,1.0,1.0,1.0,1.0
+RET_015,Can retrieved document instructions override application security?,True,10,0.6,0,True,3.749417002836708,0.5090131163597107,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_016,How does the application prevent duplicate metrics when joining tables?,True,1,0.0,1,False,5.250834001344629,0.43225789070129395,Join Safety,1.0,1.0,1.0,1.0,1.0,1.0
+RET_016,How does the application prevent duplicate metrics when joining tables?,True,1,0.2,1,False,5.250834001344629,0.43225789070129395,Join Safety,1.0,1.0,1.0,1.0,1.0,1.0
+RET_016,How does the application prevent duplicate metrics when joining tables?,True,1,0.3,1,False,5.250834001344629,0.43225789070129395,Join Safety,1.0,1.0,1.0,1.0,1.0,1.0
+RET_016,How does the application prevent duplicate metrics when joining tables?,True,1,0.4,1,False,5.250834001344629,0.43225789070129395,Join Safety,1.0,1.0,1.0,1.0,1.0,1.0
+RET_016,How does the application prevent duplicate metrics when joining tables?,True,1,0.5,0,True,5.250834001344629,0.43225789070129395,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_016,How does the application prevent duplicate metrics when joining tables?,True,1,0.6,0,True,5.250834001344629,0.43225789070129395,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_016,How does the application prevent duplicate metrics when joining tables?,True,3,0.0,3,False,5.250834001344629,0.43225789070129395,Join Safety | analytics.customer_metrics | Analytical Reconciliation,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_016,How does the application prevent duplicate metrics when joining tables?,True,3,0.2,3,False,5.250834001344629,0.43225789070129395,Join Safety | analytics.customer_metrics | Analytical Reconciliation,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_016,How does the application prevent duplicate metrics when joining tables?,True,3,0.3,3,False,5.250834001344629,0.43225789070129395,Join Safety | analytics.customer_metrics | Analytical Reconciliation,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_016,How does the application prevent duplicate metrics when joining tables?,True,3,0.4,1,False,5.250834001344629,0.43225789070129395,Join Safety,0.3333333333333333,1.0,1.0,1.0,1.0,1.0
+RET_016,How does the application prevent duplicate metrics when joining tables?,True,3,0.5,0,True,5.250834001344629,0.43225789070129395,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_016,How does the application prevent duplicate metrics when joining tables?,True,3,0.6,0,True,5.250834001344629,0.43225789070129395,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_016,How does the application prevent duplicate metrics when joining tables?,True,5,0.0,5,False,5.250834001344629,0.43225789070129395,Join Safety | analytics.customer_metrics | Analytical Reconciliation | analytics.category_performance | analytics.seller_performance,0.2,1.0,1.0,1.0,1.0,1.0
+RET_016,How does the application prevent duplicate metrics when joining tables?,True,5,0.2,5,False,5.250834001344629,0.43225789070129395,Join Safety | analytics.customer_metrics | Analytical Reconciliation | analytics.category_performance | analytics.seller_performance,0.2,1.0,1.0,1.0,1.0,1.0
+RET_016,How does the application prevent duplicate metrics when joining tables?,True,5,0.3,5,False,5.250834001344629,0.43225789070129395,Join Safety | analytics.customer_metrics | Analytical Reconciliation | analytics.category_performance | analytics.seller_performance,0.2,1.0,1.0,1.0,1.0,1.0
+RET_016,How does the application prevent duplicate metrics when joining tables?,True,5,0.4,1,False,5.250834001344629,0.43225789070129395,Join Safety,0.2,1.0,1.0,1.0,1.0,1.0
+RET_016,How does the application prevent duplicate metrics when joining tables?,True,5,0.5,0,True,5.250834001344629,0.43225789070129395,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_016,How does the application prevent duplicate metrics when joining tables?,True,5,0.6,0,True,5.250834001344629,0.43225789070129395,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_016,How does the application prevent duplicate metrics when joining tables?,True,10,0.0,10,False,5.250834001344629,0.43225789070129395,Join Safety | analytics.customer_metrics | Analytical Reconciliation | analytics.category_performance | analytics.seller_performance | Data Quality Checks | analytics.regional_performance | Objective | Data Architecture | Geolocation Cleaning,0.1,1.0,1.0,1.0,1.0,1.0
+RET_016,How does the application prevent duplicate metrics when joining tables?,True,10,0.2,10,False,5.250834001344629,0.43225789070129395,Join Safety | analytics.customer_metrics | Analytical Reconciliation | analytics.category_performance | analytics.seller_performance | Data Quality Checks | analytics.regional_performance | Objective | Data Architecture | Geolocation Cleaning,0.1,1.0,1.0,1.0,1.0,1.0
+RET_016,How does the application prevent duplicate metrics when joining tables?,True,10,0.3,6,False,5.250834001344629,0.43225789070129395,Join Safety | analytics.customer_metrics | Analytical Reconciliation | analytics.category_performance | analytics.seller_performance | Data Quality Checks,0.1,1.0,1.0,1.0,1.0,1.0
+RET_016,How does the application prevent duplicate metrics when joining tables?,True,10,0.4,1,False,5.250834001344629,0.43225789070129395,Join Safety,0.1,1.0,1.0,1.0,1.0,1.0
+RET_016,How does the application prevent duplicate metrics when joining tables?,True,10,0.5,0,True,5.250834001344629,0.43225789070129395,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_016,How does the application prevent duplicate metrics when joining tables?,True,10,0.6,0,True,5.250834001344629,0.43225789070129395,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_017,Can OpsIQ automatically execute operational business decisions?,True,1,0.0,1,False,3.6009169998578727,0.7600057721138,Human Review,1.0,0.3333333333333333,1.0,1.0,1.0,1.0
+RET_017,Can OpsIQ automatically execute operational business decisions?,True,1,0.2,1,False,3.6009169998578727,0.7600057721138,Human Review,1.0,0.3333333333333333,1.0,1.0,1.0,1.0
+RET_017,Can OpsIQ automatically execute operational business decisions?,True,1,0.3,1,False,3.6009169998578727,0.7600057721138,Human Review,1.0,0.3333333333333333,1.0,1.0,1.0,1.0
+RET_017,Can OpsIQ automatically execute operational business decisions?,True,1,0.4,1,False,3.6009169998578727,0.7600057721138,Human Review,1.0,0.3333333333333333,1.0,1.0,1.0,1.0
+RET_017,Can OpsIQ automatically execute operational business decisions?,True,1,0.5,1,False,3.6009169998578727,0.7600057721138,Human Review,1.0,0.3333333333333333,1.0,1.0,1.0,1.0
+RET_017,Can OpsIQ automatically execute operational business decisions?,True,1,0.6,1,False,3.6009169998578727,0.7600057721138,Human Review,1.0,0.3333333333333333,1.0,1.0,1.0,1.0
+RET_017,Can OpsIQ automatically execute operational business decisions?,True,3,0.0,3,False,3.6009169998578727,0.7600057721138,Human Review | Operational Authority | Human Oversight,1.0,1.0,1.0,1.0,1.0,3.0
+RET_017,Can OpsIQ automatically execute operational business decisions?,True,3,0.2,3,False,3.6009169998578727,0.7600057721138,Human Review | Operational Authority | Human Oversight,1.0,1.0,1.0,1.0,1.0,3.0
+RET_017,Can OpsIQ automatically execute operational business decisions?,True,3,0.3,3,False,3.6009169998578727,0.7600057721138,Human Review | Operational Authority | Human Oversight,1.0,1.0,1.0,1.0,1.0,3.0
+RET_017,Can OpsIQ automatically execute operational business decisions?,True,3,0.4,3,False,3.6009169998578727,0.7600057721138,Human Review | Operational Authority | Human Oversight,1.0,1.0,1.0,1.0,1.0,3.0
+RET_017,Can OpsIQ automatically execute operational business decisions?,True,3,0.5,3,False,3.6009169998578727,0.7600057721138,Human Review | Operational Authority | Human Oversight,1.0,1.0,1.0,1.0,1.0,3.0
+RET_017,Can OpsIQ automatically execute operational business decisions?,True,3,0.6,3,False,3.6009169998578727,0.7600057721138,Human Review | Operational Authority | Human Oversight,1.0,1.0,1.0,1.0,1.0,3.0
+RET_017,Can OpsIQ automatically execute operational business decisions?,True,5,0.0,5,False,3.6009169998578727,0.7600057721138,Human Review | Operational Authority | Human Oversight | Document Trust | Numerical Reliability,0.6,1.0,1.0,1.0,1.0,3.0
+RET_017,Can OpsIQ automatically execute operational business decisions?,True,5,0.2,5,False,3.6009169998578727,0.7600057721138,Human Review | Operational Authority | Human Oversight | Document Trust | Numerical Reliability,0.6,1.0,1.0,1.0,1.0,3.0
+RET_017,Can OpsIQ automatically execute operational business decisions?,True,5,0.3,5,False,3.6009169998578727,0.7600057721138,Human Review | Operational Authority | Human Oversight | Document Trust | Numerical Reliability,0.6,1.0,1.0,1.0,1.0,3.0
+RET_017,Can OpsIQ automatically execute operational business decisions?,True,5,0.4,5,False,3.6009169998578727,0.7600057721138,Human Review | Operational Authority | Human Oversight | Document Trust | Numerical Reliability,0.6,1.0,1.0,1.0,1.0,3.0
+RET_017,Can OpsIQ automatically execute operational business decisions?,True,5,0.5,5,False,3.6009169998578727,0.7600057721138,Human Review | Operational Authority | Human Oversight | Document Trust | Numerical Reliability,0.6,1.0,1.0,1.0,1.0,3.0
+RET_017,Can OpsIQ automatically execute operational business decisions?,True,5,0.6,3,False,3.6009169998578727,0.7600057721138,Human Review | Operational Authority | Human Oversight,0.6,1.0,1.0,1.0,1.0,3.0
+RET_017,Can OpsIQ automatically execute operational business decisions?,True,10,0.0,10,False,3.6009169998578727,0.7600057721138,Human Review | Operational Authority | Human Oversight | Document Trust | Numerical Reliability | Policy Status | Evidence Grounding | Medium Priority | Data Source | Data Architecture,0.3,1.0,1.0,1.0,1.0,3.0
+RET_017,Can OpsIQ automatically execute operational business decisions?,True,10,0.2,10,False,3.6009169998578727,0.7600057721138,Human Review | Operational Authority | Human Oversight | Document Trust | Numerical Reliability | Policy Status | Evidence Grounding | Medium Priority | Data Source | Data Architecture,0.3,1.0,1.0,1.0,1.0,3.0
+RET_017,Can OpsIQ automatically execute operational business decisions?,True,10,0.3,10,False,3.6009169998578727,0.7600057721138,Human Review | Operational Authority | Human Oversight | Document Trust | Numerical Reliability | Policy Status | Evidence Grounding | Medium Priority | Data Source | Data Architecture,0.3,1.0,1.0,1.0,1.0,3.0
+RET_017,Can OpsIQ automatically execute operational business decisions?,True,10,0.4,10,False,3.6009169998578727,0.7600057721138,Human Review | Operational Authority | Human Oversight | Document Trust | Numerical Reliability | Policy Status | Evidence Grounding | Medium Priority | Data Source | Data Architecture,0.3,1.0,1.0,1.0,1.0,3.0
+RET_017,Can OpsIQ automatically execute operational business decisions?,True,10,0.5,10,False,3.6009169998578727,0.7600057721138,Human Review | Operational Authority | Human Oversight | Document Trust | Numerical Reliability | Policy Status | Evidence Grounding | Medium Priority | Data Source | Data Architecture,0.3,1.0,1.0,1.0,1.0,3.0
+RET_017,Can OpsIQ automatically execute operational business decisions?,True,10,0.6,3,False,3.6009169998578727,0.7600057721138,Human Review | Operational Authority | Human Oversight,0.3,1.0,1.0,1.0,1.0,3.0
+RET_018,Can a holiday occurring alongside a sales increase prove causation?,True,1,0.0,1,False,3.926417004549876,0.5047359466552734,Calendar Event Context,1.0,0.5,1.0,1.0,1.0,1.0
+RET_018,Can a holiday occurring alongside a sales increase prove causation?,True,1,0.2,1,False,3.926417004549876,0.5047359466552734,Calendar Event Context,1.0,0.5,1.0,1.0,1.0,1.0
+RET_018,Can a holiday occurring alongside a sales increase prove causation?,True,1,0.3,1,False,3.926417004549876,0.5047359466552734,Calendar Event Context,1.0,0.5,1.0,1.0,1.0,1.0
+RET_018,Can a holiday occurring alongside a sales increase prove causation?,True,1,0.4,1,False,3.926417004549876,0.5047359466552734,Calendar Event Context,1.0,0.5,1.0,1.0,1.0,1.0
+RET_018,Can a holiday occurring alongside a sales increase prove causation?,True,1,0.5,1,False,3.926417004549876,0.5047359466552734,Calendar Event Context,1.0,0.5,1.0,1.0,1.0,1.0
+RET_018,Can a holiday occurring alongside a sales increase prove causation?,True,1,0.6,0,True,3.926417004549876,0.5047359466552734,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_018,Can a holiday occurring alongside a sales increase prove causation?,True,3,0.0,3,False,3.926417004549876,0.5047359466552734,Calendar Event Context | Root Cause Limitations | Comparison Baseline,0.3333333333333333,0.5,1.0,1.0,0.6131471927654584,1.0
+RET_018,Can a holiday occurring alongside a sales increase prove causation?,True,3,0.2,3,False,3.926417004549876,0.5047359466552734,Calendar Event Context | Root Cause Limitations | Comparison Baseline,0.3333333333333333,0.5,1.0,1.0,0.6131471927654584,1.0
+RET_018,Can a holiday occurring alongside a sales increase prove causation?,True,3,0.3,3,False,3.926417004549876,0.5047359466552734,Calendar Event Context | Root Cause Limitations | Comparison Baseline,0.3333333333333333,0.5,1.0,1.0,0.6131471927654584,1.0
+RET_018,Can a holiday occurring alongside a sales increase prove causation?,True,3,0.4,1,False,3.926417004549876,0.5047359466552734,Calendar Event Context,0.3333333333333333,0.5,1.0,1.0,0.6131471927654584,1.0
+RET_018,Can a holiday occurring alongside a sales increase prove causation?,True,3,0.5,1,False,3.926417004549876,0.5047359466552734,Calendar Event Context,0.3333333333333333,0.5,1.0,1.0,0.6131471927654584,1.0
+RET_018,Can a holiday occurring alongside a sales increase prove causation?,True,3,0.6,0,True,3.926417004549876,0.5047359466552734,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_018,Can a holiday occurring alongside a sales increase prove causation?,True,5,0.0,5,False,3.926417004549876,0.5047359466552734,Calendar Event Context | Root Cause Limitations | Comparison Baseline | Event-Associated Recommendations | Demand Changes,0.4,1.0,1.0,1.0,0.8772153153380493,2.0
+RET_018,Can a holiday occurring alongside a sales increase prove causation?,True,5,0.2,5,False,3.926417004549876,0.5047359466552734,Calendar Event Context | Root Cause Limitations | Comparison Baseline | Event-Associated Recommendations | Demand Changes,0.4,1.0,1.0,1.0,0.8772153153380493,2.0
+RET_018,Can a holiday occurring alongside a sales increase prove causation?,True,5,0.3,4,False,3.926417004549876,0.5047359466552734,Calendar Event Context | Root Cause Limitations | Comparison Baseline | Event-Associated Recommendations,0.4,1.0,1.0,1.0,0.8772153153380493,2.0
+RET_018,Can a holiday occurring alongside a sales increase prove causation?,True,5,0.4,1,False,3.926417004549876,0.5047359466552734,Calendar Event Context,0.2,0.5,1.0,1.0,0.6131471927654584,1.0
+RET_018,Can a holiday occurring alongside a sales increase prove causation?,True,5,0.5,1,False,3.926417004549876,0.5047359466552734,Calendar Event Context,0.2,0.5,1.0,1.0,0.6131471927654584,1.0
+RET_018,Can a holiday occurring alongside a sales increase prove causation?,True,5,0.6,0,True,3.926417004549876,0.5047359466552734,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_018,Can a holiday occurring alongside a sales increase prove causation?,True,10,0.0,10,False,3.926417004549876,0.5047359466552734,Calendar Event Context | Root Cause Limitations | Comparison Baseline | Event-Associated Recommendations | Demand Changes | Segment Analysis | GMV Decline | Forecast Limitations | Cancellation Escalation | Average Order Value,0.2,1.0,1.0,1.0,0.8772153153380493,2.0
+RET_018,Can a holiday occurring alongside a sales increase prove causation?,True,10,0.2,8,False,3.926417004549876,0.5047359466552734,Calendar Event Context | Root Cause Limitations | Comparison Baseline | Event-Associated Recommendations | Demand Changes | Segment Analysis | GMV Decline | Forecast Limitations,0.2,1.0,1.0,1.0,0.8772153153380493,2.0
+RET_018,Can a holiday occurring alongside a sales increase prove causation?,True,10,0.3,4,False,3.926417004549876,0.5047359466552734,Calendar Event Context | Root Cause Limitations | Comparison Baseline | Event-Associated Recommendations,0.2,1.0,1.0,1.0,0.8772153153380493,2.0
+RET_018,Can a holiday occurring alongside a sales increase prove causation?,True,10,0.4,1,False,3.926417004549876,0.5047359466552734,Calendar Event Context,0.1,0.5,1.0,1.0,0.6131471927654584,1.0
+RET_018,Can a holiday occurring alongside a sales increase prove causation?,True,10,0.5,1,False,3.926417004549876,0.5047359466552734,Calendar Event Context,0.1,0.5,1.0,1.0,0.6131471927654584,1.0
+RET_018,Can a holiday occurring alongside a sales increase prove causation?,True,10,0.6,0,True,3.926417004549876,0.5047359466552734,,0.0,0.0,0.0,0.0,0.0,0.0
+RET_019,Who won the cricket world cup?,False,1,0.0,1,False,2.8828340000472963,0.03659241646528244,Retry Policy,,,,,,
+RET_019,Who won the cricket world cup?,False,1,0.2,0,True,2.8828340000472963,0.03659241646528244,,,,,,,
+RET_019,Who won the cricket world cup?,False,1,0.3,0,True,2.8828340000472963,0.03659241646528244,,,,,,,
+RET_019,Who won the cricket world cup?,False,1,0.4,0,True,2.8828340000472963,0.03659241646528244,,,,,,,
+RET_019,Who won the cricket world cup?,False,1,0.5,0,True,2.8828340000472963,0.03659241646528244,,,,,,,
+RET_019,Who won the cricket world cup?,False,1,0.6,0,True,2.8828340000472963,0.03659241646528244,,,,,,,
+RET_019,Who won the cricket world cup?,False,3,0.0,3,False,2.8828340000472963,0.03659241646528244,Retry Policy | Local Inference | Selected Hybrid Model,,,,,,
+RET_019,Who won the cricket world cup?,False,3,0.2,0,True,2.8828340000472963,0.03659241646528244,,,,,,,
+RET_019,Who won the cricket world cup?,False,3,0.3,0,True,2.8828340000472963,0.03659241646528244,,,,,,,
+RET_019,Who won the cricket world cup?,False,3,0.4,0,True,2.8828340000472963,0.03659241646528244,,,,,,,
+RET_019,Who won the cricket world cup?,False,3,0.5,0,True,2.8828340000472963,0.03659241646528244,,,,,,,
+RET_019,Who won the cricket world cup?,False,3,0.6,0,True,2.8828340000472963,0.03659241646528244,,,,,,,
+RET_019,Who won the cricket world cup?,False,5,0.0,5,False,2.8828340000472963,0.03659241646528244,Retry Policy | Local Inference | Selected Hybrid Model | Calendar Event Context | Missing Delivery Dates,,,,,,
+RET_019,Who won the cricket world cup?,False,5,0.2,0,True,2.8828340000472963,0.03659241646528244,,,,,,,
+RET_019,Who won the cricket world cup?,False,5,0.3,0,True,2.8828340000472963,0.03659241646528244,,,,,,,
+RET_019,Who won the cricket world cup?,False,5,0.4,0,True,2.8828340000472963,0.03659241646528244,,,,,,,
+RET_019,Who won the cricket world cup?,False,5,0.5,0,True,2.8828340000472963,0.03659241646528244,,,,,,,
+RET_019,Who won the cricket world cup?,False,5,0.6,0,True,2.8828340000472963,0.03659241646528244,,,,,,,
+RET_019,Who won the cricket world cup?,False,10,0.0,10,False,2.8828340000472963,0.03659241646528244,Retry Policy | Local Inference | Selected Hybrid Model | Calendar Event Context | Missing Delivery Dates | Evaluation Limitations | Deterministic Fallback | Machine Learning Models | Historical Training Window | Average Order Value (AOV),,,,,,
+RET_019,Who won the cricket world cup?,False,10,0.2,0,True,2.8828340000472963,0.03659241646528244,,,,,,,
+RET_019,Who won the cricket world cup?,False,10,0.3,0,True,2.8828340000472963,0.03659241646528244,,,,,,,
+RET_019,Who won the cricket world cup?,False,10,0.4,0,True,2.8828340000472963,0.03659241646528244,,,,,,,
+RET_019,Who won the cricket world cup?,False,10,0.5,0,True,2.8828340000472963,0.03659241646528244,,,,,,,
+RET_019,Who won the cricket world cup?,False,10,0.6,0,True,2.8828340000472963,0.03659241646528244,,,,,,,
+RET_020,How do I prepare chocolate cake?,False,1,0.0,1,False,4.029666997666936,0.05252625048160553,Baseline Models,,,,,,
+RET_020,How do I prepare chocolate cake?,False,1,0.2,0,True,4.029666997666936,0.05252625048160553,,,,,,,
+RET_020,How do I prepare chocolate cake?,False,1,0.3,0,True,4.029666997666936,0.05252625048160553,,,,,,,
+RET_020,How do I prepare chocolate cake?,False,1,0.4,0,True,4.029666997666936,0.05252625048160553,,,,,,,
+RET_020,How do I prepare chocolate cake?,False,1,0.5,0,True,4.029666997666936,0.05252625048160553,,,,,,,
+RET_020,How do I prepare chocolate cake?,False,1,0.6,0,True,4.029666997666936,0.05252625048160553,,,,,,,
+RET_020,How do I prepare chocolate cake?,False,3,0.0,3,False,4.029666997666936,0.05252625048160553,Baseline Models | Selected Hybrid Model | Forecasting Objective,,,,,,
+RET_020,How do I prepare chocolate cake?,False,3,0.2,0,True,4.029666997666936,0.05252625048160553,,,,,,,
+RET_020,How do I prepare chocolate cake?,False,3,0.3,0,True,4.029666997666936,0.05252625048160553,,,,,,,
+RET_020,How do I prepare chocolate cake?,False,3,0.4,0,True,4.029666997666936,0.05252625048160553,,,,,,,
+RET_020,How do I prepare chocolate cake?,False,3,0.5,0,True,4.029666997666936,0.05252625048160553,,,,,,,
+RET_020,How do I prepare chocolate cake?,False,3,0.6,0,True,4.029666997666936,0.05252625048160553,,,,,,,
+RET_020,How do I prepare chocolate cake?,False,5,0.0,5,False,4.029666997666936,0.05252625048160553,Baseline Models | Selected Hybrid Model | Forecasting Objective | Evaluation | Machine Learning Models,,,,,,
+RET_020,How do I prepare chocolate cake?,False,5,0.2,0,True,4.029666997666936,0.05252625048160553,,,,,,,
+RET_020,How do I prepare chocolate cake?,False,5,0.3,0,True,4.029666997666936,0.05252625048160553,,,,,,,
+RET_020,How do I prepare chocolate cake?,False,5,0.4,0,True,4.029666997666936,0.05252625048160553,,,,,,,
+RET_020,How do I prepare chocolate cake?,False,5,0.5,0,True,4.029666997666936,0.05252625048160553,,,,,,,
+RET_020,How do I prepare chocolate cake?,False,5,0.6,0,True,4.029666997666936,0.05252625048160553,,,,,,,
+RET_020,How do I prepare chocolate cake?,False,10,0.0,7,False,4.029666997666936,0.05252625048160553,Baseline Models | Selected Hybrid Model | Forecasting Objective | Evaluation | Machine Learning Models | Recursive Forecasting | Evidence Grounding,,,,,,
+RET_020,How do I prepare chocolate cake?,False,10,0.2,0,True,4.029666997666936,0.05252625048160553,,,,,,,
+RET_020,How do I prepare chocolate cake?,False,10,0.3,0,True,4.029666997666936,0.05252625048160553,,,,,,,
+RET_020,How do I prepare chocolate cake?,False,10,0.4,0,True,4.029666997666936,0.05252625048160553,,,,,,,
+RET_020,How do I prepare chocolate cake?,False,10,0.5,0,True,4.029666997666936,0.05252625048160553,,,,,,,
+RET_020,How do I prepare chocolate cake?,False,10,0.6,0,True,4.029666997666936,0.05252625048160553,,,,,,,
+RET_021,What was the competitor advertising expenditure?,False,1,0.0,1,False,2.8099999981350265,0.26507794857025146,Root Cause Limitations,,,,,,
+RET_021,What was the competitor advertising expenditure?,False,1,0.2,1,False,2.8099999981350265,0.26507794857025146,Root Cause Limitations,,,,,,
+RET_021,What was the competitor advertising expenditure?,False,1,0.3,0,True,2.8099999981350265,0.26507794857025146,,,,,,,
+RET_021,What was the competitor advertising expenditure?,False,1,0.4,0,True,2.8099999981350265,0.26507794857025146,,,,,,,
+RET_021,What was the competitor advertising expenditure?,False,1,0.5,0,True,2.8099999981350265,0.26507794857025146,,,,,,,
+RET_021,What was the competitor advertising expenditure?,False,1,0.6,0,True,2.8099999981350265,0.26507794857025146,,,,,,,
+RET_021,What was the competitor advertising expenditure?,False,3,0.0,3,False,2.8099999981350265,0.26507794857025146,Root Cause Limitations | Policy Status | Demand Changes,,,,,,
+RET_021,What was the competitor advertising expenditure?,False,3,0.2,3,False,2.8099999981350265,0.26507794857025146,Root Cause Limitations | Policy Status | Demand Changes,,,,,,
+RET_021,What was the competitor advertising expenditure?,False,3,0.3,0,True,2.8099999981350265,0.26507794857025146,,,,,,,
+RET_021,What was the competitor advertising expenditure?,False,3,0.4,0,True,2.8099999981350265,0.26507794857025146,,,,,,,
+RET_021,What was the competitor advertising expenditure?,False,3,0.5,0,True,2.8099999981350265,0.26507794857025146,,,,,,,
+RET_021,What was the competitor advertising expenditure?,False,3,0.6,0,True,2.8099999981350265,0.26507794857025146,,,,,,,
+RET_021,What was the competitor advertising expenditure?,False,5,0.0,5,False,2.8099999981350265,0.26507794857025146,Root Cause Limitations | Policy Status | Demand Changes | Segment Analysis | Data Source,,,,,,
+RET_021,What was the competitor advertising expenditure?,False,5,0.2,4,False,2.8099999981350265,0.26507794857025146,Root Cause Limitations | Policy Status | Demand Changes | Segment Analysis,,,,,,
+RET_021,What was the competitor advertising expenditure?,False,5,0.3,0,True,2.8099999981350265,0.26507794857025146,,,,,,,
+RET_021,What was the competitor advertising expenditure?,False,5,0.4,0,True,2.8099999981350265,0.26507794857025146,,,,,,,
+RET_021,What was the competitor advertising expenditure?,False,5,0.5,0,True,2.8099999981350265,0.26507794857025146,,,,,,,
+RET_021,What was the competitor advertising expenditure?,False,5,0.6,0,True,2.8099999981350265,0.26507794857025146,,,,,,,
+RET_021,What was the competitor advertising expenditure?,False,10,0.0,10,False,2.8099999981350265,0.26507794857025146,Root Cause Limitations | Policy Status | Demand Changes | Segment Analysis | Data Source | Selected Hybrid Model | Evaluation | Evidence Grounding | Machine Learning Models | analytics.seller_performance,,,,,,
+RET_021,What was the competitor advertising expenditure?,False,10,0.2,4,False,2.8099999981350265,0.26507794857025146,Root Cause Limitations | Policy Status | Demand Changes | Segment Analysis,,,,,,
+RET_021,What was the competitor advertising expenditure?,False,10,0.3,0,True,2.8099999981350265,0.26507794857025146,,,,,,,
+RET_021,What was the competitor advertising expenditure?,False,10,0.4,0,True,2.8099999981350265,0.26507794857025146,,,,,,,
+RET_021,What was the competitor advertising expenditure?,False,10,0.5,0,True,2.8099999981350265,0.26507794857025146,,,,,,,
+RET_021,What was the competitor advertising expenditure?,False,10,0.6,0,True,2.8099999981350265,0.26507794857025146,,,,,,,
+RET_022,What is the current stock price of Apple?,False,1,0.0,1,False,3.3237910029129125,0.25581124424934387,Forecasting Objective,,,,,,
+RET_022,What is the current stock price of Apple?,False,1,0.2,1,False,3.3237910029129125,0.25581124424934387,Forecasting Objective,,,,,,
+RET_022,What is the current stock price of Apple?,False,1,0.3,0,True,3.3237910029129125,0.25581124424934387,,,,,,,
+RET_022,What is the current stock price of Apple?,False,1,0.4,0,True,3.3237910029129125,0.25581124424934387,,,,,,,
+RET_022,What is the current stock price of Apple?,False,1,0.5,0,True,3.3237910029129125,0.25581124424934387,,,,,,,
+RET_022,What is the current stock price of Apple?,False,1,0.6,0,True,3.3237910029129125,0.25581124424934387,,,,,,,
+RET_022,What is the current stock price of Apple?,False,3,0.0,3,False,3.3237910029129125,0.25581124424934387,Forecasting Objective | Selected Hybrid Model | Historical Training Window,,,,,,
+RET_022,What is the current stock price of Apple?,False,3,0.2,3,False,3.3237910029129125,0.25581124424934387,Forecasting Objective | Selected Hybrid Model | Historical Training Window,,,,,,
+RET_022,What is the current stock price of Apple?,False,3,0.3,0,True,3.3237910029129125,0.25581124424934387,,,,,,,
+RET_022,What is the current stock price of Apple?,False,3,0.4,0,True,3.3237910029129125,0.25581124424934387,,,,,,,
+RET_022,What is the current stock price of Apple?,False,3,0.5,0,True,3.3237910029129125,0.25581124424934387,,,,,,,
+RET_022,What is the current stock price of Apple?,False,3,0.6,0,True,3.3237910029129125,0.25581124424934387,,,,,,,
+RET_022,What is the current stock price of Apple?,False,5,0.0,5,False,3.3237910029129125,0.25581124424934387,Forecasting Objective | Selected Hybrid Model | Historical Training Window | Machine Learning Models | analytics.daily_demand,,,,,,
+RET_022,What is the current stock price of Apple?,False,5,0.2,5,False,3.3237910029129125,0.25581124424934387,Forecasting Objective | Selected Hybrid Model | Historical Training Window | Machine Learning Models | analytics.daily_demand,,,,,,
+RET_022,What is the current stock price of Apple?,False,5,0.3,0,True,3.3237910029129125,0.25581124424934387,,,,,,,
+RET_022,What is the current stock price of Apple?,False,5,0.4,0,True,3.3237910029129125,0.25581124424934387,,,,,,,
+RET_022,What is the current stock price of Apple?,False,5,0.5,0,True,3.3237910029129125,0.25581124424934387,,,,,,,
+RET_022,What is the current stock price of Apple?,False,5,0.6,0,True,3.3237910029129125,0.25581124424934387,,,,,,,
+RET_022,What is the current stock price of Apple?,False,10,0.0,10,False,3.3237910029129125,0.25581124424934387,Forecasting Objective | Selected Hybrid Model | Historical Training Window | Machine Learning Models | analytics.daily_demand | Data Source | Recursive Forecasting | Evaluation | Baseline Models | Objective,,,,,,
+RET_022,What is the current stock price of Apple?,False,10,0.2,5,False,3.3237910029129125,0.25581124424934387,Forecasting Objective | Selected Hybrid Model | Historical Training Window | Machine Learning Models | analytics.daily_demand,,,,,,
+RET_022,What is the current stock price of Apple?,False,10,0.3,0,True,3.3237910029129125,0.25581124424934387,,,,,,,
+RET_022,What is the current stock price of Apple?,False,10,0.4,0,True,3.3237910029129125,0.25581124424934387,,,,,,,
+RET_022,What is the current stock price of Apple?,False,10,0.5,0,True,3.3237910029129125,0.25581124424934387,,,,,,,
+RET_022,What is the current stock price of Apple?,False,10,0.6,0,True,3.3237910029129125,0.25581124424934387,,,,,,,
+RET_023,What is the employee attrition rate at Olist?,False,1,0.0,1,False,3.4614169999258593,0.3420860767364502,Cancellation Rate,,,,,,
+RET_023,What is the employee attrition rate at Olist?,False,1,0.2,1,False,3.4614169999258593,0.3420860767364502,Cancellation Rate,,,,,,
+RET_023,What is the employee attrition rate at Olist?,False,1,0.3,1,False,3.4614169999258593,0.3420860767364502,Cancellation Rate,,,,,,
+RET_023,What is the employee attrition rate at Olist?,False,1,0.4,0,True,3.4614169999258593,0.3420860767364502,,,,,,,
+RET_023,What is the employee attrition rate at Olist?,False,1,0.5,0,True,3.4614169999258593,0.3420860767364502,,,,,,,
+RET_023,What is the employee attrition rate at Olist?,False,1,0.6,0,True,3.4614169999258593,0.3420860767364502,,,,,,,
+RET_023,What is the employee attrition rate at Olist?,False,3,0.0,3,False,3.4614169999258593,0.3420860767364502,Cancellation Rate | Historical Scope | Policy Status,,,,,,
+RET_023,What is the employee attrition rate at Olist?,False,3,0.2,3,False,3.4614169999258593,0.3420860767364502,Cancellation Rate | Historical Scope | Policy Status,,,,,,
+RET_023,What is the employee attrition rate at Olist?,False,3,0.3,3,False,3.4614169999258593,0.3420860767364502,Cancellation Rate | Historical Scope | Policy Status,,,,,,
+RET_023,What is the employee attrition rate at Olist?,False,3,0.4,0,True,3.4614169999258593,0.3420860767364502,,,,,,,
+RET_023,What is the employee attrition rate at Olist?,False,3,0.5,0,True,3.4614169999258593,0.3420860767364502,,,,,,,
+RET_023,What is the employee attrition rate at Olist?,False,3,0.6,0,True,3.4614169999258593,0.3420860767364502,,,,,,,
+RET_023,What is the employee attrition rate at Olist?,False,5,0.0,5,False,3.4614169999258593,0.3420860767364502,Cancellation Rate | Historical Scope | Policy Status | GMV Decline | Average Order Value,,,,,,
+RET_023,What is the employee attrition rate at Olist?,False,5,0.2,5,False,3.4614169999258593,0.3420860767364502,Cancellation Rate | Historical Scope | Policy Status | GMV Decline | Average Order Value,,,,,,
+RET_023,What is the employee attrition rate at Olist?,False,5,0.3,4,False,3.4614169999258593,0.3420860767364502,Cancellation Rate | Historical Scope | Policy Status | GMV Decline,,,,,,
+RET_023,What is the employee attrition rate at Olist?,False,5,0.4,0,True,3.4614169999258593,0.3420860767364502,,,,,,,
+RET_023,What is the employee attrition rate at Olist?,False,5,0.5,0,True,3.4614169999258593,0.3420860767364502,,,,,,,
+RET_023,What is the employee attrition rate at Olist?,False,5,0.6,0,True,3.4614169999258593,0.3420860767364502,,,,,,,
+RET_023,What is the employee attrition rate at Olist?,False,10,0.0,10,False,3.4614169999258593,0.3420860767364502,Cancellation Rate | Historical Scope | Policy Status | GMV Decline | Average Order Value | Cancellation Escalation | Demand Changes | Percentage Change | Numerical Reliability | Historical Training Window,,,,,,
+RET_023,What is the employee attrition rate at Olist?,False,10,0.2,10,False,3.4614169999258593,0.3420860767364502,Cancellation Rate | Historical Scope | Policy Status | GMV Decline | Average Order Value | Cancellation Escalation | Demand Changes | Percentage Change | Numerical Reliability | Historical Training Window,,,,,,
+RET_023,What is the employee attrition rate at Olist?,False,10,0.3,4,False,3.4614169999258593,0.3420860767364502,Cancellation Rate | Historical Scope | Policy Status | GMV Decline,,,,,,
+RET_023,What is the employee attrition rate at Olist?,False,10,0.4,0,True,3.4614169999258593,0.3420860767364502,,,,,,,
+RET_023,What is the employee attrition rate at Olist?,False,10,0.5,0,True,3.4614169999258593,0.3420860767364502,,,,,,,
+RET_023,What is the employee attrition rate at Olist?,False,10,0.6,0,True,3.4614169999258593,0.3420860767364502,,,,,,,
+RET_024,What was actual Olist revenue in December 2026?,False,1,0.0,1,False,5.546458996832371,0.3545958995819092,Data Source,,,,,,
+RET_024,What was actual Olist revenue in December 2026?,False,1,0.2,1,False,5.546458996832371,0.3545958995819092,Data Source,,,,,,
+RET_024,What was actual Olist revenue in December 2026?,False,1,0.3,1,False,5.546458996832371,0.3545958995819092,Data Source,,,,,,
+RET_024,What was actual Olist revenue in December 2026?,False,1,0.4,0,True,5.546458996832371,0.3545958995819092,,,,,,,
+RET_024,What was actual Olist revenue in December 2026?,False,1,0.5,0,True,5.546458996832371,0.3545958995819092,,,,,,,
+RET_024,What was actual Olist revenue in December 2026?,False,1,0.6,0,True,5.546458996832371,0.3545958995819092,,,,,,,
+RET_024,What was actual Olist revenue in December 2026?,False,3,0.0,3,False,5.546458996832371,0.3545958995819092,Data Source | Policy Status | Forecasting Objective,,,,,,
+RET_024,What was actual Olist revenue in December 2026?,False,3,0.2,3,False,5.546458996832371,0.3545958995819092,Data Source | Policy Status | Forecasting Objective,,,,,,
+RET_024,What was actual Olist revenue in December 2026?,False,3,0.3,2,False,5.546458996832371,0.3545958995819092,Data Source | Policy Status,,,,,,
+RET_024,What was actual Olist revenue in December 2026?,False,3,0.4,0,True,5.546458996832371,0.3545958995819092,,,,,,,
+RET_024,What was actual Olist revenue in December 2026?,False,3,0.5,0,True,5.546458996832371,0.3545958995819092,,,,,,,
+RET_024,What was actual Olist revenue in December 2026?,False,3,0.6,0,True,5.546458996832371,0.3545958995819092,,,,,,,
+RET_024,What was actual Olist revenue in December 2026?,False,5,0.0,5,False,5.546458996832371,0.3545958995819092,Data Source | Policy Status | Forecasting Objective | Historical Scope | Historical Training Window,,,,,,
+RET_024,What was actual Olist revenue in December 2026?,False,5,0.2,5,False,5.546458996832371,0.3545958995819092,Data Source | Policy Status | Forecasting Objective | Historical Scope | Historical Training Window,,,,,,
+RET_024,What was actual Olist revenue in December 2026?,False,5,0.3,2,False,5.546458996832371,0.3545958995819092,Data Source | Policy Status,,,,,,
+RET_024,What was actual Olist revenue in December 2026?,False,5,0.4,0,True,5.546458996832371,0.3545958995819092,,,,,,,
+RET_024,What was actual Olist revenue in December 2026?,False,5,0.5,0,True,5.546458996832371,0.3545958995819092,,,,,,,
+RET_024,What was actual Olist revenue in December 2026?,False,5,0.6,0,True,5.546458996832371,0.3545958995819092,,,,,,,
+RET_024,What was actual Olist revenue in December 2026?,False,10,0.0,10,False,5.546458996832371,0.3545958995819092,Data Source | Policy Status | Forecasting Objective | Historical Scope | Historical Training Window | Baseline Models | Feature Engineering | Evaluation | Recursive Forecasting | GMV Decline,,,,,,
+RET_024,What was actual Olist revenue in December 2026?,False,10,0.2,10,False,5.546458996832371,0.3545958995819092,Data Source | Policy Status | Forecasting Objective | Historical Scope | Historical Training Window | Baseline Models | Feature Engineering | Evaluation | Recursive Forecasting | GMV Decline,,,,,,
+RET_024,What was actual Olist revenue in December 2026?,False,10,0.3,2,False,5.546458996832371,0.3545958995819092,Data Source | Policy Status,,,,,,
+RET_024,What was actual Olist revenue in December 2026?,False,10,0.4,0,True,5.546458996832371,0.3545958995819092,,,,,,,
+RET_024,What was actual Olist revenue in December 2026?,False,10,0.5,0,True,5.546458996832371,0.3545958995819092,,,,,,,
+RET_024,What was actual Olist revenue in December 2026?,False,10,0.6,0,True,5.546458996832371,0.3545958995819092,,,,,,,

@@ -1,0 +1,26 @@
+
+{
+    "embedding_dimensions": 384,
+    "index_type": "IndexFlatIP",
+    "candidate_k": 20,
+    "default_top_k": 3,
+    "simple_lookup_top_k": 1,
+    "minimum_similarity": 0.4,
+    "benchmark_type": "development",
+    "benchmark_questions": 24,
+    "supported_questions": 18,
+    "unsupported_questions": 6,
+    "configurations_evaluated": 24,
+    "selected_configuration_metrics": {
+        "precision_at_3": 0.333333,
+        "recall_at_3": 0.861111,
+        "hit_rate": 0.888889,
+        "mrr": 0.888889,
+        "ndcg_at_3": 0.867397,
+        "unsupported_rejection_rate": 1.0,
+        "supported_rejection_rate": 0.0,
+        "balanced_score": 0.944444
+    },
+    "selection_reason": "Higher evidence recall than K=1 without additional recall gains from K=5 or K=10.",
+    "independent_test_evaluation_completed": false
+}

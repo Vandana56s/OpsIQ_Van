@@ -1,0 +1,30 @@
+{
+    "total_chunks": 69,
+    "total_documents": 9,
+    "minimum_words": 10,
+    "maximum_words": 53,
+    "average_words": 24.59,
+    "total_indexed_words": 1697,
+    "category_counts": {
+        "definitions": 17,
+        "governance": 16,
+        "methodology": 22,
+        "policies": 14
+    },
+    "document_counts": {
+        "definitions/data_dictionary.md": 9,
+        "definitions/kpi_definitions.md": 8,
+        "governance/ai_governance.md": 9,
+        "governance/data_quality.md": 7,
+        "methodology/anomaly_detection.md": 7,
+        "methodology/forecasting_methodology.md": 9,
+        "methodology/root_cause_analysis.md": 6,
+        "policies/escalation_policy.md": 7,
+        "policies/recommendation_policy.md": 7
+    },
+    "configuration": {
+        "strategy": "section_aware_word_overlap",
+        "max_words": 120,
+        "overlap_words": 20
+    }
+}

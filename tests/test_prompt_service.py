@@ -13,7 +13,10 @@ def test_available_tasks():
 
     tasks = list_available_tasks()
 
-    assert len(tasks) == 9
+    # assert len(tasks) == 9
+    assert len(tasks) == 11
+    assert "rag_evidence" in tasks
+    assert "rag_review" in tasks
 
     assert "router" in tasks
 
@@ -94,7 +97,7 @@ def test_prompt_metadata():
         "router"
     )
 
-    assert metadata["prompt_version"] == "2.0"
+    assert metadata["prompt_version"] == "2.2"
 
     assert metadata["task"] == "router"
 

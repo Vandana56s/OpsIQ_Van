@@ -1,0 +1,93 @@
+{
+    "total_documents": 9,
+    "total_characters": 14774,
+    "category_counts": {
+        "definitions": 2,
+        "governance": 2,
+        "methodology": 3,
+        "policies": 2
+    },
+    "documents": [
+        {
+            "document_id": "6a22b866ca05a00b",
+            "title": "OpsIQ Analytical Data Dictionary",
+            "category": "definitions",
+            "source_path": "definitions/data_dictionary.md",
+            "content_hash": "ea35c8e27e4ca22cc690ec1c0d90674c04c9cfc61b8d26c46901ab8acdfd6c82",
+            "character_count": 1883,
+            "schema_version": "1.0"
+        },
+        {
+            "document_id": "e1709c3962c79262",
+            "title": "OpsIQ Business KPI Definitions",
+            "category": "definitions",
+            "source_path": "definitions/kpi_definitions.md",
+            "content_hash": "ed4bb1ab5d9af6417e2f1b2115d2c1e2ea32d8cd9fd44a592fea512485bc900f",
+            "character_count": 1883,
+            "schema_version": "1.0"
+        },
+        {
+            "document_id": "2bdd16b7f142942e",
+            "title": "OpsIQ AI Governance and Safety",
+            "category": "governance",
+            "source_path": "governance/ai_governance.md",
+            "content_hash": "ba406b82e54eb2cbd8de75873e7d8a9096a94e0caae589efa2f6fb2bd55a5760",
+            "character_count": 1626,
+            "schema_version": "1.0"
+        },
+        {
+            "document_id": "d5deee64d2c60f9d",
+            "title": "OpsIQ Data Quality and Reliability",
+            "category": "governance",
+            "source_path": "governance/data_quality.md",
+            "content_hash": "9eb36de73e72ee76765f7234bbccf0f6677b17a01450b434491a142b3f7308e6",
+            "character_count": 1374,
+            "schema_version": "1.0"
+        },
+        {
+            "document_id": "755435d74fa78dbc",
+            "title": "OpsIQ Anomaly Detection Methodology",
+            "category": "methodology",
+            "source_path": "methodology/anomaly_detection.md",
+            "content_hash": "c73d4db27637510d2c8f7707a5ff9f44bc8aed2e885b89d5b239eda294708ed5",
+            "character_count": 1538,
+            "schema_version": "1.0"
+        },
+        {
+            "document_id": "d94e9488dd4a9880",
+            "title": "OpsIQ Demand Forecasting Methodology",
+            "category": "methodology",
+            "source_path": "methodology/forecasting_methodology.md",
+            "content_hash": "447f0c0a611700d6d3b1f8d6a2c709578d05b80d5b2748b7dc58433c8ca21816",
+            "character_count": 2042,
+            "schema_version": "1.0"
+        },
+        {
+            "document_id": "3cd52adcb468b305",
+            "title": "OpsIQ Root Cause Analysis Methodology",
+            "category": "methodology",
+            "source_path": "methodology/root_cause_analysis.md",
+            "content_hash": "148e6b34465f8137b938a782c679451337a91918a1aa9673358fd765c4423448",
+            "character_count": 1524,
+            "schema_version": "1.0"
+        },
+        {
+            "document_id": "34478becbb9f96f7",
+            "title": "OpsIQ Demonstration Escalation Policy",
+            "category": "policies",
+            "source_path": "policies/escalation_policy.md",
+            "content_hash": "2533be6132e3da0c44915cce8283186b421d0f8ffa440c050b942a5361353d7d",
+            "character_count": 1570,
+            "schema_version": "1.0"
+        },
+        {
+            "document_id": "9c8d541859fb7391",
+            "title": "OpsIQ Recommendation Guidelines",
+            "category": "policies",
+            "source_path": "policies/recommendation_policy.md",
+            "content_hash": "003990911571ff818a0a0d176e11591733bc27d263efd992f14137ba2fcd4edb",
+            "character_count": 1334,
+            "schema_version": "1.0"
+        }
+    ]
+}

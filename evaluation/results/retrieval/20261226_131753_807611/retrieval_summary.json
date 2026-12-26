@@ -1,0 +1,24 @@
+{
+    "benchmark_questions": 24,
+    "configurations_evaluated": 24,
+    "recommended_configuration": {
+        "top_k": 1.0,
+        "threshold": 0.4,
+        "precision_at_k": 0.8888888888888888,
+        "recall_at_k": 0.8240740740740741,
+        "hit_rate": 0.8888888888888888,
+        "mrr": 0.8888888888888888,
+        "ndcg_at_k": 0.8888888888888888,
+        "unsupported_rejection_rate": 1.0,
+        "supported_rejection_rate": 0.0,
+        "average_retrieved_chunks": 0.75,
+        "balanced_score": 0.9444444444444444
+    },
+    "selection_metric": "balanced_hit_and_rejection_rate",
+    "limitations": [
+        "Small manually authored benchmark.",
+        "Relevance labels may be incomplete.",
+        "Configuration selected on development data.",
+        "Similarity does not establish answerability."
+    ]
+}

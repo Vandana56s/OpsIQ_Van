@@ -10,6 +10,8 @@ __pycache__/
 
 # Environment variables
 .env
+.env.*
+!.env.example
 
 # Raw and processed datasets
 data/raw/*
@@ -37,3 +39,9 @@ logs/
 
 # IDE
 .vscode/
+
+# Downloaded embedding models
+artifacts/models/embeddings/
+
+# Generated vector indexes
+artifacts/vector_store/frontend/app_backup.py

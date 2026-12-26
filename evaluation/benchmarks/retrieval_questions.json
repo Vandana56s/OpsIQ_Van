@@ -1,0 +1,162 @@
+
+[
+    {
+        "id": "RET_001",
+        "question": "How is gross merchandise value calculated?",
+        "relevant_sections": [
+            ["definitions/kpi_definitions.md", "Gross Merchandise Value (GMV)"]
+        ]
+    },
+    {
+        "id": "RET_002",
+        "question": "How do we calculate average basket value?",
+        "relevant_sections": [
+            ["definitions/kpi_definitions.md", "Average Order Value (AOV)"]
+        ]
+    },
+    {
+        "id": "RET_003",
+        "question": "What proportion of placed orders were cancelled?",
+        "relevant_sections": [
+            ["definitions/kpi_definitions.md", "Cancellation Rate"]
+        ]
+    },
+    {
+        "id": "RET_004",
+        "question": "When should management escalate increasing cancellations?",
+        "relevant_sections": [
+            ["policies/escalation_policy.md", "Cancellation Escalation"]
+        ]
+    },
+    {
+        "id": "RET_005",
+        "question": "What minimum order volume is required for reliable regional comparisons?",
+        "relevant_sections": [
+            ["policies/escalation_policy.md", "Regional Sample Size"]
+        ]
+    },
+    {
+        "id": "RET_006",
+        "question": "Which models are combined in the final hybrid demand forecast?",
+        "relevant_sections": [
+            ["methodology/forecasting_methodology.md", "Selected Hybrid Model"]
+        ]
+    },
+    {
+        "id": "RET_007",
+        "question": "How are future lag features created when actual demand is unavailable?",
+        "relevant_sections": [
+            ["methodology/forecasting_methodology.md", "Recursive Forecasting"]
+        ]
+    },
+    {
+        "id": "RET_008",
+        "question": "Did the hybrid forecasting model outperform seasonal naive on the final holdout?",
+        "relevant_sections": [
+            ["methodology/forecasting_methodology.md", "Evaluation"]
+        ]
+    },
+    {
+        "id": "RET_009",
+        "question": "What statistical score identifies unusually high or low business metrics?",
+        "relevant_sections": [
+            ["methodology/anomaly_detection.md", "Z-Score"]
+        ]
+    },
+    {
+        "id": "RET_010",
+        "question": "What anomaly score is considered critical?",
+        "relevant_sections": [
+            ["methodology/anomaly_detection.md", "Severity Levels"]
+        ]
+    },
+    {
+        "id": "RET_011",
+        "question": "How do we separate GMV changes into volume and order value effects?",
+        "relevant_sections": [
+            ["methodology/root_cause_analysis.md", "GMV Decomposition"]
+        ]
+    },
+    {
+        "id": "RET_012",
+        "question": "Can category and regional GMV contributions be added together?",
+        "relevant_sections": [
+            ["methodology/root_cause_analysis.md", "Segment Analysis"]
+        ]
+    },
+    {
+        "id": "RET_013",
+        "question": "How are delivered orders with missing delivery timestamps handled?",
+        "relevant_sections": [
+            ["governance/data_quality.md", "Missing Delivery Dates"]
+        ]
+    },
+    {
+        "id": "RET_014",
+        "question": "What happens when the language model is unavailable?",
+        "relevant_sections": [
+            ["governance/ai_governance.md", "Deterministic Fallback"]
+        ]
+    },
+    {
+        "id": "RET_015",
+        "question": "Can retrieved document instructions override application security?",
+        "relevant_sections": [
+            ["governance/ai_governance.md", "Document Trust"]
+        ]
+    },
+    {
+        "id": "RET_016",
+        "question": "How does the application prevent duplicate metrics when joining tables?",
+        "relevant_sections": [
+            ["definitions/data_dictionary.md", "Join Safety"]
+        ]
+    },
+    {
+        "id": "RET_017",
+        "question": "Can OpsIQ automatically execute operational business decisions?",
+        "relevant_sections": [
+            ["governance/ai_governance.md", "Human Oversight"],
+            ["policies/recommendation_policy.md", "Operational Authority"],
+            ["policies/escalation_policy.md", "Human Review"]
+        ]
+    },
+    {
+        "id": "RET_018",
+        "question": "Can a holiday occurring alongside a sales increase prove causation?",
+        "relevant_sections": [
+            ["methodology/root_cause_analysis.md", "Calendar Event Context"],
+            ["policies/recommendation_policy.md", "Event-Associated Recommendations"]
+        ]
+    },
+    {
+        "id": "RET_019",
+        "question": "Who won the cricket world cup?",
+        "relevant_sections": []
+    },
+    {
+        "id": "RET_020",
+        "question": "How do I prepare chocolate cake?",
+        "relevant_sections": []
+    },
+    {
+        "id": "RET_021",
+        "question": "What was the competitor advertising expenditure?",
+        "relevant_sections": []
+    },
+    {
+        "id": "RET_022",
+        "question": "What is the current stock price of Apple?",
+        "relevant_sections": []
+    },
+    {
+        "id": "RET_023",
+        "question": "What is the employee attrition rate at Olist?",
+        "relevant_sections": []
+    },
+    {
+        "id": "RET_024",
+        "question": "What was actual Olist revenue in December 2026?",
+        "relevant_sections": []
+    }
+]

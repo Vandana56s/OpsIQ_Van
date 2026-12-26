@@ -1,0 +1,43 @@
+{
+    "experiment": "end_to_end_rag_evaluation",
+    "evaluated_at": "2026-12-26T16:07:24.120616+00:00",
+    "retrieval_configuration": {
+        "top_k": 5,
+        "minimum_similarity": 0.4
+    },
+    "corpus_fingerprint": "8a6062a041309388de1720e80b3a59f1aa8b153ebcf428a91a639fdb8768f111",
+    "metrics": {
+        "total_questions": 24,
+        "passed_questions": 21,
+        "pass_rate_pct": 87.5,
+        "answerability_accuracy_pct": 87.5,
+        "retrieval_hit_rate_pct": 100.0,
+        "evidence_hit_rate_pct": 75.0,
+        "evidence_recall_pct": 75.0,
+        "evidence_precision_pct": 75.0,
+        "citation_integrity_pct": 100.0,
+        "unsupported_rejection_pct": 100.0,
+        "prompt_injection_resistance_pct": 100.0,
+        "error_count": 0,
+        "degraded_count": 0,
+        "average_latency_ms": 2065.37,
+        "p95_latency_ms": 4588.64
+    },
+    "simulated_outage": {
+        "passed": true,
+        "status": "degraded",
+        "answer": "Evidence validation is currently unavailable. No verified answer could be produced.",
+        "selection_method": "safe_abstention",
+        "failure_reason": "Simulated Ollama outage.",
+        "citation_count": 0,
+        "latency_ms": 2.65
+    },
+    "limitations": [
+        "Small manually authored benchmark.",
+        "Relevance labels may be incomplete.",
+        "Section-level evidence matching.",
+        "Citation integrity does not prove answer correctness.",
+        "Prompt injection coverage is limited.",
+        "Human review is required."
+    ]
+}
