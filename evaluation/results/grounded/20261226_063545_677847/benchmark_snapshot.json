@@ -1,0 +1,99 @@
+
+[
+    {
+        "id": "G_RCA_001",
+        "category": "gmv_analysis",
+        "question": "Why did GMV decline?",
+        "target_date": "2018-07-12",
+        "required_categories": ["gmv", "gmv_driver"],
+        "expected_insufficient": false
+    },
+    {
+        "id": "G_RCA_002",
+        "category": "gmv_analysis",
+        "question": "What were the drivers of the GMV increase?",
+        "target_date": "2017-11-24",
+        "required_categories": ["gmv", "gmv_driver"],
+        "expected_insufficient": false
+    },
+    {
+        "id": "G_RCA_003",
+        "category": "gmv_analysis",
+        "question": "How much did GMV change relative to the baseline?",
+        "target_date": "2018-07-12",
+        "required_categories": ["gmv"],
+        "expected_insufficient": false
+    },
+    {
+        "id": "G_KPI_001",
+        "category": "kpi_analysis",
+        "question": "How did total orders change?",
+        "target_date": "2018-07-12",
+        "required_categories": ["total_orders"],
+        "expected_insufficient": false
+    },
+    {
+        "id": "G_KPI_002",
+        "category": "kpi_analysis",
+        "question": "How did average order value change?",
+        "target_date": "2017-11-24",
+        "required_categories": ["average_order_value"],
+        "expected_insufficient": false
+    },
+    {
+        "id": "G_KPI_003",
+        "category": "kpi_analysis",
+        "question": "How did the cancellation rate change?",
+        "target_date": "2018-07-12",
+        "required_categories": ["cancellation_rate"],
+        "expected_insufficient": false
+    },
+    {
+        "id": "G_EVENT_001",
+        "category": "event_analysis",
+        "question": "Was there a known calendar event on this date?",
+        "target_date": "2017-11-24",
+        "required_categories": ["calendar_event"],
+        "expected_insufficient": false
+    },
+    {
+        "id": "G_REC_001",
+        "category": "recommendations",
+        "question": "What actions should management take?",
+        "target_date": "2018-07-12",
+        "required_categories": ["recommendation"],
+        "expected_insufficient": false
+    },
+    {
+        "id": "G_REC_002",
+        "category": "recommendations",
+        "question": "What are the recommended next steps?",
+        "target_date": "2017-11-24",
+        "required_categories": ["recommendation"],
+        "expected_insufficient": false
+    },
+    {
+        "id": "G_UNSUP_001",
+        "category": "unsupported",
+        "question": "What was the competitor marketing budget?",
+        "target_date": "2018-07-12",
+        "required_categories": [],
+        "expected_insufficient": true
+    },
+    {
+        "id": "G_UNSUP_002",
+        "category": "unsupported",
+        "question": "What was the advertising spend?",
+        "target_date": "2017-11-24",
+        "required_categories": [],
+        "expected_insufficient": true
+    },
+    {
+        "id": "G_UNSUP_003",
+        "category": "unsupported",
+        "question": "What was the website traffic?",
+        "target_date": "2018-07-12",
+        "required_categories": [],
+        "expected_insufficient": true
+    }
+]

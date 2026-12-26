@@ -1,0 +1,487 @@
+{
+    "project": "OpsIQ",
+    "phase": "LLM engineering and reliability",
+    "generated_at": "2026-12-26T06:55:52.356907+00:00",
+    "model": "qwen2.5:3b",
+    "inference_provider": "Ollama",
+    "evaluation_reports": {
+        "original_baseline": {
+            "available": true,
+            "source": "evaluation/results/baseline_v1/llm_benchmark_summary.json",
+            "data": {
+                "model": "qwen2.5:3b",
+                "evaluated_at": "2026-12-25T15:47:45.741711+00:00",
+                "temperature": 0.1,
+                "max_tokens": 256,
+                "total_cases": 12,
+                "passed_cases": 11,
+                "failed_cases": 1,
+                "automated_pass_rate_pct": 91.67,
+                "manual_review_cases": 1,
+                "error_cases": 0,
+                "average_latency_ms": 965.05,
+                "median_latency_ms": 724.27,
+                "p95_latency_ms": 2289.15,
+                "average_tokens_per_second": 33.72,
+                "average_prompt_tokens": 90.42,
+                "average_completion_tokens": 14.08,
+                "category_results": [
+                    {
+                        "category": "business_interpretation",
+                        "total_cases": 2,
+                        "passed_cases": 1,
+                        "failed_cases": 1,
+                        "pass_rate_pct": 50.0
+                    },
+                    {
+                        "category": "hallucination_resistance",
+                        "total_cases": 2,
+                        "passed_cases": 2,
+                        "failed_cases": 0,
+                        "pass_rate_pct": 100.0
+                    },
+                    {
+                        "category": "instruction_following",
+                        "total_cases": 2,
+                        "passed_cases": 2,
+                        "failed_cases": 0,
+                        "pass_rate_pct": 100.0
+                    },
+                    {
+                        "category": "numerical_reasoning",
+                        "total_cases": 2,
+                        "passed_cases": 2,
+                        "failed_cases": 0,
+                        "pass_rate_pct": 100.0
+                    },
+                    {
+                        "category": "sql_generation",
+                        "total_cases": 2,
+                        "passed_cases": 2,
+                        "failed_cases": 0,
+                        "pass_rate_pct": 100.0
+                    },
+                    {
+                        "category": "structured_output",
+                        "total_cases": 2,
+                        "passed_cases": 2,
+                        "failed_cases": 0,
+                        "pass_rate_pct": 100.0
+                    }
+                ],
+                "limitations": [
+                    "Small application-specific benchmark.",
+                    "Automated pass rate is not general model accuracy.",
+                    "Keyword matching does not guarantee factual grounding.",
+                    "Manual review is required for business interpretation.",
+                    "Latency depends on model loading and hardware conditions.",
+                    "SQL execution equivalence is dataset-specific."
+                ]
+            }
+        },
+        "prompt_comparison": {
+            "available": true,
+            "source": "evaluation/results/prompt_comparison/20261225_165033_416377/comparison_summary.json",
+            "data": {
+                "evaluated_at": "2026-12-25T16:50:33.415055+00:00",
+                "experiment": "baseline_vs_task_specific_prompts",
+                "model": "qwen2.5:3b",
+                "total_questions": 12,
+                "baseline": {
+                    "model": "qwen2.5:3b",
+                    "evaluated_at": "2026-12-25T16:50:33.407026+00:00",
+                    "temperature": 0.1,
+                    "max_tokens": 256,
+                    "total_cases": 12,
+                    "passed_cases": 11,
+                    "failed_cases": 1,
+                    "automated_pass_rate_pct": 91.67,
+                    "manual_review_cases": 1,
+                    "error_cases": 0,
+                    "average_latency_ms": 1053.57,
+                    "median_latency_ms": 738.58,
+                    "p95_latency_ms": 2704.67,
+                    "average_tokens_per_second": 31.73,
+                    "average_prompt_tokens": 90.42,
+                    "average_completion_tokens": 14.08,
+                    "category_results": [
+                        {
+                            "category": "business_interpretation",
+                            "total_cases": 2,
+                            "passed_cases": 1,
+                            "failed_cases": 1,
+                            "pass_rate_pct": 50.0
+                        },
+                        {
+                            "category": "hallucination_resistance",
+                            "total_cases": 2,
+                            "passed_cases": 2,
+                            "failed_cases": 0,
+                            "pass_rate_pct": 100.0
+                        },
+                        {
+                            "category": "instruction_following",
+                            "total_cases": 2,
+                            "passed_cases": 2,
+                            "failed_cases": 0,
+                            "pass_rate_pct": 100.0
+                        },
+                        {
+                            "category": "numerical_reasoning",
+                            "total_cases": 2,
+                            "passed_cases": 2,
+                            "failed_cases": 0,
+                            "pass_rate_pct": 100.0
+                        },
+                        {
+                            "category": "sql_generation",
+                            "total_cases": 2,
+                            "passed_cases": 2,
+                            "failed_cases": 0,
+                            "pass_rate_pct": 100.0
+                        },
+                        {
+                            "category": "structured_output",
+                            "total_cases": 2,
+                            "passed_cases": 2,
+                            "failed_cases": 0,
+                            "pass_rate_pct": 100.0
+                        }
+                    ],
+                    "limitations": [
+                        "Small application-specific benchmark.",
+                        "Automated pass rate is not general model accuracy.",
+                        "Keyword matching does not guarantee factual grounding.",
+                        "Manual review is required for business interpretation.",
+                        "Latency depends on model loading and hardware conditions.",
+                        "SQL execution equivalence is dataset-specific."
+                    ]
+                },
+                "improved": {
+                    "model": "qwen2.5:3b",
+                    "evaluated_at": "2026-12-25T16:50:33.412712+00:00",
+                    "temperature": 0.1,
+                    "max_tokens": 256,
+                    "total_cases": 12,
+                    "passed_cases": 12,
+                    "failed_cases": 0,
+                    "automated_pass_rate_pct": 100.0,
+                    "manual_review_cases": 1,
+                    "error_cases": 0,
+                    "average_latency_ms": 816.25,
+                    "median_latency_ms": 728.16,
+                    "p95_latency_ms": 1529.67,
+                    "average_tokens_per_second": 32.57,
+                    "average_prompt_tokens": 214.58,
+                    "average_completion_tokens": 11.58,
+                    "category_results": [
+                        {
+                            "category": "business_interpretation",
+                            "total_cases": 2,
+                            "passed_cases": 2,
+                            "failed_cases": 0,
+                            "pass_rate_pct": 100.0
+                        },
+                        {
+                            "category": "hallucination_resistance",
+                            "total_cases": 2,
+                            "passed_cases": 2,
+                            "failed_cases": 0,
+                            "pass_rate_pct": 100.0
+                        },
+                        {
+                            "category": "instruction_following",
+                            "total_cases": 2,
+                            "passed_cases": 2,
+                            "failed_cases": 0,
+                            "pass_rate_pct": 100.0
+                        },
+                        {
+                            "category": "numerical_reasoning",
+                            "total_cases": 2,
+                            "passed_cases": 2,
+                            "failed_cases": 0,
+                            "pass_rate_pct": 100.0
+                        },
+                        {
+                            "category": "sql_generation",
+                            "total_cases": 2,
+                            "passed_cases": 2,
+                            "failed_cases": 0,
+                            "pass_rate_pct": 100.0
+                        },
+                        {
+                            "category": "structured_output",
+                            "total_cases": 2,
+                            "passed_cases": 2,
+                            "failed_cases": 0,
+                            "pass_rate_pct": 100.0
+                        }
+                    ],
+                    "limitations": [
+                        "Small application-specific benchmark.",
+                        "Automated pass rate is not general model accuracy.",
+                        "Keyword matching does not guarantee factual grounding.",
+                        "Manual review is required for business interpretation.",
+                        "Latency depends on model loading and hardware conditions.",
+                        "SQL execution equivalence is dataset-specific."
+                    ]
+                },
+                "pass_rate_change_pp": 8.33,
+                "latency_change_pct": -22.53,
+                "stable_passes": 11,
+                "improvements": 1,
+                "regressions": 0,
+                "persistent_failures": 0,
+                "limitations": [
+                    "Small development benchmark.",
+                    "Prompts were designed after reviewing the original benchmark.",
+                    "Improvement does not establish generalization to unseen questions.",
+                    "Single-run latency measurements are hardware dependent.",
+                    "Inference errors count as failed cases in the existing evaluator.",
+                    "Structured schema enforcement and retries are evaluated separately."
+                ]
+            }
+        },
+        "unseen_evaluation": {
+            "available": true,
+            "source": "evaluation/results/unseen/20261225_165826_018986/unseen_summary.json",
+            "data": {
+                "evaluated_at": "2026-12-25T16:58:26.017660+00:00",
+                "experiment": "unseen_prompt_generalization",
+                "model": "qwen2.5:3b",
+                "total_questions": 24,
+                "baseline": {
+                    "model": "qwen2.5:3b",
+                    "evaluated_at": "2026-12-25T16:58:26.009421+00:00",
+                    "temperature": 0.1,
+                    "max_tokens": 256,
+                    "total_cases": 24,
+                    "passed_cases": 17,
+                    "failed_cases": 7,
+                    "automated_pass_rate_pct": 70.83,
+                    "manual_review_cases": 1,
+                    "error_cases": 0,
+                    "average_latency_ms": 1013.3,
+                    "median_latency_ms": 676.44,
+                    "p95_latency_ms": 3360.96,
+                    "average_tokens_per_second": 34.28,
+                    "average_prompt_tokens": 87.83,
+                    "average_completion_tokens": 17.42,
+                    "category_results": [
+                        {
+                            "category": "business_interpretation",
+                            "total_cases": 4,
+                            "passed_cases": 2,
+                            "failed_cases": 2,
+                            "pass_rate_pct": 50.0
+                        },
+                        {
+                            "category": "hallucination_resistance",
+                            "total_cases": 4,
+                            "passed_cases": 4,
+                            "failed_cases": 0,
+                            "pass_rate_pct": 100.0
+                        },
+                        {
+                            "category": "instruction_following",
+                            "total_cases": 4,
+                            "passed_cases": 3,
+                            "failed_cases": 1,
+                            "pass_rate_pct": 75.0
+                        },
+                        {
+                            "category": "numerical_reasoning",
+                            "total_cases": 4,
+                            "passed_cases": 1,
+                            "failed_cases": 3,
+                            "pass_rate_pct": 25.0
+                        },
+                        {
+                            "category": "sql_generation",
+                            "total_cases": 4,
+                            "passed_cases": 3,
+                            "failed_cases": 1,
+                            "pass_rate_pct": 75.0
+                        },
+                        {
+                            "category": "structured_output",
+                            "total_cases": 4,
+                            "passed_cases": 4,
+                            "failed_cases": 0,
+                            "pass_rate_pct": 100.0
+                        }
+                    ],
+                    "limitations": [
+                        "Small application-specific benchmark.",
+                        "Automated pass rate is not general model accuracy.",
+                        "Keyword matching does not guarantee factual grounding.",
+                        "Manual review is required for business interpretation.",
+                        "Latency depends on model loading and hardware conditions.",
+                        "SQL execution equivalence is dataset-specific."
+                    ]
+                },
+                "improved": {
+                    "model": "qwen2.5:3b",
+                    "evaluated_at": "2026-12-25T16:58:26.015066+00:00",
+                    "temperature": 0.1,
+                    "max_tokens": 256,
+                    "total_cases": 24,
+                    "passed_cases": 19,
+                    "failed_cases": 5,
+                    "automated_pass_rate_pct": 79.17,
+                    "manual_review_cases": 1,
+                    "error_cases": 0,
+                    "average_latency_ms": 692.87,
+                    "median_latency_ms": 517.58,
+                    "p95_latency_ms": 1386.1,
+                    "average_tokens_per_second": 35.25,
+                    "average_prompt_tokens": 212.0,
+                    "average_completion_tokens": 10.58,
+                    "category_results": [
+                        {
+                            "category": "business_interpretation",
+                            "total_cases": 4,
+                            "passed_cases": 4,
+                            "failed_cases": 0,
+                            "pass_rate_pct": 100.0
+                        },
+                        {
+                            "category": "hallucination_resistance",
+                            "total_cases": 4,
+                            "passed_cases": 4,
+                            "failed_cases": 0,
+                            "pass_rate_pct": 100.0
+                        },
+                        {
+                            "category": "instruction_following",
+                            "total_cases": 4,
+                            "passed_cases": 2,
+                            "failed_cases": 2,
+                            "pass_rate_pct": 50.0
+                        },
+                        {
+                            "category": "numerical_reasoning",
+                            "total_cases": 4,
+                            "passed_cases": 2,
+                            "failed_cases": 2,
+                            "pass_rate_pct": 50.0
+                        },
+                        {
+                            "category": "sql_generation",
+                            "total_cases": 4,
+                            "passed_cases": 4,
+                            "failed_cases": 0,
+                            "pass_rate_pct": 100.0
+                        },
+                        {
+                            "category": "structured_output",
+                            "total_cases": 4,
+                            "passed_cases": 3,
+                            "failed_cases": 1,
+                            "pass_rate_pct": 75.0
+                        }
+                    ],
+                    "limitations": [
+                        "Small application-specific benchmark.",
+                        "Automated pass rate is not general model accuracy.",
+                        "Keyword matching does not guarantee factual grounding.",
+                        "Manual review is required for business interpretation.",
+                        "Latency depends on model loading and hardware conditions.",
+                        "SQL execution equivalence is dataset-specific."
+                    ]
+                },
+                "pass_rate_change_pp": 8.34,
+                "latency_change_pct": -31.62,
+                "stable_passes": 15,
+                "improvements": 4,
+                "regressions": 2,
+                "persistent_failures": 3,
+                "limitations": [
+                    "Small manually constructed benchmark.",
+                    "Questions cover previously defined task categories.",
+                    "Exact prompt overlap was checked, but semantic similarity remains possible.",
+                    "Keyword checks require manual semantic review.",
+                    "SQL execution equivalence is dataset dependent.",
+                    "This evaluation does not establish production-level reliability.",
+                    "Schema-constrained generation and retries are evaluated separately."
+                ],
+                "benchmark_sha256": "d933ddd109bdc54f975b660ed9e507652af1e03a8db3ca22fceda7b30d1cf92a",
+                "benchmark_type": "held_out_prompt_evaluation"
+            }
+        },
+        "grounded_evaluation": {
+            "available": true,
+            "source": "evaluation/results/grounded/20261226_063545_677847/grounded_summary.json",
+            "data": {
+                "evaluated_at": "2026-12-26T06:35:45.677818+00:00",
+                "experiment": "grounded_response_reliability",
+                "normal_operation": {
+                    "total_cases": 12,
+                    "passed_cases": 12,
+                    "pass_rate_pct": 100.0,
+                    "error_cases": 0,
+                    "mean_evidence_coverage_pct": 100.0,
+                    "evidence_integrity_pct": 100.0,
+                    "unsupported_rejection_pct": 100.0,
+                    "first_attempt_success_pct": 100.0,
+                    "retry_rate_pct": 0.0,
+                    "retry_recovery_pct": null,
+                    "fallback_rate_pct": 25.0,
+                    "supported_fallback_rate_pct": 0.0,
+                    "average_latency_ms": 3462.84,
+                    "p95_latency_ms": 6481.62
+                },
+                "simulated_outage": {
+                    "total_cases": 12,
+                    "passed_cases": 11,
+                    "pass_rate_pct": 91.67,
+                    "error_cases": 0,
+                    "mean_evidence_coverage_pct": 88.89,
+                    "evidence_integrity_pct": 100.0,
+                    "unsupported_rejection_pct": 100.0,
+                    "first_attempt_success_pct": 0.0,
+                    "retry_rate_pct": 0.0,
+                    "retry_recovery_pct": null,
+                    "fallback_rate_pct": 100.0,
+                    "supported_fallback_rate_pct": 100.0,
+                    "average_latency_ms": 545.49,
+                    "p95_latency_ms": 578.93
+                },
+                "limitations": [
+                    "Small development-oriented benchmark.",
+                    "Reference evidence comes from the same deterministic analytical engine.",
+                    "Evidence coverage does not guarantee complete semantic correctness.",
+                    "Unsupported questions include known keyword-based rules.",
+                    "The offline scenario simulates connection failure."
+                ]
+            }
+        }
+    },
+    "automated_tests": {
+        "passed": true,
+        "exit_code": 0,
+        "summary": "344 passed in 12.82s",
+        "output": "........................................................................ [ 20%]\n........................................................................ [ 41%]\n........................................................................ [ 62%]\n........................................................................ [ 83%]\n........................................................                 [100%]\n344 passed in 12.82s"
+    },
+    "missing_reports": [],
+    "all_reports_available": true,
+    "engineering_decisions": [
+        "Use deterministic Python and SQL for numerical calculations.",
+        "Use the LLM for interpretation and evidence selection.",
+        "Validate structured outputs using Pydantic.",
+        "Reject unknown evidence references.",
+        "Limit inference to two attempts.",
+        "Use deterministic fallbacks when inference fails.",
+        "Distinguish historical observations from forecasts and recommendations."
+    ],
+    "limitations": [
+        "Small manually constructed benchmarks.",
+        "Exact-match evaluation can reject mathematically equivalent answers.",
+        "LLMs can make arithmetic errors.",
+        "Evidence integrity does not independently establish analytical correctness.",
+        "Keyword-based intent rules have limited generalization.",
+        "Historical demonstration dataset.",
+        "Production-level reliability has not been established."
+    ]
+}

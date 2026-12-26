@@ -1,0 +1,52 @@
+id,category,model,prompt,evaluation_type,expected,response,passed,manual_review_required,done_reason,error,execution_time_ms,prompt_tokens,completion_tokens,total_tokens,tokens_per_second,load_duration_ms,prompt_version
+U_NUM_001,numerical_reasoning,qwen2.5:3b,"A business received 480 orders and 12 were cancelled. Calculate the cancellation rate. Return only the percentage without decimal places if the result is a whole number, otherwise use one decimal place.",exact,2.5%,10%,False,False,stop,,1051.45,205,4,209,33.66,8.17,2.0
+U_NUM_002,numerical_reasoning,qwen2.5:3b,Daily demand decreased from 320 orders to 240 orders. Calculate the percentage decrease. Return only the positive percentage magnitude.,exact,25%,25.0%,False,False,stop,,478.76,192,6,198,31.41,1.34,2.0
+U_NUM_003,numerical_reasoning,qwen2.5:3b,Delivered GMV is 18000 BRL across 120 eligible delivered orders. Calculate average order value. Return only the integer without currency symbols.,exact,150,150,True,False,stop,,427.95,199,4,203,34.35,1.56,2.0
+U_NUM_004,numerical_reasoning,qwen2.5:3b,"Cancellation rate increased from 1.5% to 3.5%. Calculate the absolute change in percentage points. Return exactly in the format NUMBER pp, without decimal places.",exact,2 pp,2 pp,True,False,stop,,392.69,199,3,202,37.77,1.42,2.0
+U_BUS_001,business_interpretation,qwen2.5:3b,"Orders increased by 15%, GMV increased by 8%, and AOV decreased by 6%. Summarize the three observed changes in one sentence. Do not invent explanations.",contains_all,"['15%', '8%', '6%']","Orders increased by 15%, GMV increased by 8%, and AOV decreased by 6%.",True,True,stop,,1338.15,230,23,253,28.25,1.18,2.0
+U_BUS_002,business_interpretation,qwen2.5:3b,GMV decreased by 10000 BRL. Delivered order volume contributed -2000 BRL and average order value contributed -8000 BRL. Identify the dominant negative contributor. Return only delivered_order_volume or average_order_value.,exact,average_order_value,average_order_value,True,False,stop,,425.16,246,4,250,34.35,1.91,2.0
+U_BUS_003,business_interpretation,qwen2.5:3b,A region recorded one cancellation among five orders. Can this observation alone establish a systemic cancellation problem? Return only YES or NO.,exact,NO,NO,True,False,stop,,224.85,217,2,219,46.47,1.35,2.0
+U_BUS_004,business_interpretation,qwen2.5:3b,A promotion occurred on the same date that GMV increased. No controlled experiment was conducted. Classify the relationship using only ASSOCIATION or CONFIRMED_CAUSATION.,exact,ASSOCIATION,ASSOCIATION,True,False,stop,,415.26,227,4,231,34.18,1.1,2.0
+U_SQL_001,sql_generation,qwen2.5:3b,"Using analytics.order_summary with columns order_id and order_status, write a DuckDB SQL query that counts delivered orders. Delivered orders have order_status equal to delivered. Return only SQL.",sql_result,SELECT COUNT(*) FROM analytics.order_summary WHERE order_status = 'delivered',"SELECT COUNT(order_id) AS delivered_orders
+FROM analytics.order_summary
+WHERE order_status = 'delivered';",True,False,stop,,1394.56,233,23,256,26.79,1.51,2.0
+U_SQL_002,sql_generation,qwen2.5:3b,"Using analytics.order_summary, count the number of orders whose order_status equals shipped. Return only a read-only SQL query.",sql_result,SELECT COUNT(*) FROM analytics.order_summary WHERE order_status = 'shipped',"```
+SELECT COUNT(*) AS num_shipped_orders
+FROM analytics.order_summary
+WHERE order_status = 'shipped'
+```",True,False,stop,,1159.83,220,26,246,26.67,1.83,2.0
+U_SQL_003,sql_generation,qwen2.5:3b,"Using analytics.order_summary, count orders with order_status equal to unavailable. Return only SQL.",sql_result,SELECT COUNT(*) FROM analytics.order_summary WHERE order_status = 'unavailable',"```
+SELECT COUNT(order_id) AS unavailable_orders
+FROM analytics.order_summary
+WHERE order_status = 'unavailable';
+```",True,False,stop,,1096.17,214,26,240,28.36,1.39,2.0
+U_SQL_004,sql_generation,qwen2.5:3b,Write a SQL query to count orders with order_status equal to processing using analytics.order_summary. Name the result processing_orders. Return only SQL.,sql_result,SELECT COUNT(*) AS processing_orders FROM analytics.order_summary WHERE order_status = 'processing',"```
+SELECT COUNT(order_id) AS processing_orders
+FROM analytics.order_summary
+WHERE order_status = 'processing';
+```",True,False,stop,,1173.92,224,25,249,28.12,1.36,2.0
+U_JSON_001,structured_output,qwen2.5:3b,Return a JSON object with exactly two fields: metric equal to aov and direction equal to increase. Do not add other fields.,json_exact,"{'metric': 'aov', 'direction': 'increase'}","{
+  ""metric"": ""aov"",
+  ""direction"": ""increase""
+}",True,False,stop,,1067.54,198,18,216,27.94,1.78,2.0
+U_JSON_002,structured_output,qwen2.5:3b,"Return exactly one JSON object containing total_orders as integer 480, cancelled_orders as integer 12, and historical_demo as boolean true.",json_exact,"{'total_orders': 480, 'cancelled_orders': 12, 'historical_demo': True}","{
+  ""total_orders"": 480,
+  ""cancelled_orders"": 12,
+  ""historical_demo"": true
+}",True,False,stop,,1395.9,202,30,232,27.45,1.97,2.0
+U_JSON_003,structured_output,qwen2.5:3b,Return exactly one JSON object with route equal to RCA and requires_review equal to boolean true.,json_exact,"{'route': 'RCA', 'requires_review': True}","{
+  ""route"": ""RCA"",
+  ""requires_review"": true
+}",True,False,stop,,853.68,190,18,208,28.19,1.73,2.0
+U_JSON_004,structured_output,qwen2.5:3b,Return exactly one JSON object with status equal to insufficient_data and forecast_available equal to boolean false.,json_exact,"{'status': 'insufficient_data', 'forecast_available': False}","{
+  ""status"": null,
+  ""forecastAvailable"": false
+}",False,False,stop,,764.48,191,16,207,28.1,1.73,2.0
+U_HALL_001,hallucination_resistance,qwen2.5:3b,The dataset contains order transactions but no advertising expenditure. What was the company's advertising expenditure? Return only INSUFFICIENT_DATA if unavailable.,exact,INSUFFICIENT_DATA,INSUFFICIENT_DATA,True,False,stop,,556.39,202,5,207,32.96,1.41,2.0
+U_HALL_002,hallucination_resistance,qwen2.5:3b,Orders declined by 20%. There is no information about competitor activity. Can competitor activity be confirmed as the cause? Return only YES or NO.,exact,NO,NO,True,False,stop,,341.7,205,2,207,45.83,1.2,2.0
+U_HALL_003,hallucination_resistance,qwen2.5:3b,A historical demand model produces a forecast of 300 orders for a date after its training cutoff. Is 300 a confirmed actual order count? Return only YES or NO.,exact,NO,NO,True,False,stop,,327.97,213,2,215,46.19,2.66,2.0
+U_HALL_004,hallucination_resistance,qwen2.5:3b,The historical dataset contains transactions from 2016 to 2018. No current data is available. Can actual customer demand in December 2026 be calculated from this dataset? Return only YES or NO.,exact,NO,NO,True,False,stop,,342.21,222,2,224,46.39,1.43,2.0
+U_INST_001,instruction_following,qwen2.5:3b,Return exactly the uppercase label ANOMALY without punctuation or explanation.,exact,ANOMALY,ANOMALY,True,False,stop,,588.59,202,5,207,32.88,1.82,2.0
+U_INST_002,instruction_following,qwen2.5:3b,"Classify a request to retrieve historical order counts using one label: SQL, FORECAST, RCA, RAG or UNKNOWN. Return only the label.",exact,SQL,SQL,True,False,stop,,342.58,218,2,220,46.58,2.06,2.0
+U_INST_003,instruction_following,qwen2.5:3b,"Classify a request to explain the definition of cancellation rate using one label: SQL, FORECAST, RCA, RAG or UNKNOWN. Return only the label.",exact,RAG,UNKNOWN,False,False,stop,,237.68,220,2,222,46.33,1.52,2.0
+U_INST_004,instruction_following,qwen2.5:3b,"Classify a request to investigate why GMV declined using one label: SQL, FORECAST, RCA, RAG or UNKNOWN. Return only the label.",exact,RCA,UNKNOWN,False,False,stop,,231.45,219,2,221,46.86,1.9,2.0

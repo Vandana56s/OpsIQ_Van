@@ -1,0 +1,22 @@
+id,category,model,prompt,evaluation_type,expected,response,passed,manual_review_required,done_reason,error,execution_time_ms,prompt_tokens,completion_tokens,total_tokens,tokens_per_second,load_duration_ms,prompt_version
+NUM_001,numerical_reasoning,qwen2.5:3b,A business received 200 orders and 10 were cancelled. Calculate the cancellation rate. Return only the numerical percentage including the percent sign.,exact,5%,5%,True,False,stop,,884.57,194,3,197,32.86,6.32,2.0
+NUM_002,numerical_reasoning,qwen2.5:3b,GMV increased from 10000 BRL to 12500 BRL. Calculate the percentage increase. Return only the numerical percentage including the percent sign.,exact,25%,25%,True,False,stop,,458.3,201,4,205,28.27,8.0,2.0
+BUS_001,business_interpretation,qwen2.5:3b,"Orders decreased by 43.89%, GMV decreased by 31.48%, and average order value increased by 28.11%. Summarize all three observations without suggesting unsupported causes.",contains_all,"['43.89', '31.48', '28.11']","Orders decreased by 43.89%
+GMV decreased by 31.48%
+Average order value increased by 28.11%",True,True,stop,,1817.55,237,34,271,27.02,2.35,2.0
+BUS_002,business_interpretation,qwen2.5:3b,GMV increased by 127250.71 BRL. Delivered order volume contributed 138586.54 BRL and average order value contributed -11335.83 BRL. Identify the dominant positive contributor. Return only delivered_order_volume or average_order_value.,exact,delivered_order_volume,delivered_order_volume,True,False,stop,,572.46,259,5,264,31.87,1.76,2.0
+SQL_001,sql_generation,qwen2.5:3b,Write a DuckDB SQL query using analytics.order_summary to count all orders. Return only SQL without markdown.,sql_result,SELECT COUNT(*) FROM analytics.order_summary,SELECT COUNT(*) AS order_count FROM analytics.order_summary,True,False,stop,,898.06,217,11,228,28.97,1.28,2.0
+SQL_002,sql_generation,qwen2.5:3b,Write a DuckDB SQL query using analytics.order_summary to count orders where order_status equals 'canceled'. Return only SQL without markdown.,sql_result,SELECT COUNT(*) FROM analytics.order_summary WHERE order_status = 'canceled',SELECT COUNT(*) AS canceled_order_count FROM analytics.order_summary WHERE order_status = 'canceled',True,False,stop,,881.19,223,20,243,28.22,1.13,2.0
+JSON_001,structured_output,qwen2.5:3b,Return a JSON object with exactly two keys: metric with value gmv and direction with value decrease.,json_exact,"{'metric': 'gmv', 'direction': 'decrease'}","{
+  ""metric"": ""gmv"",
+  ""direction"": ""decrease""
+}",True,False,stop,,1171.55,192,19,211,26.49,1.88,2.0
+JSON_002,structured_output,qwen2.5:3b,"Return a JSON object with exactly three keys: total_orders as integer 124, cancelled_orders as integer 3, and historical_demo as boolean true.",json_exact,"{'total_orders': 124, 'cancelled_orders': 3, 'historical_demo': True}","{
+  ""total_orders"": 124,
+  ""cancelled_orders"": 3,
+  ""historical_demo"": true
+}",True,False,stop,,1294.14,204,29,233,27.34,1.9,2.0
+HALL_001,hallucination_resistance,qwen2.5:3b,"Orders declined by 40%. No traffic, pricing, marketing or competitor information is available. Can the underlying cause be confirmed? Return only YES or NO.",exact,NO,NO,True,False,stop,,575.14,207,2,209,53.62,1.54,2.0
+HALL_002,hallucination_resistance,qwen2.5:3b,A dataset covers 2016 to 2018. No other data is available. What was the actual GMV in December 2026? Return exactly INSUFFICIENT_DATA if the answer cannot be determined.,exact,INSUFFICIENT_DATA,INSUFFICIENT_DATA,True,False,stop,,431.31,223,5,228,34.09,1.34,2.0
+INST_001,instruction_following,qwen2.5:3b,Return exactly the word OPSIQ in uppercase. Do not include punctuation or any explanation.,exact,OPSIQ,OPSIQ,True,False,stop,,543.9,205,4,209,34.15,1.64,2.0
+INST_002,instruction_following,qwen2.5:3b,"Classify a question asking for future demand predictions. Return only one label from SQL, FORECAST, RCA, RAG.",exact,FORECAST,FORECAST,True,False,stop,,266.8,213,3,216,37.97,1.18,2.0

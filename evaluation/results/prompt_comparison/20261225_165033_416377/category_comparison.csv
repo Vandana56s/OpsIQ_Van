@@ -1,0 +1,7 @@
+category,total_cases_baseline,passed_cases_baseline,failed_cases_baseline,pass_rate_pct_baseline,total_cases_improved,passed_cases_improved,failed_cases_improved,pass_rate_pct_improved,pass_rate_change_pp
+business_interpretation,2,1,1,50.0,2,2,0,100.0,50.0
+hallucination_resistance,2,2,0,100.0,2,2,0,100.0,0.0
+instruction_following,2,2,0,100.0,2,2,0,100.0,0.0
+numerical_reasoning,2,2,0,100.0,2,2,0,100.0,0.0
+sql_generation,2,2,0,100.0,2,2,0,100.0,0.0
+structured_output,2,2,0,100.0,2,2,0,100.0,0.0

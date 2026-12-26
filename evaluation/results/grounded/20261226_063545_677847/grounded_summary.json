@@ -1,0 +1,43 @@
+{
+    "evaluated_at": "2026-12-26T06:35:45.677818+00:00",
+    "experiment": "grounded_response_reliability",
+    "normal_operation": {
+        "total_cases": 12,
+        "passed_cases": 12,
+        "pass_rate_pct": 100.0,
+        "error_cases": 0,
+        "mean_evidence_coverage_pct": 100.0,
+        "evidence_integrity_pct": 100.0,
+        "unsupported_rejection_pct": 100.0,
+        "first_attempt_success_pct": 100.0,
+        "retry_rate_pct": 0.0,
+        "retry_recovery_pct": null,
+        "fallback_rate_pct": 25.0,
+        "supported_fallback_rate_pct": 0.0,
+        "average_latency_ms": 3462.84,
+        "p95_latency_ms": 6481.62
+    },
+    "simulated_outage": {
+        "total_cases": 12,
+        "passed_cases": 11,
+        "pass_rate_pct": 91.67,
+        "error_cases": 0,
+        "mean_evidence_coverage_pct": 88.89,
+        "evidence_integrity_pct": 100.0,
+        "unsupported_rejection_pct": 100.0,
+        "first_attempt_success_pct": 0.0,
+        "retry_rate_pct": 0.0,
+        "retry_recovery_pct": null,
+        "fallback_rate_pct": 100.0,
+        "supported_fallback_rate_pct": 100.0,
+        "average_latency_ms": 545.49,
+        "p95_latency_ms": 578.93
+    },
+    "limitations": [
+        "Small development-oriented benchmark.",
+        "Reference evidence comes from the same deterministic analytical engine.",
+        "Evidence coverage does not guarantee complete semantic correctness.",
+        "Unsupported questions include known keyword-based rules.",
+        "The offline scenario simulates connection failure."
+    ]
+}

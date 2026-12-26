@@ -13,7 +13,7 @@ def test_available_tasks():
 
     tasks = list_available_tasks()
 
-    assert len(tasks) == 8
+    assert len(tasks) == 9
 
     assert "router" in tasks
 

@@ -1,0 +1,9 @@
+id,category,model_baseline,prompt_baseline,evaluation_type_baseline,expected_baseline,response_baseline,passed_baseline,manual_review_required_baseline,done_reason_baseline,error_baseline,execution_time_ms_baseline,prompt_tokens_baseline,completion_tokens_baseline,total_tokens_baseline,tokens_per_second_baseline,load_duration_ms_baseline,prompt_version_baseline,model_improved,prompt_improved,evaluation_type_improved,expected_improved,response_improved,passed_improved,manual_review_required_improved,done_reason_improved,error_improved,execution_time_ms_improved,prompt_tokens_improved,completion_tokens_improved,total_tokens_improved,tokens_per_second_improved,load_duration_ms_improved,prompt_version_improved,result_change,latency_change_ms
+U_INST_004,instruction_following,qwen2.5:3b,"Classify a request to investigate why GMV declined using one label: SQL, FORECAST, RCA, RAG or UNKNOWN. Return only the label.",exact,RCA,RCA,True,False,stop,,267.46,88,3,91,37.42,2.62,baseline_v1,qwen2.5:3b,"Classify a request to investigate why GMV declined using one label: SQL, FORECAST, RCA, RAG or UNKNOWN. Return only the label.",exact,RCA,UNKNOWN,False,False,stop,,231.45,219,2,221,46.86,1.9,2.0,regression,-36.00999999999999
+U_JSON_004,structured_output,qwen2.5:3b,Return exactly one JSON object with status equal to insufficient_data and forecast_available equal to boolean false.,json_exact,"{'status': 'insufficient_data', 'forecast_available': False}","{
+  ""status"": ""insufficient_data"",
+  ""forecast_available"": false
+}",True,False,stop,,867.62,76,19,95,28.65,1.71,baseline_v1,qwen2.5:3b,Return exactly one JSON object with status equal to insufficient_data and forecast_available equal to boolean false.,json_exact,"{'status': 'insufficient_data', 'forecast_available': False}","{
+  ""status"": null,
+  ""forecastAvailable"": false
+}",False,False,stop,,764.48,191,16,207,28.1,1.73,2.0,regression,-103.13999999999999

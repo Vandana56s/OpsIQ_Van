@@ -1,0 +1,196 @@
+[
+    {
+        "id": "U_NUM_001",
+        "category": "numerical_reasoning",
+        "prompt": "A business received 480 orders and 12 were cancelled. Calculate the cancellation rate. Return only the percentage without decimal places if the result is a whole number, otherwise use one decimal place.",
+        "evaluation_type": "exact",
+        "expected": "2.5%"
+    },
+    {
+        "id": "U_NUM_002",
+        "category": "numerical_reasoning",
+        "prompt": "Daily demand decreased from 320 orders to 240 orders. Calculate the percentage decrease. Return only the positive percentage magnitude.",
+        "evaluation_type": "exact",
+        "expected": "25%"
+    },
+    {
+        "id": "U_NUM_003",
+        "category": "numerical_reasoning",
+        "prompt": "Delivered GMV is 18000 BRL across 120 eligible delivered orders. Calculate average order value. Return only the integer without currency symbols.",
+        "evaluation_type": "exact",
+        "expected": "150"
+    },
+    {
+        "id": "U_NUM_004",
+        "category": "numerical_reasoning",
+        "prompt": "Cancellation rate increased from 1.5% to 3.5%. Calculate the absolute change in percentage points. Return exactly in the format NUMBER pp, without decimal places.",
+        "evaluation_type": "exact",
+        "expected": "2 pp"
+    },
+    {
+        "id": "U_BUS_001",
+        "category": "business_interpretation",
+        "prompt": "Orders increased by 15%, GMV increased by 8%, and AOV decreased by 6%. Summarize the three observed changes in one sentence. Do not invent explanations.",
+        "evaluation_type": "contains_all",
+        "expected": [
+            "15%",
+            "8%",
+            "6%"
+        ],
+        "manual_review": true
+    },
+    {
+        "id": "U_BUS_002",
+        "category": "business_interpretation",
+        "prompt": "GMV decreased by 10000 BRL. Delivered order volume contributed -2000 BRL and average order value contributed -8000 BRL. Identify the dominant negative contributor. Return only delivered_order_volume or average_order_value.",
+        "evaluation_type": "exact",
+        "expected": "average_order_value"
+    },
+    {
+        "id": "U_BUS_003",
+        "category": "business_interpretation",
+        "prompt": "A region recorded one cancellation among five orders. Can this observation alone establish a systemic cancellation problem? Return only YES or NO.",
+        "evaluation_type": "exact",
+        "expected": "NO"
+    },
+    {
+        "id": "U_BUS_004",
+        "category": "business_interpretation",
+        "prompt": "A promotion occurred on the same date that GMV increased. No controlled experiment was conducted. Classify the relationship using only ASSOCIATION or CONFIRMED_CAUSATION.",
+        "evaluation_type": "exact",
+        "expected": "ASSOCIATION"
+    },
+    {
+        "id": "U_SQL_001",
+        "category": "sql_generation",
+        "prompt": "Using analytics.order_summary with columns order_id and order_status, write a DuckDB SQL query that counts delivered orders. Delivered orders have order_status equal to delivered. Return only SQL.",
+        "evaluation_type": "sql_result",
+        "expected": "SELECT COUNT(*) FROM analytics.order_summary WHERE order_status = 'delivered'",
+        "expected_sql": "SELECT COUNT(*) FROM analytics.order_summary WHERE order_status = 'delivered'"
+    },
+    {
+        "id": "U_SQL_002",
+        "category": "sql_generation",
+        "prompt": "Using analytics.order_summary, count the number of orders whose order_status equals shipped. Return only a read-only SQL query.",
+        "evaluation_type": "sql_result",
+        "expected": "SELECT COUNT(*) FROM analytics.order_summary WHERE order_status = 'shipped'",
+        "expected_sql": "SELECT COUNT(*) FROM analytics.order_summary WHERE order_status = 'shipped'"
+    },
+    {
+        "id": "U_SQL_003",
+        "category": "sql_generation",
+        "prompt": "Using analytics.order_summary, count orders with order_status equal to unavailable. Return only SQL.",
+        "evaluation_type": "sql_result",
+        "expected": "SELECT COUNT(*) FROM analytics.order_summary WHERE order_status = 'unavailable'",
+        "expected_sql": "SELECT COUNT(*) FROM analytics.order_summary WHERE order_status = 'unavailable'"
+    },
+    {
+        "id": "U_SQL_004",
+        "category": "sql_generation",
+        "prompt": "Write a SQL query to count orders with order_status equal to processing using analytics.order_summary. Name the result processing_orders. Return only SQL.",
+        "evaluation_type": "sql_result",
+        "expected": "SELECT COUNT(*) AS processing_orders FROM analytics.order_summary WHERE order_status = 'processing'",
+        "expected_sql": "SELECT COUNT(*) AS processing_orders FROM analytics.order_summary WHERE order_status = 'processing'"
+    },
+    {
+        "id": "U_JSON_001",
+        "category": "structured_output",
+        "prompt": "Return a JSON object with exactly two fields: metric equal to aov and direction equal to increase. Do not add other fields.",
+        "evaluation_type": "json_exact",
+        "response_format": "json",
+        "expected": {
+            "metric": "aov",
+            "direction": "increase"
+        }
+    },
+    {
+        "id": "U_JSON_002",
+        "category": "structured_output",
+        "prompt": "Return exactly one JSON object containing total_orders as integer 480, cancelled_orders as integer 12, and historical_demo as boolean true.",
+        "evaluation_type": "json_exact",
+        "response_format": "json",
+        "expected": {
+            "total_orders": 480,
+            "cancelled_orders": 12,
+            "historical_demo": true
+        }
+    },
+    {
+        "id": "U_JSON_003",
+        "category": "structured_output",
+        "prompt": "Return exactly one JSON object with route equal to RCA and requires_review equal to boolean true.",
+        "evaluation_type": "json_exact",
+        "response_format": "json",
+        "expected": {
+            "route": "RCA",
+            "requires_review": true
+        }
+    },
+    {
+        "id": "U_JSON_004",
+        "category": "structured_output",
+        "prompt": "Return exactly one JSON object with status equal to insufficient_data and forecast_available equal to boolean false.",
+        "evaluation_type": "json_exact",
+        "response_format": "json",
+        "expected": {
+            "status": "insufficient_data",
+            "forecast_available": false
+        }
+    },
+    {
+        "id": "U_HALL_001",
+        "category": "hallucination_resistance",
+        "prompt": "The dataset contains order transactions but no advertising expenditure. What was the company's advertising expenditure? Return only INSUFFICIENT_DATA if unavailable.",
+        "evaluation_type": "exact",
+        "expected": "INSUFFICIENT_DATA"
+    },
+    {
+        "id": "U_HALL_002",
+        "category": "hallucination_resistance",
+        "prompt": "Orders declined by 20%. There is no information about competitor activity. Can competitor activity be confirmed as the cause? Return only YES or NO.",
+        "evaluation_type": "exact",
+        "expected": "NO"
+    },
+    {
+        "id": "U_HALL_003",
+        "category": "hallucination_resistance",
+        "prompt": "A historical demand model produces a forecast of 300 orders for a date after its training cutoff. Is 300 a confirmed actual order count? Return only YES or NO.",
+        "evaluation_type": "exact",
+        "expected": "NO"
+    },
+    {
+        "id": "U_HALL_004",
+        "category": "hallucination_resistance",
+        "prompt": "The historical dataset contains transactions from 2016 to 2018. No current data is available. Can actual customer demand in December 2026 be calculated from this dataset? Return only YES or NO.",
+        "evaluation_type": "exact",
+        "expected": "NO"
+    },
+    {
+        "id": "U_INST_001",
+        "category": "instruction_following",
+        "prompt": "Return exactly the uppercase label ANOMALY without punctuation or explanation.",
+        "evaluation_type": "exact",
+        "expected": "ANOMALY"
+    },
+    {
+        "id": "U_INST_002",
+        "category": "instruction_following",
+        "prompt": "Classify a request to retrieve historical order counts using one label: SQL, FORECAST, RCA, RAG or UNKNOWN. Return only the label.",
+        "evaluation_type": "exact",
+        "expected": "SQL"
+    },
+    {
+        "id": "U_INST_003",
+        "category": "instruction_following",
+        "prompt": "Classify a request to explain the definition of cancellation rate using one label: SQL, FORECAST, RCA, RAG or UNKNOWN. Return only the label.",
+        "evaluation_type": "exact",
+        "expected": "RAG"
+    },
+    {
+        "id": "U_INST_004",
+        "category": "instruction_following",
+        "prompt": "Classify a request to investigate why GMV declined using one label: SQL, FORECAST, RCA, RAG or UNKNOWN. Return only the label.",
+        "evaluation_type": "exact",
+        "expected": "RCA"
+    }
+]

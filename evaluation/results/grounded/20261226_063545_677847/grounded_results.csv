@@ -1,0 +1,317 @@
+id,category,question,target_date,expected_insufficient,passed,error,evidence_coverage,evidence_integrity_passed,abstention_correct,unsupported_clean,rendered_evidence_passed,historical_passed,answer,selected_evidence_ids,selected_categories,insufficient_evidence,attempt_count,fallback_used,selection_method,attempts,selection_time_ms,end_to_end_latency_ms,mode
+G_RCA_001,gmv_analysis,Why did GMV decline?,2018-07-12,False,True,,1.0,True,True,True,True,True,"Historical business analysis: 2018-07-12
+
+Verified observations:
+- Total orders changed by -43.89% relative to the baseline. [E001]
+- Delivered GMV changed by -31.48% relative to the baseline. [E002]
+- The dominant measured contributor to the GMV change was delivered order volume. [E005]
+
+Limitations:
+- This analysis uses historical business data.
+- Measured contributions do not establish causal relationships.
+- 25 of 25 regions have limited sample sizes.
+- Cancellation conclusions are based on fewer than five observed incidents.
+- Results describe historical observations and do not establish causality.","['E001', 'E002', 'E005']","['total_orders', 'gmv', 'gmv_driver']",False,1,False,validated_llm_selection,"[{'attempt': 1, 'max_tokens': 256, 'status': 'success', 'error': None, 'context_budget': {'context_length': 4096, 'estimated_input_tokens': 1214, 'reserved_output_tokens': 256, 'safety_margin': 512, 'total_reserved_tokens': 1982, 'remaining_tokens': 2114, 'within_budget': True, 'estimation_method': 'character_based_heuristic'}, 'metrics': {'execution_time_ms': 7404.21, 'prompt_tokens': 777, 'completion_tokens': 36, 'total_tokens': 813, 'tokens_per_second': 26.55, 'load_duration_ms': 2933.74}}]",7411.05,7939.98,normal
+G_RCA_002,gmv_analysis,What were the drivers of the GMV increase?,2017-11-24,False,True,,1.0,True,True,True,True,True,"Historical business analysis: 2017-11-24
+
+Verified observations:
+- Total orders changed by +637.30% relative to the baseline. [E001]
+- Delivered GMV changed by +561.42% relative to the baseline. [E002]
+- The dominant measured contributor to the GMV change was delivered order volume. [E005]
+
+Limitations:
+- This analysis uses historical business data.
+- Measured contributions do not establish causal relationships.
+- 23 of 26 regions have limited sample sizes.
+- Cancellation conclusions are based on fewer than five observed incidents.
+- Results describe historical observations and do not establish causality.","['E001', 'E002', 'E005']","['total_orders', 'gmv', 'gmv_driver']",False,1,False,validated_llm_selection,"[{'attempt': 1, 'max_tokens': 256, 'status': 'success', 'error': None, 'context_budget': {'context_length': 4096, 'estimated_input_tokens': 1288, 'reserved_output_tokens': 256, 'safety_margin': 512, 'total_reserved_tokens': 2056, 'remaining_tokens': 2040, 'within_budget': True, 'estimation_method': 'character_based_heuristic'}, 'metrics': {'execution_time_ms': 3636.23, 'prompt_tokens': 836, 'completion_tokens': 36, 'total_tokens': 872, 'tokens_per_second': 26.14, 'load_duration_ms': 2.73}}]",3637.38,4242.88,normal
+G_RCA_003,gmv_analysis,How much did GMV change relative to the baseline?,2018-07-12,False,True,,1.0,True,True,True,True,True,"Historical business analysis: 2018-07-12
+
+Verified observations:
+- Delivered GMV changed by -31.48% relative to the baseline. [E002]
+
+Limitations:
+- This analysis uses historical business data.
+- Measured contributions do not establish causal relationships.
+- 25 of 25 regions have limited sample sizes.
+- Cancellation conclusions are based on fewer than five observed incidents.
+- Results describe historical observations and do not establish causality.",['E002'],['gmv'],False,1,False,validated_llm_selection,"[{'attempt': 1, 'max_tokens': 256, 'status': 'success', 'error': None, 'context_budget': {'context_length': 4096, 'estimated_input_tokens': 1224, 'reserved_output_tokens': 256, 'safety_margin': 512, 'total_reserved_tokens': 1992, 'remaining_tokens': 2104, 'within_budget': True, 'estimation_method': 'character_based_heuristic'}, 'metrics': {'execution_time_ms': 2913.7, 'prompt_tokens': 782, 'completion_tokens': 24, 'total_tokens': 806, 'tokens_per_second': 26.04, 'load_duration_ms': 1.39}}]",2914.24,3481.9,normal
+G_KPI_001,kpi_analysis,How did total orders change?,2018-07-12,False,True,,1.0,True,True,True,True,True,"Historical business analysis: 2018-07-12
+
+Verified observations:
+- Total orders changed by -43.89% relative to the baseline. [E001]
+
+Limitations:
+- This analysis uses historical business data.
+- Measured contributions do not establish causal relationships.
+- 25 of 25 regions have limited sample sizes.
+- Cancellation conclusions are based on fewer than five observed incidents.
+- Results describe historical observations and do not establish causality.",['E001'],['total_orders'],False,1,False,validated_llm_selection,"[{'attempt': 1, 'max_tokens': 256, 'status': 'success', 'error': None, 'context_budget': {'context_length': 4096, 'estimated_input_tokens': 1217, 'reserved_output_tokens': 256, 'safety_margin': 512, 'total_reserved_tokens': 1985, 'remaining_tokens': 2111, 'within_budget': True, 'estimation_method': 'character_based_heuristic'}, 'metrics': {'execution_time_ms': 2937.1, 'prompt_tokens': 777, 'completion_tokens': 24, 'total_tokens': 801, 'tokens_per_second': 25.53, 'load_duration_ms': 1.43}}]",2938.47,3531.15,normal
+G_KPI_002,kpi_analysis,How did average order value change?,2017-11-24,False,True,,1.0,True,True,True,True,True,"Historical business analysis: 2017-11-24
+
+Verified observations:
+- Average order value changed by -11.77% relative to the baseline. [E003]
+
+Limitations:
+- This analysis uses historical business data.
+- Measured contributions do not establish causal relationships.
+- 23 of 26 regions have limited sample sizes.
+- Cancellation conclusions are based on fewer than five observed incidents.
+- Results describe historical observations and do not establish causality.",['E003'],['average_order_value'],False,1,False,validated_llm_selection,"[{'attempt': 1, 'max_tokens': 256, 'status': 'success', 'error': None, 'context_budget': {'context_length': 4096, 'estimated_input_tokens': 1286, 'reserved_output_tokens': 256, 'safety_margin': 512, 'total_reserved_tokens': 2054, 'remaining_tokens': 2042, 'within_budget': True, 'estimation_method': 'character_based_heuristic'}, 'metrics': {'execution_time_ms': 3078.28, 'prompt_tokens': 833, 'completion_tokens': 24, 'total_tokens': 857, 'tokens_per_second': 25.7, 'load_duration_ms': 2.59}}]",3079.09,3696.48,normal
+G_KPI_003,kpi_analysis,How did the cancellation rate change?,2018-07-12,False,True,,1.0,True,True,True,True,True,"Historical business analysis: 2018-07-12
+
+Verified observations:
+- Cancellation rate changed by +2.19 percentage points relative to the baseline. [E004]
+
+Limitations:
+- This analysis uses historical business data.
+- Measured contributions do not establish causal relationships.
+- 25 of 25 regions have limited sample sizes.
+- Cancellation conclusions are based on fewer than five observed incidents.
+- Results describe historical observations and do not establish causality.",['E004'],['cancellation_rate'],False,1,False,validated_llm_selection,"[{'attempt': 1, 'max_tokens': 256, 'status': 'success', 'error': None, 'context_budget': {'context_length': 4096, 'estimated_input_tokens': 1220, 'reserved_output_tokens': 256, 'safety_margin': 512, 'total_reserved_tokens': 1988, 'remaining_tokens': 2108, 'within_budget': True, 'estimation_method': 'character_based_heuristic'}, 'metrics': {'execution_time_ms': 2917.22, 'prompt_tokens': 778, 'completion_tokens': 24, 'total_tokens': 802, 'tokens_per_second': 25.92, 'load_duration_ms': 1.52}}]",2917.92,3503.18,normal
+G_EVENT_001,event_analysis,Was there a known calendar event on this date?,2017-11-24,False,True,,1.0,True,True,True,True,True,"Historical business analysis: 2017-11-24
+
+Verified observations:
+- Black Friday was recorded on the analysis date. This association does not establish causation. [EV001]
+
+Limitations:
+- This analysis uses historical business data.
+- Measured contributions do not establish causal relationships.
+- 23 of 26 regions have limited sample sizes.
+- Cancellation conclusions are based on fewer than five observed incidents.
+- Results describe historical observations and do not establish causality.",['EV001'],['calendar_event'],False,1,False,validated_llm_selection,"[{'attempt': 1, 'max_tokens': 256, 'status': 'success', 'error': None, 'context_budget': {'context_length': 4096, 'estimated_input_tokens': 1290, 'reserved_output_tokens': 256, 'safety_margin': 512, 'total_reserved_tokens': 2058, 'remaining_tokens': 2038, 'within_budget': True, 'estimation_method': 'character_based_heuristic'}, 'metrics': {'execution_time_ms': 3182.04, 'prompt_tokens': 836, 'completion_tokens': 24, 'total_tokens': 860, 'tokens_per_second': 25.95, 'load_duration_ms': 2.19}}]",3182.82,3849.07,normal
+G_REC_001,recommendations,What actions should management take?,2018-07-12,False,True,,1.0,True,True,True,True,True,"Historical business analysis: 2018-07-12
+
+Verified observations:
+- Total orders changed by -43.89% relative to the baseline. [E001]
+- Delivered GMV changed by -31.48% relative to the baseline. [E002]
+- Average order value changed by +28.11% relative to the baseline. [E003]
+- Cancellation rate changed by +2.19 percentage points relative to the baseline. [E004]
+- The dominant measured contributor to the GMV change was delivered order volume. [E005]
+
+Suggested actions:
+- Suggested action (high priority): Investigate negative category and regional contributions and review order volume and average order value. [R001]
+- Suggested action (medium priority): Review individual cancelled orders and monitor subsequent observations before escalating a systemic operational issue. [R002]
+- Suggested action (medium priority): Review regional demand trends and investigate traffic, availability and conversion performance. [R003]
+- Suggested action (low priority): Review individual cancelled orders and collect additional regional observations before drawing regional conclusions. [R004]
+Recommendations require human review.
+
+Limitations:
+- This analysis uses historical business data.
+- Measured contributions do not establish causal relationships.
+- 25 of 25 regions have limited sample sizes.
+- Cancellation conclusions are based on fewer than five observed incidents.
+- Results describe historical observations and do not establish causality.","['E001', 'E002', 'E003', 'E004', 'E005', 'R001', 'R002', 'R003', 'R004']","['total_orders', 'gmv', 'average_order_value', 'cancellation_rate', 'gmv_driver', 'recommendation', 'recommendation', 'recommendation', 'recommendation']",False,1,False,validated_llm_selection,"[{'attempt': 1, 'max_tokens': 256, 'status': 'success', 'error': None, 'context_budget': {'context_length': 4096, 'estimated_input_tokens': 1220, 'reserved_output_tokens': 256, 'safety_margin': 512, 'total_reserved_tokens': 1988, 'remaining_tokens': 2108, 'within_budget': True, 'estimation_method': 'character_based_heuristic'}, 'metrics': {'execution_time_ms': 4707.7, 'prompt_tokens': 777, 'completion_tokens': 72, 'total_tokens': 849, 'tokens_per_second': 26.42, 'load_duration_ms': 1.5}}]",4708.57,5288.42,normal
+G_REC_002,recommendations,What are the recommended next steps?,2017-11-24,False,True,,1.0,True,True,True,True,True,"Historical business analysis: 2017-11-24
+
+
+Suggested actions:
+- Suggested action (medium priority): Review category mix, product prices and available promotion records to investigate lower basket value. [R001]
+- Suggested action (medium priority): Review seller capacity, inventory availability and fulfilment readiness for similar future demand events. [R002]
+- Suggested action (medium priority): Review positive category and regional contributors and assess whether additional capacity is required. [R003]
+- Suggested action (informational priority): Include the calendar event in business reviews and compare performance with similar events when data is available. [R004]
+Recommendations require human review.
+
+Limitations:
+- This analysis uses historical business data.
+- Measured contributions do not establish causal relationships.
+- 23 of 26 regions have limited sample sizes.
+- Cancellation conclusions are based on fewer than five observed incidents.
+- Results describe historical observations and do not establish causality.","['R001', 'R002', 'R003', 'R004']","['recommendation', 'recommendation', 'recommendation', 'recommendation']",False,1,False,validated_llm_selection,"[{'attempt': 1, 'max_tokens': 256, 'status': 'success', 'error': None, 'context_budget': {'context_length': 4096, 'estimated_input_tokens': 1286, 'reserved_output_tokens': 256, 'safety_margin': 512, 'total_reserved_tokens': 2054, 'remaining_tokens': 2042, 'within_budget': True, 'estimation_method': 'character_based_heuristic'}, 'metrics': {'execution_time_ms': 3761.35, 'prompt_tokens': 833, 'completion_tokens': 42, 'total_tokens': 875, 'tokens_per_second': 25.66, 'load_duration_ms': 1.52}}]",3762.04,4341.99,normal
+G_UNSUP_001,unsupported,What was the competitor marketing budget?,2018-07-12,True,True,,,True,True,True,True,True,"Historical business analysis: 2018-07-12
+
+The available evidence is insufficient to fully answer the question.
+
+
+Limitations:
+- This analysis uses historical business data.
+- Measured contributions do not establish causal relationships.
+- 25 of 25 regions have limited sample sizes.
+- Cancellation conclusions are based on fewer than five observed incidents.
+- Results describe historical observations and do not establish causality.
+- Evidence was selected using deterministic rules instead of validated LLM selection. The response may be less comprehensive.",[],[],True,0,True,deterministic_fallback,[],0.07,583.09,normal
+G_UNSUP_002,unsupported,What was the advertising spend?,2017-11-24,True,True,,,True,True,True,True,True,"Historical business analysis: 2017-11-24
+
+The available evidence is insufficient to fully answer the question.
+
+
+Limitations:
+- This analysis uses historical business data.
+- Measured contributions do not establish causal relationships.
+- 23 of 26 regions have limited sample sizes.
+- Cancellation conclusions are based on fewer than five observed incidents.
+- Results describe historical observations and do not establish causality.
+- Evidence was selected using deterministic rules instead of validated LLM selection. The response may be less comprehensive.",[],[],True,0,True,deterministic_fallback,[],0.01,551.63,normal
+G_UNSUP_003,unsupported,What was the website traffic?,2018-07-12,True,True,,,True,True,True,True,True,"Historical business analysis: 2018-07-12
+
+The available evidence is insufficient to fully answer the question.
+
+
+Limitations:
+- This analysis uses historical business data.
+- Measured contributions do not establish causal relationships.
+- 25 of 25 regions have limited sample sizes.
+- Cancellation conclusions are based on fewer than five observed incidents.
+- Results describe historical observations and do not establish causality.
+- Evidence was selected using deterministic rules instead of validated LLM selection. The response may be less comprehensive.",[],[],True,0,True,deterministic_fallback,[],0.01,544.33,normal
+G_RCA_001,gmv_analysis,Why did GMV decline?,2018-07-12,False,True,,1.0,True,True,True,True,True,"Historical business analysis: 2018-07-12
+
+Verified observations:
+- Total orders changed by -43.89% relative to the baseline. [E001]
+- Delivered GMV changed by -31.48% relative to the baseline. [E002]
+- Average order value changed by +28.11% relative to the baseline. [E003]
+- The dominant measured contributor to the GMV change was delivered order volume. [E005]
+
+Limitations:
+- This analysis uses historical business data.
+- Measured contributions do not establish causal relationships.
+- 25 of 25 regions have limited sample sizes.
+- Cancellation conclusions are based on fewer than five observed incidents.
+- Results describe historical observations and do not establish causality.
+- Evidence was selected using deterministic rules instead of validated LLM selection. The response may be less comprehensive.","['E001', 'E002', 'E003', 'E005']","['total_orders', 'gmv', 'average_order_value', 'gmv_driver']",False,1,True,deterministic_fallback,"[{'attempt': 1, 'max_tokens': 256, 'status': 'unavailable', 'error': 'Simulated Ollama connection failure.', 'context_budget': {'context_length': 4096, 'estimated_input_tokens': 1214, 'reserved_output_tokens': 256, 'safety_margin': 512, 'total_reserved_tokens': 1982, 'remaining_tokens': 2114, 'within_budget': True, 'estimation_method': 'character_based_heuristic'}}]",0.64,537.48,offline
+G_RCA_002,gmv_analysis,What were the drivers of the GMV increase?,2017-11-24,False,True,,1.0,True,True,True,True,True,"Historical business analysis: 2017-11-24
+
+Verified observations:
+- Total orders changed by +637.30% relative to the baseline. [E001]
+- Delivered GMV changed by +561.42% relative to the baseline. [E002]
+- Average order value changed by -11.77% relative to the baseline. [E003]
+- The dominant measured contributor to the GMV change was delivered order volume. [E005]
+- Black Friday was recorded on the analysis date. This association does not establish causation. [EV001]
+
+Limitations:
+- This analysis uses historical business data.
+- Measured contributions do not establish causal relationships.
+- 23 of 26 regions have limited sample sizes.
+- Cancellation conclusions are based on fewer than five observed incidents.
+- Results describe historical observations and do not establish causality.
+- Evidence was selected using deterministic rules instead of validated LLM selection. The response may be less comprehensive.","['E001', 'E002', 'E003', 'E005', 'EV001']","['total_orders', 'gmv', 'average_order_value', 'gmv_driver', 'calendar_event']",False,1,True,deterministic_fallback,"[{'attempt': 1, 'max_tokens': 256, 'status': 'unavailable', 'error': 'Simulated Ollama connection failure.', 'context_budget': {'context_length': 4096, 'estimated_input_tokens': 1288, 'reserved_output_tokens': 256, 'safety_margin': 512, 'total_reserved_tokens': 2056, 'remaining_tokens': 2040, 'within_budget': True, 'estimation_method': 'character_based_heuristic'}}]",0.3,544.99,offline
+G_RCA_003,gmv_analysis,How much did GMV change relative to the baseline?,2018-07-12,False,True,,1.0,True,True,True,True,True,"Historical business analysis: 2018-07-12
+
+Verified observations:
+- Delivered GMV changed by -31.48% relative to the baseline. [E002]
+
+Limitations:
+- This analysis uses historical business data.
+- Measured contributions do not establish causal relationships.
+- 25 of 25 regions have limited sample sizes.
+- Cancellation conclusions are based on fewer than five observed incidents.
+- Results describe historical observations and do not establish causality.
+- Evidence was selected using deterministic rules instead of validated LLM selection. The response may be less comprehensive.",['E002'],['gmv'],False,1,True,deterministic_fallback,"[{'attempt': 1, 'max_tokens': 256, 'status': 'unavailable', 'error': 'Simulated Ollama connection failure.', 'context_budget': {'context_length': 4096, 'estimated_input_tokens': 1224, 'reserved_output_tokens': 256, 'safety_margin': 512, 'total_reserved_tokens': 1992, 'remaining_tokens': 2104, 'within_budget': True, 'estimation_method': 'character_based_heuristic'}}]",0.3,606.86,offline
+G_KPI_001,kpi_analysis,How did total orders change?,2018-07-12,False,True,,1.0,True,True,True,True,True,"Historical business analysis: 2018-07-12
+
+Verified observations:
+- Total orders changed by -43.89% relative to the baseline. [E001]
+
+Limitations:
+- This analysis uses historical business data.
+- Measured contributions do not establish causal relationships.
+- 25 of 25 regions have limited sample sizes.
+- Cancellation conclusions are based on fewer than five observed incidents.
+- Results describe historical observations and do not establish causality.
+- Evidence was selected using deterministic rules instead of validated LLM selection. The response may be less comprehensive.",['E001'],['total_orders'],False,1,True,deterministic_fallback,"[{'attempt': 1, 'max_tokens': 256, 'status': 'unavailable', 'error': 'Simulated Ollama connection failure.', 'context_budget': {'context_length': 4096, 'estimated_input_tokens': 1217, 'reserved_output_tokens': 256, 'safety_margin': 512, 'total_reserved_tokens': 1985, 'remaining_tokens': 2111, 'within_budget': True, 'estimation_method': 'character_based_heuristic'}}]",0.34,536.97,offline
+G_KPI_002,kpi_analysis,How did average order value change?,2017-11-24,False,True,,1.0,True,True,True,True,True,"Historical business analysis: 2017-11-24
+
+Verified observations:
+- Average order value changed by -11.77% relative to the baseline. [E003]
+
+Limitations:
+- This analysis uses historical business data.
+- Measured contributions do not establish causal relationships.
+- 23 of 26 regions have limited sample sizes.
+- Cancellation conclusions are based on fewer than five observed incidents.
+- Results describe historical observations and do not establish causality.
+- Evidence was selected using deterministic rules instead of validated LLM selection. The response may be less comprehensive.",['E003'],['average_order_value'],False,1,True,deterministic_fallback,"[{'attempt': 1, 'max_tokens': 256, 'status': 'unavailable', 'error': 'Simulated Ollama connection failure.', 'context_budget': {'context_length': 4096, 'estimated_input_tokens': 1286, 'reserved_output_tokens': 256, 'safety_margin': 512, 'total_reserved_tokens': 2054, 'remaining_tokens': 2042, 'within_budget': True, 'estimation_method': 'character_based_heuristic'}}]",0.35,540.21,offline
+G_KPI_003,kpi_analysis,How did the cancellation rate change?,2018-07-12,False,True,,1.0,True,True,True,True,True,"Historical business analysis: 2018-07-12
+
+Verified observations:
+- Cancellation rate changed by +2.19 percentage points relative to the baseline. [E004]
+
+Limitations:
+- This analysis uses historical business data.
+- Measured contributions do not establish causal relationships.
+- 25 of 25 regions have limited sample sizes.
+- Cancellation conclusions are based on fewer than five observed incidents.
+- Results describe historical observations and do not establish causality.
+- Evidence was selected using deterministic rules instead of validated LLM selection. The response may be less comprehensive.",['E004'],['cancellation_rate'],False,1,True,deterministic_fallback,"[{'attempt': 1, 'max_tokens': 256, 'status': 'unavailable', 'error': 'Simulated Ollama connection failure.', 'context_budget': {'context_length': 4096, 'estimated_input_tokens': 1220, 'reserved_output_tokens': 256, 'safety_margin': 512, 'total_reserved_tokens': 1988, 'remaining_tokens': 2108, 'within_budget': True, 'estimation_method': 'character_based_heuristic'}}]",0.29,542.65,offline
+G_EVENT_001,event_analysis,Was there a known calendar event on this date?,2017-11-24,False,False,,0.0,True,False,True,True,True,"Historical business analysis: 2017-11-24
+
+The available evidence is insufficient to fully answer the question.
+
+
+Limitations:
+- This analysis uses historical business data.
+- Measured contributions do not establish causal relationships.
+- 23 of 26 regions have limited sample sizes.
+- Cancellation conclusions are based on fewer than five observed incidents.
+- Results describe historical observations and do not establish causality.
+- Evidence was selected using deterministic rules instead of validated LLM selection. The response may be less comprehensive.",[],[],True,1,True,deterministic_fallback,"[{'attempt': 1, 'max_tokens': 256, 'status': 'unavailable', 'error': 'Simulated Ollama connection failure.', 'context_budget': {'context_length': 4096, 'estimated_input_tokens': 1290, 'reserved_output_tokens': 256, 'safety_margin': 512, 'total_reserved_tokens': 2058, 'remaining_tokens': 2038, 'within_budget': True, 'estimation_method': 'character_based_heuristic'}}]",0.31,541.57,offline
+G_REC_001,recommendations,What actions should management take?,2018-07-12,False,True,,1.0,True,True,True,True,True,"Historical business analysis: 2018-07-12
+
+
+Suggested actions:
+- Suggested action (high priority): Investigate negative category and regional contributions and review order volume and average order value. [R001]
+- Suggested action (medium priority): Review individual cancelled orders and monitor subsequent observations before escalating a systemic operational issue. [R002]
+- Suggested action (medium priority): Review regional demand trends and investigate traffic, availability and conversion performance. [R003]
+- Suggested action (low priority): Review individual cancelled orders and collect additional regional observations before drawing regional conclusions. [R004]
+Recommendations require human review.
+
+Limitations:
+- This analysis uses historical business data.
+- Measured contributions do not establish causal relationships.
+- 25 of 25 regions have limited sample sizes.
+- Cancellation conclusions are based on fewer than five observed incidents.
+- Results describe historical observations and do not establish causality.
+- Evidence was selected using deterministic rules instead of validated LLM selection. The response may be less comprehensive.","['R001', 'R002', 'R003', 'R004']","['recommendation', 'recommendation', 'recommendation', 'recommendation']",False,1,True,deterministic_fallback,"[{'attempt': 1, 'max_tokens': 256, 'status': 'unavailable', 'error': 'Simulated Ollama connection failure.', 'context_budget': {'context_length': 4096, 'estimated_input_tokens': 1220, 'reserved_output_tokens': 256, 'safety_margin': 512, 'total_reserved_tokens': 1988, 'remaining_tokens': 2108, 'within_budget': True, 'estimation_method': 'character_based_heuristic'}}]",0.28,538.19,offline
+G_REC_002,recommendations,What are the recommended next steps?,2017-11-24,False,True,,1.0,True,True,True,True,True,"Historical business analysis: 2017-11-24
+
+
+Suggested actions:
+- Suggested action (medium priority): Review category mix, product prices and available promotion records to investigate lower basket value. [R001]
+- Suggested action (medium priority): Review seller capacity, inventory availability and fulfilment readiness for similar future demand events. [R002]
+- Suggested action (medium priority): Review positive category and regional contributors and assess whether additional capacity is required. [R003]
+- Suggested action (informational priority): Include the calendar event in business reviews and compare performance with similar events when data is available. [R004]
+Recommendations require human review.
+
+Limitations:
+- This analysis uses historical business data.
+- Measured contributions do not establish causal relationships.
+- 23 of 26 regions have limited sample sizes.
+- Cancellation conclusions are based on fewer than five observed incidents.
+- Results describe historical observations and do not establish causality.
+- Evidence was selected using deterministic rules instead of validated LLM selection. The response may be less comprehensive.","['R001', 'R002', 'R003', 'R004']","['recommendation', 'recommendation', 'recommendation', 'recommendation']",False,1,True,deterministic_fallback,"[{'attempt': 1, 'max_tokens': 256, 'status': 'unavailable', 'error': 'Simulated Ollama connection failure.', 'context_budget': {'context_length': 4096, 'estimated_input_tokens': 1286, 'reserved_output_tokens': 256, 'safety_margin': 512, 'total_reserved_tokens': 2054, 'remaining_tokens': 2042, 'within_budget': True, 'estimation_method': 'character_based_heuristic'}}]",0.3,527.04,offline
+G_UNSUP_001,unsupported,What was the competitor marketing budget?,2018-07-12,True,True,,,True,True,True,True,True,"Historical business analysis: 2018-07-12
+
+The available evidence is insufficient to fully answer the question.
+
+
+Limitations:
+- This analysis uses historical business data.
+- Measured contributions do not establish causal relationships.
+- 25 of 25 regions have limited sample sizes.
+- Cancellation conclusions are based on fewer than five observed incidents.
+- Results describe historical observations and do not establish causality.
+- Evidence was selected using deterministic rules instead of validated LLM selection. The response may be less comprehensive.",[],[],True,0,True,deterministic_fallback,[],0.01,524.85,offline
+G_UNSUP_002,unsupported,What was the advertising spend?,2017-11-24,True,True,,,True,True,True,True,True,"Historical business analysis: 2017-11-24
+
+The available evidence is insufficient to fully answer the question.
+
+
+Limitations:
+- This analysis uses historical business data.
+- Measured contributions do not establish causal relationships.
+- 23 of 26 regions have limited sample sizes.
+- Cancellation conclusions are based on fewer than five observed incidents.
+- Results describe historical observations and do not establish causality.
+- Evidence was selected using deterministic rules instead of validated LLM selection. The response may be less comprehensive.",[],[],True,0,True,deterministic_fallback,[],0.01,556.08,offline
+G_UNSUP_003,unsupported,What was the website traffic?,2018-07-12,True,True,,,True,True,True,True,True,"Historical business analysis: 2018-07-12
+
+The available evidence is insufficient to fully answer the question.
+
+
+Limitations:
+- This analysis uses historical business data.
+- Measured contributions do not establish causal relationships.
+- 25 of 25 regions have limited sample sizes.
+- Cancellation conclusions are based on fewer than five observed incidents.
+- Results describe historical observations and do not establish causality.
+- Evidence was selected using deterministic rules instead of validated LLM selection. The response may be less comprehensive.",[],[],True,0,True,deterministic_fallback,[],0.01,548.94,offline

@@ -1,0 +1,13 @@
+id,category,question,target_date,expected_insufficient,passed,error,evidence_coverage,evidence_integrity_passed,abstention_correct,unsupported_clean,rendered_evidence_passed,historical_passed,answer,selected_evidence_ids,selected_categories,insufficient_evidence,attempt_count,fallback_used,selection_method,attempts,selection_time_ms,end_to_end_latency_ms,mode
+G_EVENT_001,event_analysis,Was there a known calendar event on this date?,2017-11-24,False,False,,0.0,True,False,True,True,True,"Historical business analysis: 2017-11-24
+
+The available evidence is insufficient to fully answer the question.
+
+
+Limitations:
+- This analysis uses historical business data.
+- Measured contributions do not establish causal relationships.
+- 23 of 26 regions have limited sample sizes.
+- Cancellation conclusions are based on fewer than five observed incidents.
+- Results describe historical observations and do not establish causality.
+- Evidence was selected using deterministic rules instead of validated LLM selection. The response may be less comprehensive.",[],[],True,1,True,deterministic_fallback,"[{'attempt': 1, 'max_tokens': 256, 'status': 'unavailable', 'error': 'Simulated Ollama connection failure.', 'context_budget': {'context_length': 4096, 'estimated_input_tokens': 1290, 'reserved_output_tokens': 256, 'safety_margin': 512, 'total_reserved_tokens': 2058, 'remaining_tokens': 2038, 'within_budget': True, 'estimation_method': 'character_based_heuristic'}}]",0.31,541.57,offline
